@@ -1,9 +1,14 @@
-import { fetchJson, escapeHtml } from './i18n.js';
+import { fetchJson, getBundledApps, escapeHtml } from './i18n.js';
 
 let cachedApps = null;
 
 export async function loadAllApps() {
   if (cachedApps) return cachedApps;
+  const bundled = getBundledApps();
+  if (bundled && bundled.length) {
+    cachedApps = bundled;
+    return cachedApps;
+  }
   const index = await fetchJson('data/apps/index.json');
   const slugs = index.apps || [];
   const results = await Promise.all(
@@ -24,7 +29,7 @@ export function renderAppIconHtml(app, extraClass = '') {
   const bg = `linear-gradient(135deg, ${color}, color-mix(in srgb, ${color} 65%, #0f172a))`;
   return `
     <div class="app-icon-wrap ${extraClass}" style="background:${bg}">
-      <img src="${escapeHtml(app.icon)}" alt="${glyph}" onerror="this.remove();this.parentElement.textContent='${glyph}'" loading="lazy" />
+      <img src="${escapeHtml(app.icon)}" alt="${glyph}" width="58" height="58" decoding="async" onerror="this.remove();this.parentElement.textContent='${glyph}'" loading="lazy" />
     </div>
   `;
 }

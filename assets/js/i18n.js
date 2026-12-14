@@ -1,26 +1,48 @@
-// Multilingual Engine (64+ Global Languages, RTL-aware, Zero External API)
+// High-Performance Multilingual Engine (64+ Languages, Parallel Fetch, Session Cache, RTL-aware)
+const CACHE_VER = 'v2';
 let siteConfig = null;
+let bundledApps = null;
 let currentLang = 'en';
 let currentDict = null;
 let enDict = null;
 
 export async function initSite() {
   initTheme();
-  siteConfig = await fetchJson('data/site.json');
-  enDict = await fetchJson('data/i18n/en.json');
 
+  // Pre-detect language before fetching so we can fetch bundle + locale in PARALLEL
   const urlLang = new URLSearchParams(window.location.search).get('lang');
   const savedLang = localStorage.getItem('hwd_lang');
-  const detected = detectBrowserLang(siteConfig.languages);
+  const guessLang = urlLang || savedLang || guessBrowserLang();
 
-  currentLang = resolveLang(urlLang || savedLang || detected || siteConfig.defaultLang);
-  await loadLanguage(currentLang, false);
+  const [bundle, initialDict] = await Promise.all([
+    loadBundle(),
+    loadLocaleFile(guessLang).catch(() => null)
+  ]);
 
+  siteConfig = bundle.site;
+  bundledApps = bundle.apps;
+
+  currentLang = resolveLang(urlLang || savedLang || detectBrowserLang(siteConfig.languages) || siteConfig.defaultLang);
+
+  if (initialDict && currentLang.toLowerCase() === guessLang.toLowerCase()) {
+    currentDict = initialDict;
+    if (currentLang === 'en') enDict = initialDict;
+  } else {
+    currentDict = await loadLocaleFile(currentLang).catch(() => null);
+  }
+
+  if (!currentDict) {
+    enDict = enDict || await loadLocaleFile('en');
+    currentDict = enDict;
+  }
+
+  applyLanguageState(false);
   setupLanguageModal();
   setupThemeToggle();
   return { siteConfig, currentLang, dict: currentDict };
 }
 
+export function getBundledApps() { return bundledApps; }
 export function getSiteConfig() { return siteConfig; }
 export function getCurrentLang() { return currentLang; }
 export function getDict() { return currentDict || enDict; }
@@ -28,12 +50,11 @@ export function getDict() { return currentDict || enDict; }
 export function t(path, fallback = '') {
   const val = getByPath(currentDict, path);
   if (val !== undefined && val !== null && val !== '') return val;
-  const enVal = getByPath(enDict, path);
+  const enVal = enDict ? getByPath(enDict, path) : undefined;
   return enVal !== undefined ? enVal : fallback;
 }
 
 export function getAppCopy(slug, appStruct) {
-  // Priority: 1) inline appStruct.i18n[currentLang] -> 2) currentDict.apps[slug] -> 3) enDict.apps[slug]
   const inline = appStruct?.i18n?.[currentLang];
   const loc = currentDict?.apps?.[slug];
   const en = enDict?.apps?.[slug] || appStruct?.i18n?.en || {};
@@ -57,29 +78,53 @@ export async function loadLanguage(langCode, updateUrl = true) {
   currentLang = resolved;
   localStorage.setItem('hwd_lang', resolved);
 
-  if (resolved === 'en') {
+  try {
+    currentDict = await loadLocaleFile(resolved);
+    if (resolved === 'en') enDict = currentDict;
+  } catch {
+    enDict = enDict || await loadLocaleFile('en');
     currentDict = enDict;
-  } else {
-    try {
-      currentDict = await fetchJson(`data/i18n/${resolved}.json`);
-    } catch {
-      currentDict = enDict;
-    }
   }
 
-  const langObj = siteConfig.languages.find(l => l.code === resolved) || siteConfig.languages[0];
-  document.documentElement.lang = resolved;
+  applyLanguageState(updateUrl);
+}
+
+function applyLanguageState(updateUrl) {
+  const langObj = siteConfig.languages.find(l => l.code === currentLang) || siteConfig.languages[0];
+  document.documentElement.lang = currentLang;
   document.documentElement.dir = langObj.rtl ? 'rtl' : 'ltr';
 
   if (updateUrl) {
     const u = new URL(window.location.href);
-    u.searchParams.set('lang', resolved);
+    u.searchParams.set('lang', currentLang);
     window.history.replaceState({}, '', u.toString());
   }
 
   applyStaticTranslations();
   updateLangButtonLabel(langObj);
-  window.dispatchEvent(new CustomEvent('hwd:langchange', { detail: { lang: resolved } }));
+  window.dispatchEvent(new CustomEvent('hwd:langchange', { detail: { lang: currentLang } }));
+}
+
+async function loadBundle() {
+  const key = `hwd_bundle_${CACHE_VER}`;
+  try {
+    const cached = sessionStorage.getItem(key);
+    if (cached) return JSON.parse(cached);
+  } catch {}
+  const data = await fetchJson('data/bundle.json');
+  try { sessionStorage.setItem(key, JSON.stringify(data)); } catch {}
+  return data;
+}
+
+async function loadLocaleFile(langCode) {
+  const key = `hwd_i18n_${CACHE_VER}_${langCode}`;
+  try {
+    const cached = sessionStorage.getItem(key);
+    if (cached) return JSON.parse(cached);
+  } catch {}
+  const data = await fetchJson(`data/i18n/${langCode}.json`);
+  try { sessionStorage.setItem(key, JSON.stringify(data)); } catch {}
+  return data;
 }
 
 function applyStaticTranslations() {
@@ -166,11 +211,18 @@ function setupThemeToggle() {
   });
 }
 
+function guessBrowserLang() {
+  const nav = navigator.language || 'en';
+  if (nav.toLowerCase().startsWith('zh')) {
+    return nav.includes('TW') ? 'zh-TW' : nav.includes('HK') ? 'zh-HK' : 'zh-CN';
+  }
+  return nav.split('-')[0].toLowerCase();
+}
+
 function detectBrowserLang(languages) {
   const nav = navigator.language || 'en';
-  if (languages.some(l => l.code.toLowerCase() === nav.toLowerCase())) {
-    return languages.find(l => l.code.toLowerCase() === nav.toLowerCase()).code;
-  }
+  const exact = languages.find(l => l.code.toLowerCase() === nav.toLowerCase());
+  if (exact) return exact.code;
   const base = nav.split('-')[0].toLowerCase();
   if (base === 'zh') return nav.includes('TW') ? 'zh-TW' : nav.includes('HK') ? 'zh-HK' : 'zh-CN';
   const match = languages.find(l => l.code.toLowerCase() === base);
@@ -188,7 +240,7 @@ function getByPath(obj, path) {
 }
 
 export async function fetchJson(url) {
-  const res = await fetch(url, { cache: 'no-cache' });
+  const res = await fetch(url);
   if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
   return res.json();
 }
