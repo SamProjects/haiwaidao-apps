@@ -1,0 +1,19 @@
+{
+  "slug": "screentranslator",
+  "packageId": "com.haiwaidao.screentranslator",
+  "version": "0.0.1",
+  "category": "productivity",
+  "accentColor": "#06b6d4",
+  "icon": "assets/images/apps/screentranslator/icon.png",
+  "fallbackGlyph": "TR",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-10-22",
+  "lastUpdated": "2026-10-22",
+  "permissions": [
+    "SYSTEM_ALERT_WINDOW (Floating translation overlay)",
+    "MediaProjection / Screen Capture (Only when user triggers translation)",
+    "INTERNET (Optional, when Cloud API or AI translation engine is selected)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

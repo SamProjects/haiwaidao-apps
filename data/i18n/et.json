@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Privaatsusele keskenduvad Androidi tööriistad",
+    "description": "Kiired ja usaldusväärsed seadmesisesed Androidi tööriistad meedia, PDF-ide, võrgu, tõlkimise ja õppimise jaoks SamGorilt."
+  },
+  "nav": {
+    "apps": "Rakendused",
+    "privacy": "Privaatsuspoliitika",
+    "contact": "Kontakt",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privaatsus ennekõike · 100% seadmesisene töötlemine",
+    "title": "Kiiruse ja privaatsuse jaoks loodud Androidi tööriistad",
+    "subtitle": "Alates video ümberkodeerimisest ja PDF-ide tihendamisest kuni võrgudiagnostika ja ekraanitõlkeni — praktilised tööriistad, mis austavad teie andmeid ja töötavad lokaalselt teie seadmes.",
+    "exploreBtn": "Tutvu rakendustega",
+    "privacyBtn": "Privaatsuspoliitikad"
+  },
+  "stats": {
+    "apps": "Aktiivsed rakendused",
+    "onDevice": "Kohalik töötlemine",
+    "languages": "Maailma keeled"
+  },
+  "catalog": {
+    "title": "Meie rakendused",
+    "subtitle": "Sirvige kõiki Androidi rakendusi kategooria järgi või otsige nime ja funktsiooni järgi.",
+    "searchPlaceholder": "Otsi rakendusi, funktsioone või paketi nime...",
+    "emptyTitle": "Vastavaid rakendusi ei leitud",
+    "emptyDesc": "Proovige teist märksõna või lülituge tagasi valikule Kõik rakendused.",
+    "viewDetails": "Üksikasjad",
+    "privacyLink": "Privaatsus",
+    "version": "Versioon",
+    "packageId": "Paketi ID",
+    "onDeviceBadge": "Seadmes",
+    "languageSearchPlaceholder": "Otsi 64 keele seast..."
+  },
+  "categories": {
+    "all": "Kõik rakendused",
+    "media": "Meedia ja video",
+    "documents": "Dokumendid ja PDF",
+    "network": "Võrgutööriistad",
+    "productivity": "Tootlikkus",
+    "education": "Haridus"
+  },
+  "detail": {
+    "backHome": "← Tagasi kõigi rakenduste juurde",
+    "featuresTitle": "Põhifunktsioonid",
+    "privacyTitle": "Privaatsus ja andmeturve",
+    "privacyDesc": "Lugege selle rakenduse täielikku privaatsuspoliitikat, sealhulgas õigusi, kohaliku töötlemise üksikasju ja kolmandate osapoolte SDK teavet.",
+    "openPrivacy": "Vaata privaatsuspoliitikat",
+    "googlePlay": "Google Play",
+    "comingSoon": "Peagi Google Plays",
+    "copyPrivacyUrl": "Kopeeri privaatsuse URL",
+    "copied": "Kopeeritud!",
+    "notFoundTitle": "Rakendust ei leitud",
+    "notFoundDesc": "Soovitud rakendust ei leitud meie kataloogist."
+  },
+  "privacy": {
+    "pageTitle": "Privaatsuspoliitika",
+    "generalTitle": "Haiwaidao Apps — Üldine privaatsuspoliitika",
+    "generalSubtitle": "Valige allpool rakendus, et vaadata selle privaatsuspoliitikat, või lugege meie üldisi privaatsuspõhimõtteid.",
+    "selectApp": "Vali rakendus:",
+    "generalOption": "Üldine poliitika (kõik rakendused)",
+    "effectiveDate": "Jõustumiskuupäev",
+    "lastUpdated": "Viimati uuendatud",
+    "developer": "Arendaja",
+    "packageName": "Paketi nimi",
+    "contactEmail": "Kontakt-e-post",
+    "backToApp": "← Tagasi rakenduse üksikasjade juurde",
+    "backHome": "← Tagasi avalehele",
+    "sections": {
+      "overview": "1. Ülevaade",
+      "localProcessing": "2. Kohalik töötlemine ja teie failid",
+      "dataCollection": "3. Andmete kogumine ja kolmandate osapoolte teenused",
+      "permissions": "4. Õigused",
+      "userRights": "5. Teie valikud ja andmete kustutamine",
+      "children": "6. Laste privaatsus",
+      "changes": "7. Muudatused selles poliitikas",
+      "contact": "8. Võtke meiega ühendust"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (arendaja SamGor) loob praktilisi Androidi tööriistu, mille keskmes on privaatsus. Kui konkreetse rakenduse privaatsuspoliitikas pole selgesõnaliselt teisiti märgitud, töötlevad meie tööriistad teie faile lokaalselt teie seadmes.",
+      "localProcessing": "Me ei halda arendajaservereid teie isikliku meedia, fotode, PDF-ide või dokumentide üleslaadimiseks, salvestamiseks ega analüüsimiseks. Valitud failid jäävad teie seadmesse teie kontrolli alla.",
+      "dataCollection": "Tasuta rakendused võivad sisaldada teenuseid Google Mobile Ads (AdMob), Google UMP nõusolekute haldamiseks, Firebase Analytics või Firebase Crashlytics, et toetada arendust ja parandada stabiilsust. Teie isiklikke faile ei lisata kunagi reklaami- ega analüütikapäringutesse.",
+      "permissions": "Iga rakendus küsib ainult neid Androidi õigusi, mis on selle põhifunktsioonide jaoks hädavajalikud, näiteks Storage Access Framework / MediaStore kasutaja valitud failide jaoks.",
+      "userRights": "Saate Androidi seadetes tühjendada rakenduse vahemälu ja andmed, kustutada väljundfaile igal ajal, desinstallida rakenduse või hallata reklaamide nõusoleku eelistusi rakendusesisestes privaatsusvalikutes, kui see on saadaval.",
+      "children": "Meie rakendused ei ole suunatud alla 13-aastastele lastele. Me ei kogu teadlikult lastelt isikuandmeid.",
+      "changes": "Võime oma privaatsuspoliitikaid aeg-ajalt uuendada vastavalt rakenduste arengule. Uuendused avaldatakse sellel lehel muudetud viimati uuendatud kuupäevaga.",
+      "contact": "Kui teil on küsimusi privaatsuse või andmetöötluse kohta, võtke ühendust SamGoriga aadressil anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Sõltumatud Androidi tööriistad, hoolega loodud SamGori poolt.",
+    "quickLinks": "Kiirlingid",
+    "legal": "Õigusinfo ja tugi",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Kõik õigused kaitstud."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Kõik-ühes kohalik heli- ja videoümberkodeerija kohandatud FFmpeg käsureaga.",
+      "description": "ffmpeg-kit-next mootoril töötav mitmekülgne Androidi tööriist võimaldab teisendada, tihendada, heli eraldada, kiirust muuta, klippe ühendada ja kohandatud FFmpeg käske käivitada täiesti võrguühenduseta teie seadmes.",
+      "features": [
+        "Teisendamine vormingute MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ja muude vahel",
+        "Video tihendamine, kiiruse reguleerimine, ühendamine ja taustamuusika miksimine",
+        "Sisseehitatud kohandatud FFmpeg käsurearežiim korduvkasutatavate mallidega",
+        "100% kohalik töötlemine seadmes — meediafailid ei lahku kunagi teie telefonist",
+        "Töötlemisajalugu ja paindlik väljundkaustade haldus"
+      ],
+      "privacyNote": "Kogu video-, heli- ja pilditöötlus toimub lokaalselt FFmpeg dünaamiliste teekide kaudu. Sõltumatu tarkvara; ei ole seotud ametliku FFmpeg projektiga."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Professionaalne Androidi võrgudiagnostika ja tõrkeotsingu tööriistakomplekt.",
+      "description": "Diagnoosige Wi-Fi ja mobiilivõrgu probleeme sekunditega ühe puudutusega kihilise automaatdiagnostika, reaalajas pidevate Pingi graafikute, DNS-päringute võrdluse, Traceroute'i, TCP-portide skannimise, HTTP/TLS-kontrollide ja LAN-seadmete tuvastamisega.",
+      "features": [
+        "Ühe puudutusega kihiline automaatne võrguvigade diagnostika",
+        "Reaalajas pidev Ping interaktiivsete latentsusgraafikutega",
+        "DNS-lahenduse võrdlus, Traceroute ja TCP-portide skanner",
+        "HTTP/TLS-sertifikaatide kontroll ja reageerimisaja mõõtmine",
+        "Wi-Fi signaali analüüs ja kohtvõrgu (LAN) seadmete skanner"
+      ],
+      "privacyNote": "Võrguteste algatate ainult teie ise ja need käivitatakse otse teie seadmest. Diagnostikalogid jäävad teie seadmesse, kui te neid käsitsi ei ekspordi ega jaga."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privaatne, 100% seadmesisene PDF-tihendaja ja täisfunktsionaalne PDF-redaktor.",
+      "description": "Tihendage PDF-faile sihtsuuruseni või hulgi, ühendage, tükeldage, eraldage ja korrastage lehti, teisendage pildid PDF-iks või PDF piltideks, kaitske parooliga, avage, lisage vesimärke või leheküljenumbreid ning eemaldage metaandmeid — kõik võrguühenduseta.",
+      "features": [
+        "Nutikas PDF-tihendamine sihtsuuruse ja hulgirežiimiga",
+        "PDF-lehtede ühendamine, tükeldamine, eraldamine, ümberjärjestamine ja kustutamine",
+        "Pilt PDF-iks, PDF pildiks ja manustatud piltide eraldamine",
+        "Paroolikaitse, avamine, vesimärgid ja leheküljenumbrite lisamine",
+        "Tundlike PDF-metaandmete eemaldamine 100% kohaliku töötlemisega"
+      ],
+      "privacyNote": "Teie PDF-faile ja pilte töödeldakse ainult teie Androidi seadmes ning neid ei laadita kunagi ühelegi arendajaserverile."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Tihendage, muutke suurust ja teisendage fotosid võrguühenduseta ilma üleslaadimiseta.",
+      "description": "Vähendage fotode failisuurust visuaalset kvaliteeti säilitades, muutke mõõtmeid või teisendage JPEG, PNG ja WebP vormingute vahel täiesti võrguühenduseta, et teie isiklikud fotod ei lahkuks kunagi seadmest.",
+      "features": [
+        "Kiire üksik- ja hulgitihendamine kvaliteedikontrolliga",
+        "Fotode suuruse muutmine kohandatud mõõtmete või protsendi järgi",
+        "Pildivormingute teisendamine JPEG, PNG ja WebP vahel",
+        "Failisuuruse eelvaade enne ja pärast",
+        "100% võrguühenduseta töötlemine ilma pilve üleslaadimiseta"
+      ],
+      "privacyNote": "Valitud fotosid tihendatakse ja nende suurust muudetakse lokaalselt teie seadmes. Originaalfotod jäävad puutumata, kui te ei otsusta neid kustutada."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Vähendage videofailide suurust lokaalselt, hoides oma videod privaatsena.",
+      "description": "Tihendage kiiresti suuri videoid, et säästa salvestusruumi või jagada neid hõlpsalt sõnumirakendustes. Reguleerige eraldusvõimet, bitikiirust ja kvaliteedieelseadeid kiire seadmesisese kodeerimisega.",
+      "features": [
+        "Eelseadistatud ja kohandatud eraldusvõime ning bitikiiruse tihendamine",
+        "Väljundfaili suuruse hindamine enne tihendamist",
+        "Riistvaraliselt kiirendatud kohalik videokodeerimine",
+        "Toetab MP4, MOV, MKV ja levinumaid mobiilivideo vorminguid",
+        "Hoiab kõik teie isiklikud videod rangelt teie seadmes"
+      ],
+      "privacyNote": "Video tihendamine toimub täielikult teie seadmes. Ühtegi videofaili ega pisipilti ei laadita arendajaserveritesse."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Eraldage selge MP3-heli mis tahes videost privaatselt oma seadmes.",
+      "description": "Muutke videod sekunditega kvaliteetseteks MP3-helifailideks. Valige bitikiirus, kärpige helilõike ja salvestage otse seadmesse 100% kohaliku töötlemisega.",
+      "features": [
+        "Kiire heli eraldamine videost MP3-vormingusse",
+        "Kohandatav heli bitikiirus ja kvaliteedivalikud",
+        "Toetab MP4, MKV, AVI, MOV ja muid videokonteinereid",
+        "Puhas ja kerge liides kohese salvestamisega",
+        "100% kohalik töötlemine — teisendamiseks pole internetti vaja"
+      ],
+      "privacyNote": "Heli eraldamine toimub täiesti võrguühenduseta teie seadmes. Teie video- ja helifailid ei lahku kunagi teie telefonist."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Reaalajas ekraaniteksti tõlkimine võrguühenduseta, pilve- ja AI-mootoritega.",
+      "description": "Tõlkige teksti otse ekraanil mängudes, koomiksites, rakendustes ja veebilehtedel ujuva mulli abil. Lülitage paindlikult 100% võrguühenduseta seadmesisese OCR/tõlke, pilve-API-de ja AI-tõlkemootorite vahel.",
+      "features": [
+        "Ujuv ülekate koheseks reaalajas ekraanitõlkeks",
+        "Paindlik mootorivalik: võrguühenduseta seadmes, pilve-API või AI",
+        "Täpne seadmesisene OCR-tekstituvastus mitmes kirjasüsteemis",
+        "Valitud ala ja täisekraani tõlkerežiimid",
+        "Töötab sujuvalt rakendustes, mängudes ja brauserites"
+      ],
+      "privacyNote": "Ekraanipilt tehakse ainult siis, kui käivitate tõlkimise aktiivselt. Võrguühenduseta režiimis jäävad OCR ja tõlkimine 100% seadmesse; pilve- või AI-mootorite valimisel saadetakse teie valitud tõlketeenuse pakkujale ainult tuvastatud tekst."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Muutke inglise keele kodutööd ja tekstid sõnahaaval esile tõstetud MP4-videoteks.",
+      "description": "Looge kaasahaaravaid inglise keele kaasaloetavaid heli- ja MP4-videoid mis tahes tekstist või kodutööst koos sõnahaaval esiletõstmise ja lausehaaval kordamisega tõhusaks keelepraktikaks.",
+      "features": [
+        "Teisendage ingliskeelsed tekstid ja kodutööd kaasaloetavateks MP4-videoteks",
+        "Sünkroonitud sõnahaaval karaoke-stiilis esiletõstmine",
+        "Lausehaaval kordusrežiim häälduse harjutamiseks",
+        "Kohandatav kõnekiirus, pausid ja selge subtiitrstiil",
+        "Eksportige MP4-videoid lokaalselt lihtsaks jagamiseks ja võrguühenduseta õppimiseks"
+      ],
+      "privacyNote": "Sisestatud tekst ja loodud MP4-videod salvestatakse lokaalselt teie seadmesse. Arendajaserverid ei kogu kodutööde tekste ega eksporditud videoid."
+    }
+  }
+}

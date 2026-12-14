@@ -1,0 +1,18 @@
+{
+  "slug": "readalongvideo",
+  "packageId": "com.haiwaidao.readalongvideo",
+  "version": "0.0.1",
+  "category": "education",
+  "accentColor": "#6366f1",
+  "icon": "assets/images/apps/readalongvideo/icon.png",
+  "fallbackGlyph": "RA",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-11-02",
+  "lastUpdated": "2026-11-02",
+  "permissions": [
+    "READ_MEDIA_VIDEO / Storage Access Framework (Export MP4 & audio)",
+    "INTERNET (Optional TTS voices & Ads/Diagnostics)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

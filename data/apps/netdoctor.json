@@ -1,0 +1,19 @@
+{
+  "slug": "netdoctor",
+  "packageId": "com.haiwaidao.netdoctor",
+  "version": "0.0.7",
+  "category": "network",
+  "accentColor": "#10b981",
+  "icon": "assets/images/apps/netdoctor/icon.png",
+  "fallbackGlyph": "ND",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-10-07",
+  "lastUpdated": "2026-10-07",
+  "permissions": [
+    "INTERNET & ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "ACCESS_FINE_LOCATION (Optional, for Wi-Fi SSID/BSSID analysis on Android)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

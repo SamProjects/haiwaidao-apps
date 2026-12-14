@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Tiện ích Android Ưu tiên Quyền riêng tư",
+    "description": "Công cụ Android nhanh, đáng tin cậy và xử lý 100% trên thiết bị cho đa phương tiện, PDF, mạng, dịch thuật và học tập do SamGor phát triển."
+  },
+  "nav": {
+    "apps": "Ứng dụng",
+    "privacy": "Chính sách Quyền riêng tư",
+    "contact": "Liên hệ",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Ưu tiên Quyền riêng tư · Xử lý 100% Trên thiết bị",
+    "title": "Công cụ Android Tập trung vào Tốc độ & Quyền riêng tư",
+    "subtitle": "Từ chuyển mã video và nén PDF đến chẩn đoán mạng và dịch màn hình — các tiện ích thiết thực tôn trọng dữ liệu của bạn và hoạt động cục bộ trên thiết bị.",
+    "exploreBtn": "Khám phá Ứng dụng",
+    "privacyBtn": "Chính sách Quyền riêng tư"
+  },
+  "stats": {
+    "apps": "Ứng dụng Đang hoạt động",
+    "onDevice": "Xử lý Cục bộ",
+    "languages": "Ngôn ngữ Toàn cầu"
+  },
+  "catalog": {
+    "title": "Ứng dụng của Chúng tôi",
+    "subtitle": "Duyệt tất cả ứng dụng Android theo danh mục hoặc tìm kiếm theo tên và tính năng.",
+    "searchPlaceholder": "Tìm kiếm ứng dụng, tính năng hoặc tên gói...",
+    "emptyTitle": "Không tìm thấy ứng dụng phù hợp",
+    "emptyDesc": "Hãy thử từ khóa khác hoặc quay lại Tất cả Ứng dụng.",
+    "viewDetails": "Chi tiết",
+    "privacyLink": "Quyền riêng tư",
+    "version": "Phiên bản",
+    "packageId": "ID gói",
+    "onDeviceBadge": "Trên thiết bị",
+    "languageSearchPlaceholder": "Tìm kiếm 64 ngôn ngữ..."
+  },
+  "categories": {
+    "all": "Tất cả Ứng dụng",
+    "media": "Đa phương tiện & Video",
+    "documents": "Tài liệu & PDF",
+    "network": "Công cụ Mạng",
+    "productivity": "Năng suất",
+    "education": "Giáo dục"
+  },
+  "detail": {
+    "backHome": "← Quay lại Tất cả Ứng dụng",
+    "featuresTitle": "Tính năng Chính",
+    "privacyTitle": "Quyền riêng tư & An toàn Dữ liệu",
+    "privacyDesc": "Đọc toàn bộ chính sách quyền riêng tư cho ứng dụng này, bao gồm quyền truy cập, chi tiết xử lý cục bộ và thông tin về SDK bên thứ ba.",
+    "openPrivacy": "Xem Chính sách Quyền riêng tư",
+    "googlePlay": "Google Play",
+    "comingSoon": "Sắp ra mắt trên Google Play",
+    "copyPrivacyUrl": "Sao chép URL Quyền riêng tư",
+    "copied": "Đã sao chép!",
+    "notFoundTitle": "Không tìm thấy Ứng dụng",
+    "notFoundDesc": "Không thể tìm thấy ứng dụng được yêu cầu trong danh mục của chúng tôi."
+  },
+  "privacy": {
+    "pageTitle": "Chính sách Quyền riêng tư",
+    "generalTitle": "Haiwaidao Apps — Chính sách Quyền riêng tư Chung",
+    "generalSubtitle": "Chọn một ứng dụng bên dưới để xem chính sách quyền riêng tư riêng của ứng dụng đó, hoặc đọc các nguyên tắc quyền riêng tư chung của chúng tôi.",
+    "selectApp": "Chọn Ứng dụng:",
+    "generalOption": "Chính sách Chung (Tất cả Ứng dụng)",
+    "effectiveDate": "Ngày có hiệu lực",
+    "lastUpdated": "Cập nhật lần cuối",
+    "developer": "Nhà phát triển",
+    "packageName": "Tên gói",
+    "contactEmail": "Email liên hệ",
+    "backToApp": "← Quay lại Chi tiết Ứng dụng",
+    "backHome": "← Quay lại Trang chủ",
+    "sections": {
+      "overview": "1. Tổng quan",
+      "localProcessing": "2. Xử lý Cục bộ & Tệp của Bạn",
+      "dataCollection": "3. Thu thập Dữ liệu & Dịch vụ Bên thứ ba",
+      "permissions": "4. Quyền truy cập",
+      "userRights": "5. Lựa chọn của Bạn & Xóa Dữ liệu",
+      "children": "6. Quyền riêng tư của Trẻ em",
+      "changes": "7. Thay đổi đối với Chính sách này",
+      "contact": "8. Liên hệ với Chúng tôi"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (do SamGor phát triển) xây dựng các ứng dụng tiện ích Android thiết thực với quyền riêng tư làm trọng tâm. Trừ khi có quy định rõ ràng khác trong chính sách riêng của từng ứng dụng, công cụ của chúng tôi xử lý tệp cục bộ ngay trên thiết bị của bạn.",
+      "localProcessing": "Chúng tôi không vận hành máy chủ nhà phát triển để tải lên, lưu trữ hoặc phân tích phương tiện, ảnh, PDF hay tài liệu cá nhân của bạn. Các tệp bạn chọn luôn nằm trên thiết bị và thuộc quyền kiểm soát của bạn.",
+      "dataCollection": "Các ứng dụng miễn phí có thể tích hợp Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) để quản lý sự đồng ý, Firebase Analytics hoặc Firebase Crashlytics nhằm hỗ trợ phát triển và cải thiện độ ổn định. Tệp cá nhân của bạn không bao giờ được đưa vào yêu cầu quảng cáo hay phân tích.",
+      "permissions": "Mỗi ứng dụng chỉ yêu cầu các quyền Android thực sự cần thiết cho tính năng cốt lõi, chẳng hạn như Storage Access Framework / MediaStore đối với tệp do người dùng chọn.",
+      "userRights": "Bạn có thể xóa bộ nhớ đệm/dữ liệu ứng dụng trong Cài đặt Android, xóa tệp đầu ra bất cứ lúc nào, gỡ cài đặt ứng dụng hoặc quản lý tùy chọn đồng ý quảng cáo qua mục Tùy chọn Quyền riêng tư trong ứng dụng (nếu có).",
+      "children": "Ứng dụng của chúng tôi không hướng đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em.",
+      "changes": "Chúng tôi có thể cập nhật chính sách quyền riêng tư theo thời gian khi ứng dụng phát triển. Các bản cập nhật sẽ được đăng trên trang này kèm ngày 'Cập nhật lần cuối' mới.",
+      "contact": "Nếu bạn có bất kỳ câu hỏi nào về quyền riêng tư hoặc xử lý dữ liệu, vui lòng liên hệ SamGor qua địa chỉ anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Tiện ích Android độc lập được chăm chút bởi SamGor.",
+    "quickLinks": "Liên kết Nhanh",
+    "legal": "Pháp lý & Hỗ trợ",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Bảo lưu mọi quyền."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Trình chuyển mã Media (FFmpeg)",
+      "tagline": "Trình chuyển mã âm thanh & video cục bộ tất cả trong một kèm FFmpeg CLI tùy chỉnh.",
+      "description": "Được vận hành bởi ffmpeg-kit-next, tiện ích Android đa năng này cho phép bạn chuyển đổi, nén, trích xuất âm thanh, điều chỉnh tốc độ, ghép clip và chạy lệnh FFmpeg tùy chỉnh hoàn toàn ngoại tuyến trên thiết bị.",
+      "features": [
+        "Chuyển đổi giữa MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV và nhiều định dạng khác",
+        "Nén video, điều chỉnh tốc độ, ghép nối và trộn nhạc nền",
+        "Chế độ dòng lệnh FFmpeg tùy chỉnh tích hợp sẵn các mẫu tái sử dụng",
+        "Xử lý 100% cục bộ trên thiết bị — tệp phương tiện không bao giờ rời khỏi điện thoại",
+        "Lịch sử xử lý và quản lý thư mục đầu ra linh hoạt"
+      ],
+      "privacyNote": "Mọi thao tác chuyển mã video, âm thanh và hình ảnh đều chạy cục bộ thông qua thư viện động FFmpeg. Phần mềm độc lập; không liên kết với dự án FFmpeg chính thức."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Bộ công cụ chẩn đoán & khắc phục sự cố mạng Android chuyên nghiệp.",
+      "description": "Chẩn đoán sự cố Wi-Fi và mạng di động chỉ trong vài giây với tự chẩn đoán phân tầng một chạm, biểu đồ Ping liên tục theo thời gian thực, so sánh DNS, Traceroute, quét cổng TCP, kiểm tra HTTP/TLS và phát hiện thiết bị LAN.",
+      "features": [
+        "Tự động chẩn đoán lỗi mạng phân tầng chỉ với một chạm",
+        "Ping liên tục theo thời gian thực kèm biểu đồ độ trễ tương tác",
+        "So sánh phân giải DNS, Traceroute và trình quét cổng TCP",
+        "Kiểm tra chứng chỉ HTTP/TLS và thời gian phản hồi",
+        "Phân tích tín hiệu Wi-Fi và quét thiết bị mạng cục bộ (LAN)"
+      ],
+      "privacyNote": "Các bài kiểm tra mạng chỉ do bạn chủ động khởi chạy và thực thi trực tiếp từ thiết bị. Nhật ký chẩn đoán luôn nằm trên thiết bị trừ khi bạn tự xuất hoặc chia sẻ."
+    },
+    "pdfcompressor": {
+      "name": "Trình nén & Bộ công cụ PDF",
+      "tagline": "Trình nén PDF riêng tư 100% trên thiết bị và trình chỉnh sửa PDF toàn diện.",
+      "description": "Nén PDF theo dung lượng mục tiêu hoặc hàng loạt, ghép, tách, trích xuất & sắp xếp trang, chuyển Ảnh sang PDF hoặc PDF sang Ảnh, đặt mật khẩu, mở khóa, thêm hình mờ hoặc số trang và xóa siêu dữ liệu — tất cả đều ngoại tuyến.",
+      "features": [
+        "Nén PDF thông minh theo dung lượng mục tiêu và chế độ hàng loạt",
+        "Ghép, tách, trích xuất, sắp xếp lại và xóa trang PDF",
+        "Ảnh sang PDF, PDF sang Ảnh và trích xuất ảnh nhúng",
+        "Bảo vệ bằng mật khẩu, mở khóa, hình mờ và đánh số trang",
+        "Xóa siêu dữ liệu PDF nhạy cảm với 100% xử lý cục bộ"
+      ],
+      "privacyNote": "Tệp PDF và hình ảnh của bạn được xử lý độc quyền trên thiết bị Android và không bao giờ được tải lên bất kỳ máy chủ nhà phát triển nào."
+    },
+    "photocompressor": {
+      "name": "Trình nén Ảnh",
+      "tagline": "Nén, đổi kích thước và chuyển đổi ảnh ngoại tuyến, không tải lên.",
+      "description": "Giảm dung lượng tệp ảnh mà vẫn giữ chất lượng hình ảnh, thay đổi kích thước hoặc chuyển đổi giữa định dạng JPEG, PNG và WebP hoàn toàn ngoại tuyến để ảnh cá nhân của bạn không bao giờ rời khỏi thiết bị.",
+      "features": [
+        "Nén ảnh đơn lẻ và hàng loạt nhanh chóng với tùy chỉnh chất lượng",
+        "Thay đổi kích thước ảnh theo kích thước tùy chỉnh hoặc phần trăm",
+        "Chuyển đổi định dạng ảnh giữa JPEG, PNG và WebP",
+        "Xem trước dung lượng tệp trước và sau khi nén",
+        "Xử lý 100% ngoại tuyến, không tải lên đám mây"
+      ],
+      "privacyNote": "Ảnh đã chọn được nén và thay đổi kích thước cục bộ trên thiết bị. Ảnh gốc vẫn nguyên vẹn trừ khi bạn chọn xóa chúng."
+    },
+    "videocompressor": {
+      "name": "Trình nén Video",
+      "tagline": "Giảm dung lượng tệp video cục bộ mà vẫn giữ trọn quyền riêng tư.",
+      "description": "Nén nhanh các video dung lượng lớn để tiết kiệm bộ nhớ hoặc dễ dàng chia sẻ qua ứng dụng nhắn tin. Điều chỉnh độ phân giải, tốc độ bit và cấu hình chất lượng với mã hóa nhanh ngay trên thiết bị.",
+      "features": [
+        "Nén theo cấu hình sẵn hoặc tùy chỉnh độ phân giải & tốc độ bit",
+        "Ước tính dung lượng tệp đầu ra trước khi nén",
+        "Mã hóa video cục bộ tăng tốc phần cứng",
+        "Hỗ trợ MP4, MOV, MKV và các định dạng video di động phổ biến",
+        "Giữ toàn bộ video cá nhân tuyệt đối trên thiết bị của bạn"
+      ],
+      "privacyNote": "Quá trình nén video được thực hiện hoàn toàn trên thiết bị. Không có tệp video hay ảnh thu nhỏ nào được tải lên máy chủ nhà phát triển."
+    },
+    "video2mp3": {
+      "name": "Video sang MP3",
+      "tagline": "Trích xuất âm thanh MP3 sắc nét từ mọi video một cách riêng tư trên thiết bị.",
+      "description": "Chuyển video thành tệp âm thanh MP3 chất lượng cao chỉ trong vài giây. Chọn tốc độ bit, cắt đoạn âm thanh và lưu trực tiếp vào thiết bị với 100% xử lý cục bộ.",
+      "features": [
+        "Trích xuất âm thanh từ video sang MP3 cực nhanh",
+        "Tùy chỉnh tốc độ bit và chất lượng âm thanh",
+        "Hỗ trợ MP4, MKV, AVI, MOV và nhiều định dạng video khác",
+        "Giao diện gọn nhẹ, lưu tệp tức thì",
+        "100% xử lý cục bộ — không cần kết nối Internet"
+      ],
+      "privacyNote": "Quá trình trích xuất âm thanh chạy hoàn toàn ngoại tuyến trên thiết bị. Tệp video và âm thanh của bạn không bao giờ rời khỏi điện thoại."
+    },
+    "screentranslator": {
+      "name": "Dịch Màn hình",
+      "tagline": "Dịch văn bản trên màn hình theo thời gian thực với công cụ Ngoại tuyến, Đám mây và AI.",
+      "description": "Dịch trực tiếp văn bản trên màn hình trong trò chơi, truyện tranh, ứng dụng và trang web bằng bong bóng nổi. Chuyển đổi linh hoạt giữa OCR/dịch 100% ngoại tuyến trên thiết bị, Cloud API và công cụ dịch AI.",
+      "features": [
+        "Lớp phủ nổi giúp dịch màn hình tức thì theo thời gian thực",
+        "Lựa chọn công cụ linh hoạt: Ngoại tuyến trên thiết bị, Cloud API hoặc AI",
+        "Nhận dạng văn bản OCR cục bộ chính xác cho nhiều hệ chữ viết",
+        "Chế độ chọn vùng và dịch toàn màn hình",
+        "Hoạt động mượt mà trên ứng dụng, trò chơi và trình duyệt"
+      ],
+      "privacyNote": "Ảnh chụp màn hình chỉ được thực hiện khi bạn chủ động kích hoạt dịch. Ở chế độ Ngoại tuyến, OCR và dịch 100% nằm trên thiết bị; nếu bạn chọn công cụ Đám mây hoặc AI, chỉ văn bản nhận dạng được mới gửi tới nhà cung cấp bạn chọn."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Biến bài tập & đoạn văn tiếng Anh thành video MP4 đọc theo có tô sáng từng từ.",
+      "description": "Tạo âm thanh và video MP4 luyện đọc tiếng Anh sinh động từ bất kỳ văn bản hoặc bài tập nào, kèm tô sáng từng từ và lặp lại từng câu giúp luyện ngoại ngữ hiệu quả.",
+      "features": [
+        "Chuyển đoạn văn và bài tập tiếng Anh thành video MP4 đọc theo",
+        "Tô sáng từng từ đồng bộ theo phong cách karaoke",
+        "Chế độ lặp lại từng câu cho bài tập shadowing",
+        "Tùy chỉnh tốc độ đọc, khoảng nghỉ và kiểu phụ đề rõ nét",
+        "Xuất video MP4 cục bộ để dễ dàng chia sẻ và học ngoại tuyến"
+      ],
+      "privacyNote": "Văn bản nhập vào và video MP4 tạo ra được lưu cục bộ trên thiết bị của bạn. Máy chủ nhà phát triển không thu thập bất kỳ văn bản hay video xuất nào."
+    }
+  }
+}

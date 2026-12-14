@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Gizlilik Odaklı Android Araçları",
+    "description": "SamGor tarafından geliştirilen; medya, PDF, ağ, çeviri ve öğrenme için hızlı, güvenilir ve cihaz üzerinde çalışan Android araçları."
+  },
+  "nav": {
+    "apps": "Uygulamalar",
+    "privacy": "Gizlilik Politikası",
+    "contact": "İletişim",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Gizlilik Odaklı · %100 Cihaz Üzerinde İşleme",
+    "title": "Hız ve Gizlilik İçin Tasarlanmış Odaklı Android Araçları",
+    "subtitle": "Video dönüştürme ve PDF sıkıştırmadan ağ tanılama ve ekran çevirisine kadar — verilerinize saygı duyan ve cihazınızda yerel olarak çalışan pratik araçlar.",
+    "exploreBtn": "Uygulamaları Keşfet",
+    "privacyBtn": "Gizlilik Politikaları"
+  },
+  "stats": {
+    "apps": "Aktif Uygulama",
+    "onDevice": "Yerel İşleme",
+    "languages": "Küresel Dil"
+  },
+  "catalog": {
+    "title": "Uygulamalarımız",
+    "subtitle": "Tüm Android uygulamalarına kategoriye göre göz atın veya ad ve özelliğe göre arayın.",
+    "searchPlaceholder": "Uygulama, özellik veya paket adı ara...",
+    "emptyTitle": "Eşleşen uygulama bulunamadı",
+    "emptyDesc": "Farklı bir anahtar kelime deneyin veya Tüm Uygulamalar'a dönün.",
+    "viewDetails": "Ayrıntılar",
+    "privacyLink": "Gizlilik",
+    "version": "Sürüm",
+    "packageId": "Paket Kimliği",
+    "onDeviceBadge": "Cihaz İçi",
+    "languageSearchPlaceholder": "64 dilde ara..."
+  },
+  "categories": {
+    "all": "Tüm Uygulamalar",
+    "media": "Medya ve Video",
+    "documents": "Belgeler ve PDF",
+    "network": "Ağ Araçları",
+    "productivity": "Üretkenlik",
+    "education": "Eğitim"
+  },
+  "detail": {
+    "backHome": "← Tüm Uygulamalara Dön",
+    "featuresTitle": "Temel Özellikler",
+    "privacyTitle": "Gizlilik ve Veri Güvenliği",
+    "privacyDesc": "İzinler, yerel işleme ayrıntıları ve üçüncü taraf SDK açıklamaları dahil olmak üzere bu uygulamanın tam gizlilik politikasını okuyun.",
+    "openPrivacy": "Gizlilik Politikasını Görüntüle",
+    "googlePlay": "Google Play",
+    "comingSoon": "Yakında Google Play'de",
+    "copyPrivacyUrl": "Gizlilik URL'sini Kopyala",
+    "copied": "Kopyalandı!",
+    "notFoundTitle": "Uygulama Bulunamadı",
+    "notFoundDesc": "İstenen uygulama kataloğumuzda bulunamadı."
+  },
+  "privacy": {
+    "pageTitle": "Gizlilik Politikası",
+    "generalTitle": "Haiwaidao Apps — Genel Gizlilik Politikası",
+    "generalSubtitle": "Özel gizlilik politikasını görüntülemek için aşağıdan bir uygulama seçin veya genel gizlilik ilkelerimizi okuyun.",
+    "selectApp": "Uygulama Seçin:",
+    "generalOption": "Genel Politika (Tüm Uygulamalar)",
+    "effectiveDate": "Yürürlük Tarihi",
+    "lastUpdated": "Son Güncelleme",
+    "developer": "Geliştirici",
+    "packageName": "Paket Adı",
+    "contactEmail": "İletişim E-postası",
+    "backToApp": "← Uygulama Ayrıntılarına Dön",
+    "backHome": "← Ana Sayfaya Dön",
+    "sections": {
+      "overview": "1. Genel Bakış",
+      "localProcessing": "2. Yerel İşleme ve Dosyalarınız",
+      "dataCollection": "3. Veri Toplama ve Üçüncü Taraf Hizmetler",
+      "permissions": "4. İzinler",
+      "userRights": "5. Seçenekleriniz ve Veri Silme",
+      "children": "6. Çocukların Gizliliği",
+      "changes": "7. Bu Politikadaki Değişiklikler",
+      "contact": "8. Bize Ulaşın"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (SamGor tarafından geliştirilmiştir), temelinde gizlilik bulunan pratik Android yardımcı uygulamaları geliştirir. Bir uygulamanın özel gizlilik politikasında aksi açıkça belirtilmedikçe, araçlarımız dosyalarınızı cihazınızda yerel olarak işler.",
+      "localProcessing": "Kişisel medyanızı, fotoğraflarınızı, PDF'lerinizi veya belgelerinizi yüklemek, depolamak veya analiz etmek için geliştirici sunucuları işletmiyoruz. Seçtiğiniz dosyalar cihazınızda sizin kontrolünüzde kalır.",
+      "dataCollection": "Ücretsiz uygulamalar, geliştirmeyi desteklemek ve uygulama kararlılığını artırmak için Google Mobile Ads (AdMob), onay yönetimi için Google UMP (User Messaging Platform), Firebase Analytics veya Firebase Crashlytics entegre edebilir. Kişisel dosyalarınız hiçbir zaman reklam veya analiz isteklerine dahil edilmez.",
+      "permissions": "Her uygulama yalnızca temel özellikleri için kesinlikle gerekli olan Android izinlerini (örneğin kullanıcının seçtiği dosyalar için Storage Access Framework / MediaStore) ister.",
+      "userRights": "Android Ayarları'ndan uygulama önbelleğini/verilerini temizleyebilir, çıktı dosyalarını istediğiniz zaman silebilir, uygulamayı kaldırabilir veya geçerli olduğu durumlarda uygulama içi Gizlilik Seçenekleri üzerinden reklam onayı tercihlerinizi yönetebilirsiniz.",
+      "children": "Uygulamalarımız 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamıyoruz.",
+      "changes": "Uygulamalar geliştikçe gizlilik politikalarımızı zaman zaman güncelleyebiliriz. Güncellemeler, revize edilmiş 'Son Güncelleme' tarihiyle birlikte bu sayfada yayınlanacaktır.",
+      "contact": "Gizlilik veya veri işleme hakkında sorularınız varsa lütfen anheiyouxia@gmail.com adresinden SamGor ile iletişime geçin."
+    }
+  },
+  "footer": {
+    "tagline": "SamGor tarafından özenle hazırlanmış bağımsız Android araçları.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "legal": "Yasal ve Destek",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Tüm hakları saklıdır."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Özel FFmpeg CLI destekli hepsi bir arada yerel ses ve video dönüştürücü.",
+      "description": "ffmpeg-kit-next ile güçlendirilen bu çok yönlü Android aracı; dönüştürme, sıkıştırma, ses çıkarma, hız ayarlama, klipleri birleştirme ve özel FFmpeg komutlarını cihazınızda tamamen çevrimdışı çalıştırmanıza olanak tanır.",
+      "features": [
+        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ve daha fazlası arasında dönüştürme",
+        "Video sıkıştırma, hız ayarlama, birleştirme ve arka plan müziği miksleme",
+        "Yeniden kullanılabilir şablonlarla yerleşik özel FFmpeg komut satırı modu",
+        "%100 yerel cihaz içi işleme — medya dosyaları telefonunuzdan asla çıkmaz",
+        "İşlem geçmişi ve esnek çıktı klasörü yönetimi"
+      ],
+      "privacyNote": "Tüm video, ses ve görüntü dönüştürme işlemleri FFmpeg dinamik kitaplıkları aracılığıyla yerel olarak çalışır. Bağımsız yazılımdır; resmi FFmpeg projesiyle bağlantılı değildir."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesyonel Android ağ tanılama ve sorun giderme araç takımı.",
+      "description": "Tek dokunuşla katmanlı otomatik tanılama, gerçek zamanlı kesintisiz Ping grafikleri, DNS sorgu karşılaştırması, Traceroute, TCP bağlantı noktası taraması, HTTP/TLS kontrolleri ve LAN cihaz keşfi ile Wi-Fi ve mobil ağ sorunlarını saniyeler içinde teşhis edin.",
+      "features": [
+        "Tek dokunuşla katmanlı otomatik ağ arıza tanılaması",
+        "Etkileşimli gecikme grafikleriyle gerçek zamanlı kesintisiz Ping",
+        "DNS çözümleme karşılaştırması, Traceroute ve TCP bağlantı noktası tarayıcısı",
+        "HTTP/TLS sertifika denetimi ve yanıt süresi ölçümü",
+        "Wi-Fi sinyal analizi ve yerel alan ağı (LAN) cihaz tarayıcısı"
+      ],
+      "privacyNote": "Ağ testleri yalnızca sizin tarafınızdan başlatılır ve doğrudan cihazınızdan çalışır. Tanılama günlükleri, siz manuel olarak dışa aktarmadıkça veya paylaşmadıkça cihazınızda kalır."
+    },
+    "pdfcompressor": {
+      "name": "PDF Sıkıştırıcı ve Araç Takımı",
+      "tagline": "Gizli, %100 cihaz üzerinde çalışan PDF sıkıştırıcı ve eksiksiz PDF düzenleyici.",
+      "description": "PDF'leri hedef dosya boyutuna göre veya toplu olarak sıkıştırın, sayfaları birleştirin, bölün, çıkarın ve düzenleyin, Görüntüyü PDF'ye veya PDF'yi Görüntüye dönüştürün, şifreleyin, kilidi açın, filigran veya sayfa numarası ekleyin ve meta verileri temizleyin — hepsi çevrimdışı.",
+      "features": [
+        "Hedef dosya boyutu ve toplu mod ile akıllı PDF sıkıştırma",
+        "PDF sayfalarını birleştirme, bölme, çıkarma, yeniden sıralama ve silme",
+        "Görüntüden PDF'ye, PDF'den Görüntüye dönüştürme ve gömülü görüntü çıkarma",
+        "Parola koruması, kilit açma, filigran ve sayfa numarası ekleme",
+        "%100 yerel işleme ile hassas PDF meta verilerini kaldırma"
+      ],
+      "privacyNote": "PDF'leriniz ve görüntüleriniz yalnızca Android cihazınızda işlenir ve hiçbir zaman herhangi bir geliştirici sunucusuna yüklenmez."
+    },
+    "photocompressor": {
+      "name": "Fotoğraf Sıkıştırıcı",
+      "tagline": "Hiçbir yükleme yapmadan fotoğrafları çevrimdışı sıkıştırın, yeniden boyutlandırın ve dönüştürün.",
+      "description": "Görsel kaliteyi koruyarak fotoğraf dosya boyutlarını küçültün, boyutları değiştirin veya JPEG, PNG ve WebP formatları arasında tamamen çevrimdışı dönüştürme yapın; böylece kişisel fotoğraflarınız cihazınızdan asla çıkmasın.",
+      "features": [
+        "Kalite kontrolüyle hızlı tekli ve toplu fotoğraf sıkıştırma",
+        "Fotoğrafları özel boyutlara veya yüzdeye göre yeniden boyutlandırma",
+        "Görüntü formatlarını JPEG, PNG ve WebP arasında dönüştürme",
+        "Öncesi ve sonrası dosya boyutu önizlemesi",
+        "Sıfır bulut yüklemesiyle %100 çevrimdışı işleme"
+      ],
+      "privacyNote": "Seçilen fotoğraflar cihazınızda yerel olarak sıkıştırılır ve yeniden boyutlandırılır. Siz silmeyi seçmedikçe orijinal fotoğraflara dokunulmaz."
+    },
+    "videocompressor": {
+      "name": "Video Sıkıştırıcı",
+      "tagline": "Videolarınızı gizli tutarken video dosya boyutlarını yerel olarak küçültün.",
+      "description": "Depolama alanından tasarruf etmek veya mesajlaşma uygulamalarında kolayca paylaşmak için büyük videoları hızla sıkıştırın. Hızlı cihaz içi kodlama ile çözünürlük, bit hızı ve kalite ön ayarlarını düzenleyin.",
+      "features": [
+        "Ön ayarlı ve özel çözünürlük ve bit hızı sıkıştırması",
+        "Sıkıştırmadan önce çıktı dosya boyutunu tahmin etme",
+        "Donanım hızlandırmalı yerel video kodlama",
+        "MP4, MOV, MKV ve yaygın mobil video formatlarını destekler",
+        "Tüm kişisel videolarınızı kesinlikle cihazınızda tutar"
+      ],
+      "privacyNote": "Video sıkıştırma işlemi tamamen cihazınızda gerçekleştirilir. Hiçbir video dosyası veya küçük resim geliştirici sunucularına yüklenmez."
+    },
+    "video2mp3": {
+      "name": "Videodan MP3'e",
+      "tagline": "Cihazınızda gizli bir şekilde herhangi bir videodan net MP3 sesi çıkarın.",
+      "description": "Videoları saniyeler içinde yüksek kaliteli MP3 ses dosyalarına dönüştürün. %100 yerel işleme ile bit hızını seçin, ses bölümlerini kırpın ve doğrudan cihazınıza kaydedin.",
+      "features": [
+        "Hızlı videodan MP3'e ses çıkarma",
+        "Özelleştirilebilir ses bit hızı ve kalite seçenekleri",
+        "MP4, MKV, AVI, MOV ve daha fazla video kapsayıcısını destekler",
+        "Anında kaydetme özellikli sade ve hafif arayüz",
+        "%100 yerel işleme — dönüştürme için internet gerekmez"
+      ],
+      "privacyNote": "Ses çıkarma işlemi cihazınızda tamamen çevrimdışı çalışır. Video ve ses dosyalarınız telefonunuzdan asla çıkmaz."
+    },
+    "screentranslator": {
+      "name": "Ekran Çevirmeni",
+      "tagline": "Çevrimdışı, Bulut ve Yapay Zeka motorlarıyla gerçek zamanlı ekran içi metin çevirisi.",
+      "description": "Kayan bir baloncuk kullanarak oyunlardaki, çizgi romanlardaki, uygulamalardaki ve web sayfalarındaki metinleri doğrudan ekranınızda çevirin. %100 çevrimdışı cihaz içi OCR/çeviri, Bulut API'leri ve Yapay Zeka çeviri motorları arasında esnek geçiş yapın.",
+      "features": [
+        "Anında gerçek zamanlı ekran çevirisi için kayan katman",
+        "Esnek motor seçimi: Çevrimdışı cihaz içi, Bulut API veya Yapay Zeka",
+        "Birden fazla yazı sisteminde doğru cihaz içi OCR metin tanıma",
+        "Alan seçimi ve tam ekran çeviri modları",
+        "Uygulamalar, oyunlar ve tarayıcılarda sorunsuz çalışır"
+      ],
+      "privacyNote": "Ekran yakalama yalnızca siz çeviriyi aktif olarak tetiklediğinizde gerçekleşir. Çevrimdışı modda OCR ve çeviri %100 cihaz üzerinde kalır; Bulut veya Yapay Zeka motorlarını seçerseniz yalnızca tanınan metin seçtiğiniz çeviri sağlayıcısına gönderilir."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "İngilizce ödevleri ve metinleri kelime vurgulu birlikte okuma MP4 videolarına dönüştürün.",
+      "description": "Etkili dil pratiği için kelime kelime vurgulama ve cümle cümle tekrar özellikleriyle herhangi bir metin veya ödevden ilgi çekici İngilizce birlikte okuma sesleri ve MP4 videoları oluşturun.",
+      "features": [
+        "İngilizce metinleri ve ödevleri birlikte okuma MP4 videolarına dönüştürün",
+        "Senkronize kelime kelime karaoke tarzı vurgulama",
+        "Gölgeleme (shadowing) pratiği için cümle cümle tekrar modu",
+        "Özelleştirilebilir konuşma hızı, duraklamalar ve net altyazı stili",
+        "Kolay paylaşım ve çevrimdışı çalışma için MP4 videolarını yerel olarak dışa aktarın"
+      ],
+      "privacyNote": "Metin girişi ve oluşturulan MP4 videoları cihazınızda yerel olarak saklanır. Hiçbir ödev metni veya dışa aktarılan video geliştirici sunucuları tarafından toplanmaz."
+    }
+  }
+}

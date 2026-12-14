@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Utilitats Android centrades en la privadesa",
+    "description": "Eines Android ràpides, fiables i locals per a multimèdia, PDF, xarxa, traducció i aprenentatge de SamGor."
+  },
+  "nav": {
+    "apps": "Aplicacions",
+    "privacy": "Política de privadesa",
+    "contact": "Contacte",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privadesa primer · Processament 100% al dispositiu",
+    "title": "Eines Android enfocades a la velocitat i la privadesa",
+    "subtitle": "Des de transcodificació de vídeo i compressió de PDF fins a diagnòstic de xarxa i traducció de pantalla — utilitats pràctiques que respecten les teves dades i funcionen localment al teu dispositiu.",
+    "exploreBtn": "Explora les aplicacions",
+    "privacyBtn": "Polítiques de privadesa"
+  },
+  "stats": {
+    "apps": "Aplicacions actives",
+    "onDevice": "Processament local",
+    "languages": "Idiomes globals"
+  },
+  "catalog": {
+    "title": "Les nostres aplicacions",
+    "subtitle": "Explora totes les aplicacions Android per categoria o cerca per nom i funció.",
+    "searchPlaceholder": "Cerca aplicacions, funcions o nom del paquet...",
+    "emptyTitle": "No s'han trobat aplicacions",
+    "emptyDesc": "Prova una altra paraula clau o torna a Totes les aplicacions.",
+    "viewDetails": "Detalls",
+    "privacyLink": "Privadesa",
+    "version": "Versió",
+    "packageId": "ID del paquet",
+    "onDeviceBadge": "Al dispositiu",
+    "languageSearchPlaceholder": "Cerca entre 64 idiomes..."
+  },
+  "categories": {
+    "all": "Totes les aplicacions",
+    "media": "Multimèdia i vídeo",
+    "documents": "Documents i PDF",
+    "network": "Eines de xarxa",
+    "productivity": "Productivitat",
+    "education": "Educació"
+  },
+  "detail": {
+    "backHome": "← Torna a totes les aplicacions",
+    "featuresTitle": "Funcions principals",
+    "privacyTitle": "Privadesa i seguretat de dades",
+    "privacyDesc": "Llegeix la política de privadesa completa d'aquesta aplicació, incloent-hi permisos, detalls del processament local i informació sobre SDK de tercers.",
+    "openPrivacy": "Veure política de privadesa",
+    "googlePlay": "Google Play",
+    "comingSoon": "Properament a Google Play",
+    "copyPrivacyUrl": "Copia l'URL de privadesa",
+    "copied": "Copiat!",
+    "notFoundTitle": "Aplicació no trobada",
+    "notFoundDesc": "No s'ha pogut trobar l'aplicació sol·licitada al nostre catàleg."
+  },
+  "privacy": {
+    "pageTitle": "Política de privadesa",
+    "generalTitle": "Haiwaidao Apps — Política de privadesa general",
+    "generalSubtitle": "Selecciona una aplicació a continuació per veure la seva política de privadesa específica o llegeix els nostres principis generals de privadesa.",
+    "selectApp": "Selecciona l'aplicació:",
+    "generalOption": "Política general (totes les aplicacions)",
+    "effectiveDate": "Data d'entrada en vigor",
+    "lastUpdated": "Última actualització",
+    "developer": "Desenvolupador",
+    "packageName": "Nom del paquet",
+    "contactEmail": "Correu de contacte",
+    "backToApp": "← Torna als detalls de l'aplicació",
+    "backHome": "← Torna a l'inici",
+    "sections": {
+      "overview": "1. Resum",
+      "localProcessing": "2. Processament local i els teus fitxers",
+      "dataCollection": "3. Recollida de dades i serveis de tercers",
+      "permissions": "4. Permisos",
+      "userRights": "5. Les teves opcions i eliminació de dades",
+      "children": "6. Privadesa dels infants",
+      "changes": "7. Canvis en aquesta política",
+      "contact": "8. Contacta amb nosaltres"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (desenvolupat per SamGor) crea utilitats pràctiques per a Android dissenyades amb la privadesa com a eix central. Llevat que s'indiqui explícitament el contrari a la política específica d'una aplicació, les nostres eines processen els teus fitxers localment al teu dispositiu.",
+      "localProcessing": "No operem servidors de desenvolupador per pujar, emmagatzemar o analitzar els teus fitxers multimèdia, fotos, PDF o documents personals. Els fitxers que selecciones romanen al teu dispositiu sota el teu control.",
+      "dataCollection": "Les aplicacions gratuïtes poden integrar Google Mobile Ads (AdMob), Google UMP per a la gestió del consentiment, Firebase Analytics o Firebase Crashlytics per donar suport al desenvolupament i millorar l'estabilitat. Els teus fitxers personals mai s'inclouen en sol·licituds d'anuncis o analítiques.",
+      "permissions": "Cada aplicació només sol·licita els permisos d'Android estrictament necessaris per a les seves funcions bàsiques, com Storage Access Framework / MediaStore per als fitxers seleccionats per l'usuari.",
+      "userRights": "Pots esborrar la memòria cau i les dades de l'aplicació a la configuració d'Android, eliminar els fitxers de sortida en qualsevol moment, desinstal·lar l'aplicació o gestionar les preferències de consentiment d'anuncis a les opcions de privadesa integrades quan estiguin disponibles.",
+      "children": "Les nostres aplicacions no estan dirigides a menors de 13 anys. No recopilem conscientment informació personal de menors.",
+      "changes": "Podem actualitzar les nostres polítiques de privadesa periòdicament a mesura que evolucionen les aplicacions. Les actualitzacions es publicaran en aquesta pàgina amb una nova data d'última actualització.",
+      "contact": "Si tens qualsevol pregunta sobre privadesa o tractament de dades, contacta amb SamGor a anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Utilitats Android independents creades amb cura per SamGor.",
+    "quickLinks": "Enllaços ràpids",
+    "legal": "Legal i suport",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Tots els drets reservats."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Transcodificador local d'àudio i vídeo tot en un amb CLI personalitzada de FFmpeg.",
+      "description": "Impulsada per ffmpeg-kit-next, aquesta utilitat Android versàtil et permet convertir, comprimir, extreure àudio, ajustar la velocitat, combinar clips i executar ordres FFmpeg personalitzades totalment fora de línia al teu dispositiu.",
+      "features": [
+        "Converteix entre MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV i més",
+        "Compressió de vídeo, ajust de velocitat, combinació i mescla de música de fons",
+        "Mode de línia d'ordres FFmpeg personalitzat amb plantilles reutilitzables",
+        "Processament 100% local al dispositiu — els fitxers multimèdia mai surten del telèfon",
+        "Historial de processament i gestió flexible de carpetes de sortida"
+      ],
+      "privacyNote": "Tota la transcodificació de vídeo, àudio i imatges s'executa localment mitjançant biblioteques dinàmiques FFmpeg. Programari independent; no afiliat al projecte oficial FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Conjunt professional d'eines de diagnòstic i resolució de problemes de xarxa per a Android.",
+      "description": "Diagnostica problemes de Wi-Fi i xarxa mòbil en segons amb autodiagnòstic per capes en un toc, gràfics de Ping continus en temps real, comparació DNS, Traceroute, escaneig de ports TCP, comprovacions HTTP/TLS i descobriment de dispositius LAN.",
+      "features": [
+        "Autodiagnòstic automàtic de fallades de xarxa per capes en un toc",
+        "Ping continu en temps real amb gràfics interactius de latència",
+        "Comparació de resolució DNS, Traceroute i escàner de ports TCP",
+        "Inspecció de certificats HTTP/TLS i temps de resposta",
+        "Anàlisi de senyal Wi-Fi i escàner de dispositius de xarxa local (LAN)"
+      ],
+      "privacyNote": "Les proves de xarxa només les inicies tu i s'executen directament des del teu dispositiu. Els registres de diagnòstic romanen al dispositiu tret que els exportis o comparteixis manualment."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Compressor de PDF privat, 100% local, i editor de PDF complet.",
+      "description": "Comprimeix PDF a una mida objectiu o per lots, combina, divideix, extreu i organitza pàgines, converteix imatge a PDF o PDF a imatge, protegeix, desbloqueja, afegeix marques d'aigua o números de pàgina i elimina metadades — tot fora de línia.",
+      "features": [
+        "Compressió intel·ligent de PDF amb mida objectiu i mode per lots",
+        "Combina, divideix, extreu, reordena i elimina pàgines PDF",
+        "Imatge a PDF, PDF a imatge i extracció d'imatges incrustades",
+        "Protecció amb contrasenya, desbloqueig, marques d'aigua i numeració de pàgines",
+        "Elimina metadades sensibles de PDF amb processament 100% local"
+      ],
+      "privacyNote": "Els teus PDF i imatges es processen exclusivament al teu dispositiu Android i mai es pugen a cap servidor de desenvolupador."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Comprimeix, redimensiona i converteix fotos fora de línia sense pujades.",
+      "description": "Redueix la mida dels fitxers de fotos mantenint la qualitat visual, redimensiona o converteix entre JPEG, PNG i WebP completament fora de línia perquè les teves fotos personals no surtin mai del dispositiu.",
+      "features": [
+        "Compressió ràpida individual i per lots amb control de qualitat",
+        "Redimensiona fotos per dimensions personalitzades o percentatge",
+        "Converteix formats d'imatge entre JPEG, PNG i WebP",
+        "Previsualització de la mida del fitxer abans i després",
+        "Processament 100% fora de línia sense cap pujada al núvol"
+      ],
+      "privacyNote": "Les fotos seleccionades es comprimeixen i redimensionen localment al teu dispositiu. Les fotos originals romanen intactes tret que decideixis eliminar-les."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Redueix la mida dels vídeos localment mantenint la teva privadesa.",
+      "description": "Comprimeix ràpidament vídeos grans per estalviar espai d'emmagatzematge o compartir-los fàcilment en aplicacions de missatgeria. Ajusta la resolució, la taxa de bits i els valors predefinits de qualitat amb codificació local ràpida.",
+      "features": [
+        "Compressió de resolució i taxa de bits predefinida o personalitzada",
+        "Estimació de la mida del fitxer de sortida abans de comprimir",
+        "Codificació de vídeo local accelerada per maquinari",
+        "Compatible amb MP4, MOV, MKV i formats de vídeo mòbil habituals",
+        "Manté tots els teus vídeos personals estrictament al teu dispositiu"
+      ],
+      "privacyNote": "La compressió de vídeo es realitza íntegrament al teu dispositiu. No es puja cap fitxer de vídeo ni miniatura als servidors del desenvolupador."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Extreu àudio MP3 nítid de qualsevol vídeo de manera privada al teu dispositiu.",
+      "description": "Converteix vídeos en fitxers d'àudio MP3 d'alta qualitat en segons. Tria la taxa de bits, retalla segments d'àudio i desa'ls directament al dispositiu amb processament 100% local.",
+      "features": [
+        "Extracció ràpida d'àudio de vídeo a MP3",
+        "Opcions personalitzables de taxa de bits i qualitat d'àudio",
+        "Compatible amb MP4, MKV, AVI, MOV i més contenidors de vídeo",
+        "Interfície neta i lleugera amb desat instantani",
+        "Processament 100% local — no cal internet per a la conversió"
+      ],
+      "privacyNote": "L'extracció d'àudio funciona completament fora de línia al teu dispositiu. Els teus fitxers de vídeo i àudio no surten mai del telèfon."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Traducció de text en pantalla en temps real amb motors fora de línia, al núvol i d'IA.",
+      "description": "Tradueix text directament a la pantalla en jocs, còmics, aplicacions i pàgines web amb una bombolla flotant. Canvia amb flexibilitat entre OCR/traducció 100% fora de línia al dispositiu, API al núvol i motors de traducció d'IA.",
+      "features": [
+        "Superposició flotant per a traducció de pantalla instantània en temps real",
+        "Elecció flexible de motor: fora de línia al dispositiu, API al núvol o IA",
+        "Reconeixement de text OCR precís al dispositiu en múltiples escriptures",
+        "Modes de traducció d'àrea seleccionada i de pantalla completa",
+        "Funciona sense problemes en aplicacions, jocs i navegadors"
+      ],
+      "privacyNote": "La captura de pantalla només es produeix quan actives la traducció. En mode fora de línia, l'OCR i la traducció romanen 100% al dispositiu; si tries motors al núvol o d'IA, només s'envia el text reconegut al proveïdor de traducció escollit."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Converteix deures i textos en anglès en vídeos MP4 de lectura amb ressaltat de paraules.",
+      "description": "Crea àudios i vídeos MP4 atractius de lectura en anglès a partir de qualsevol text o deure, amb ressaltat paraula per paraula i repetició frase per frase per a una pràctica lingüística efectiva.",
+      "features": [
+        "Converteix textos i deures en anglès en vídeos MP4 de lectura",
+        "Ressaltat sincronitzat paraula per paraula estil karaoke",
+        "Mode de repetició frase per frase per practicar la pronunciació",
+        "Velocitat de parla, pauses i estil de subtítols personalitzables",
+        "Exporta vídeos MP4 localment per compartir fàcilment i estudiar fora de línia"
+      ],
+      "privacyNote": "El text introduït i els vídeos MP4 generats s'emmagatzemen localment al teu dispositiu. Els servidors del desenvolupador no recullen textos de deures ni vídeos exportats."
+    }
+  }
+}

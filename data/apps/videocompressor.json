@@ -1,0 +1,19 @@
+{
+  "slug": "videocompressor",
+  "packageId": "com.haiwaidao.videocompressor",
+  "version": "0.0.10",
+  "category": "media",
+  "accentColor": "#f59e0b",
+  "icon": "assets/images/apps/videocompressor/icon.png",
+  "fallbackGlyph": "VC",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-09-16",
+  "lastUpdated": "2026-09-16",
+  "permissions": [
+    "READ_MEDIA_VIDEO / Photo Picker",
+    "FOREGROUND_SERVICE (Background video compression)",
+    "INTERNET (Ads & Diagnostics only)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

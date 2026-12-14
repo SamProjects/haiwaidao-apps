@@ -1,0 +1,26 @@
+{
+  "slug": "ffmpegconver",
+  "packageId": "com.haiwaidao.ffmpegconver",
+  "version": "0.0.42",
+  "category": "media",
+  "accentColor": "#0ea5e9",
+  "icon": "assets/images/apps/ffmpegconver/icon.png",
+  "featureGraphic": "assets/images/apps/ffmpegconver/feature-graphic.png",
+  "screenshots": [
+    "assets/images/apps/ffmpegconver/screenshots/01.png",
+    "assets/images/apps/ffmpegconver/screenshots/02.png",
+    "assets/images/apps/ffmpegconver/screenshots/03.png",
+    "assets/images/apps/ffmpegconver/screenshots/04.png"
+  ],
+  "fallbackGlyph": "FF",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-08-21",
+  "lastUpdated": "2026-09-15",
+  "permissions": [
+    "READ_MEDIA_VIDEO / READ_MEDIA_AUDIO / READ_MEDIA_IMAGES",
+    "INTERNET (Ads & Diagnostics only)",
+    "FOREGROUND_SERVICE (Long-running transcoding)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Analytics", "Firebase Crashlytics"]
+}

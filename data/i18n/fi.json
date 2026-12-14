@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Yksityisyyttä kunnioittavat Android-työkalut",
+    "description": "Nopeat ja luotettavat laitteella toimivat Android-työkalut medialle, PDF-tiedostoille, verkoille, kääntämiseen ja oppimiseen SamGorilta."
+  },
+  "nav": {
+    "apps": "Sovellukset",
+    "privacy": "Tietosuojakäytäntö",
+    "contact": "Yhteystiedot",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Yksityisyys edellä · 100 % paikallinen käsittely",
+    "title": "Nopeuteen ja yksityisyyteen suunnitellut Android-työkalut",
+    "subtitle": "Videoiden muuntamisesta ja PDF-pakkauksesta verkkodiagnostiikkaan ja näytön kääntämiseen — käytännöllisiä työkaluja, jotka kunnioittavat tietojasi ja toimivat paikallisesti laitteellasi.",
+    "exploreBtn": "Tutustu sovelluksiin",
+    "privacyBtn": "Tietosuojakäytännöt"
+  },
+  "stats": {
+    "apps": "Aktiivista sovellusta",
+    "onDevice": "Paikallinen käsittely",
+    "languages": "Maailman kieltä"
+  },
+  "catalog": {
+    "title": "Sovelluksemme",
+    "subtitle": "Selaa kaikkia Android-sovelluksia kategorian mukaan tai hae nimellä ja ominaisuudella.",
+    "searchPlaceholder": "Hae sovelluksia, ominaisuuksia tai pakettinimeä...",
+    "emptyTitle": "Vastaavia sovelluksia ei löytynyt",
+    "emptyDesc": "Kokeile toista hakusanaa tai palaa näkymään Kaikki sovellukset.",
+    "viewDetails": "Tiedot",
+    "privacyLink": "Tietosuoja",
+    "version": "Versio",
+    "packageId": "Pakettitunnus",
+    "onDeviceBadge": "Laitteella",
+    "languageSearchPlaceholder": "Hae 64 kielestä..."
+  },
+  "categories": {
+    "all": "Kaikki sovellukset",
+    "media": "Media ja video",
+    "documents": "Asiakirjat ja PDF",
+    "network": "Verkkotyökalut",
+    "productivity": "Tuottavuus",
+    "education": "Koulutus"
+  },
+  "detail": {
+    "backHome": "← Takaisin kaikkiin sovelluksiin",
+    "featuresTitle": "Keskeiset ominaisuudet",
+    "privacyTitle": "Tietosuoja ja tietoturva",
+    "privacyDesc": "Lue tämän sovelluksen koko tietosuojakäytäntö, mukaan lukien käyttöoikeudet, paikallisen käsittelyn tiedot ja kolmannen osapuolen SDK-tiedot.",
+    "openPrivacy": "Näytä tietosuojakäytäntö",
+    "googlePlay": "Google Play",
+    "comingSoon": "Tulossa pian Google Playhin",
+    "copyPrivacyUrl": "Kopioi tietosuoja-URL",
+    "copied": "Kopioitu!",
+    "notFoundTitle": "Sovellusta ei löytynyt",
+    "notFoundDesc": "Pyydettyä sovellusta ei löytynyt luettelostamme."
+  },
+  "privacy": {
+    "pageTitle": "Tietosuojakäytäntö",
+    "generalTitle": "Haiwaidao Apps — Yleinen tietosuojakäytäntö",
+    "generalSubtitle": "Valitse sovellus alta nähdäksesi sen oman tietosuojakäytännön tai lue yleiset tietosuojaperiaatteemme.",
+    "selectApp": "Valitse sovellus:",
+    "generalOption": "Yleinen käytäntö (Kaikki sovellukset)",
+    "effectiveDate": "Voimaantulopäivä",
+    "lastUpdated": "Viimeksi päivitetty",
+    "developer": "Kehittäjä",
+    "packageName": "Pakettinimi",
+    "contactEmail": "Yhteyssähköposti",
+    "backToApp": "← Takaisin sovelluksen tietoihin",
+    "backHome": "← Takaisin etusivulle",
+    "sections": {
+      "overview": "1. Yleiskatsaus",
+      "localProcessing": "2. Paikallinen käsittely ja tiedostosi",
+      "dataCollection": "3. Tiedonkeruu ja kolmannen osapuolen palvelut",
+      "permissions": "4. Käyttöoikeudet",
+      "userRights": "5. Valintasi ja tietojen poistaminen",
+      "children": "6. Lasten yksityisyys",
+      "changes": "7. Muutokset tähän käytäntöön",
+      "contact": "8. Ota yhteyttä"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (kehittäjä SamGor) rakentaa käytännöllisiä Android-hyötysovelluksia yksityisyys etusijalla. Ellei sovelluksen omassa tietosuojakäytännössä nimenomaisesti toisin mainita, työkalumme käsittelevät tiedostosi paikallisesti laitteellasi.",
+      "localProcessing": "Emme ylläpidä kehittäjäpalvelimia henkilökohtaisten mediatiedostojesi, valokuviesi, PDF-tiedostojesi tai asiakirjojesi lataamiseen, tallentamiseen tai analysointiin. Valitsemasi tiedostot pysyvät laitteellasi sinun hallinnassasi.",
+      "dataCollection": "Ilmaiset sovellukset voivat integroida Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) suostumuksen hallintaan, Firebase Analyticsin tai Firebase Crashlyticsin kehityksen tukemiseksi ja vakauden parantamiseksi. Henkilökohtaisia tiedostojasi ei koskaan sisällytetä mainos- tai analytiikkapyyntöihin.",
+      "permissions": "Jokainen sovellus pyytää vain ydintoimintojensa kannalta välttämättömiä Android-käyttöoikeuksia, kuten Storage Access Framework / MediaStore käyttäjän valitsemille tiedostoille.",
+      "userRights": "Voit tyhjentää sovelluksen välimuistin/tiedot Androidin asetuksista, poistaa tulostiedostot milloin tahansa, poistaa sovelluksen tai hallita mainossuostumusasetuksia sovelluksen sisäisistä Tietosuoja-asetuksista soveltuvin osin.",
+      "children": "Sovelluksemme eivät ole suunnattu alle 13-vuotiaille lapsille. Emme tietoisesti kerää henkilötietoja lapsilta.",
+      "changes": "Voimme päivittää tietosuojakäytäntöjämme ajoittain sovellusten kehittyessä. Päivitykset julkaistaan tällä sivulla uudella 'Viimeksi päivitetty' -päivämäärällä.",
+      "contact": "Jos sinulla on kysyttävää tietosuojasta tai tietojen käsittelystä, ota yhteyttä SamGoriin osoitteessa anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "SamGorin huolella luomat itsenäiset Android-työkalut.",
+    "quickLinks": "Pikalinkit",
+    "legal": "Lakitiedot ja tuki",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Kaikki oikeudet pidätetään."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Monipuolinen paikallinen ääni- ja videomuunnin mukautetulla FFmpeg CLI:llä.",
+      "description": "ffmpeg-kit-next-kirjastoon perustuva monipuolinen Android-työkalu mahdollistaa muuntamisen, pakkaamisen, äänen erottamisen, nopeuden säätämisen, leikkeiden yhdistämisen ja mukautettujen FFmpeg-komentojen ajamisen täysin offline-tilassa laitteellasi.",
+      "features": [
+        "Muunna muotojen MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ja muiden välillä",
+        "Videon pakkaus, nopeuden säätö, yhdistäminen ja taustamusiikin miksaus",
+        "Sisäänrakennettu mukautettu FFmpeg-komentorivitila uudelleenkäytettävillä malleilla",
+        "100 % paikallinen käsittely laitteella — mediatiedostot eivät koskaan poistu puhelimestasi",
+        "Käsittelyhistoria ja joustava kohdekansion hallinta"
+      ],
+      "privacyNote": "Kaikki video-, ääni- ja kuvamuunnokset suoritetaan paikallisesti dynaamisten FFmpeg-kirjastojen avulla. Itsenäinen ohjelmisto; ei liity viralliseen FFmpeg-projektiin."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Ammattimainen Android-työkalupakki verkkodiagnostiikkaan ja vianmääritykseen.",
+      "description": "Diagnosoi Wi-Fi- ja mobiiliverkko-ongelmat sekunneissa yhden napautuksen kerrostetulla automaattidiagnoosilla, reaaliaikaisilla jatkuvilla Ping-kaavioilla, DNS-vertailulla, Traceroutella, TCP-porttiskannauksella, HTTP/TLS-tarkistuksilla ja LAN-laitteiden etsinnällä.",
+      "features": [
+        "Yhden napautuksen kerrostettu automaattinen verkkovikadiagnoosi",
+        "Reaaliaikainen jatkuva Ping interaktiivisilla viivekaavioilla",
+        "DNS-selvitysvertailu, Traceroute ja TCP-porttiskanneri",
+        "HTTP/TLS-varmenteiden tarkistus ja vasteajan mittaus",
+        "Wi-Fi-signaalianalyysi ja lähiverkon (LAN) laiteskanneri"
+      ],
+      "privacyNote": "Verkkotestit käynnistät vain sinä, ja ne ajetaan suoraan laitteeltasi. Diagnostiikkalokit pysyvät laitteellasi, ellet itse vie tai jaa niitä."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Yksityinen, 100 % laitteella toimiva PDF-pakkaaja ja täydellinen PDF-editori.",
+      "description": "Pakkaa PDF-tiedostoja tavoitekokoon tai eräajona, yhdistä, jaa, pura ja järjestä sivuja, muunna kuvia PDF:ksi tai PDF kuviksi, suojaa salasanalla, poista suojaus, lisää vesileimoja tai sivunumeroita ja poista metatiedot — kaikki offline-tilassa.",
+      "features": [
+        "Älykäs PDF-pakkaus tavoitetiedostokoolla ja erätilalla",
+        "Yhdistä, jaa, pura, järjestä uudelleen ja poista PDF-sivuja",
+        "Kuva PDF:ksi, PDF kuvaksi ja upotettujen kuvien purku",
+        "Salasanasuojaus, lukituksen poisto, vesileimat ja sivunumerointi",
+        "Poista arkaluonteiset PDF-metatiedot 100 % paikallisella käsittelyllä"
+      ],
+      "privacyNote": "PDF-tiedostosi ja kuvasi käsitellään yksinomaan Android-laitteellasi eikä niitä koskaan ladata kehittäjäpalvelimelle."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Pakkaa, muuta kokoa ja muunna valokuvia offline-tilassa ilman latauksia.",
+      "description": "Pienennä valokuvien tiedostokokoa kuvanlaadun säilyttäen, muuta mittoja tai muunna JPEG-, PNG- ja WebP-muotojen välillä täysin offline-tilassa, jotta henkilökohtaiset kuvasi eivät koskaan poistu laitteeltasi.",
+      "features": [
+        "Nopea yksittäisten ja erävalokuvien pakkaus laadun säädöllä",
+        "Muuta valokuvien kokoa mukautettujen mittojen tai prosentin mukaan",
+        "Muunna kuvamuotoja JPEG:n, PNG:n ja WebP:n välillä",
+        "Tiedostokoon esikatselu ennen ja jälkeen",
+        "100 % offline-käsittely ilman pilvilatauksia"
+      ],
+      "privacyNote": "Valitut valokuvat pakataan ja skaalataan paikallisesti laitteellasi. Alkuperäiset kuvat pysyvät koskemattomina, ellet itse poista niitä."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Pienennä videotiedostojen kokoa paikallisesti pitäen videosi yksityisinä.",
+      "description": "Pakkaa suuret videot nopeasti tallennustilan säästämiseksi tai helppoon jakamiseen viestisovelluksissa. Säädä resoluutiota, bittinopeutta ja laatuesiasetuksia nopealla laitepohjaisella koodauksella.",
+      "features": [
+        "Esiasetettu ja mukautettu resoluutio- ja bittinopeuspakkaus",
+        "Arvioi tulostiedoston koko ennen pakkaamista",
+        "Laitteistokiihdytetty paikallinen videokoodaus",
+        "Tukee MP4-, MOV-, MKV- ja yleisiä mobiilivideomuotoja",
+        "Pitää kaikki henkilökohtaiset videosi tiukasti laitteellasi"
+      ],
+      "privacyNote": "Videon pakkaus suoritetaan kokonaan laitteellasi. Videotiedostoja tai pikkukuvia ei ladata kehittäjäpalvelimille."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Erota kirkas MP3-ääni mistä tahansa videosta yksityisesti laitteellasi.",
+      "description": "Muunna videot laadukkaiksi MP3-äänitiedostoiksi sekunneissa. Valitse bittinopeus, leikkaa ääniosioita ja tallenna suoraan laitteellesi 100 % paikallisella käsittelyllä.",
+      "features": [
+        "Nopea äänen erotus videosta MP3-muotoon",
+        "Mukautettava äänen bittinopeus ja laatuasetukset",
+        "Tukee MP4-, MKV-, AVI-, MOV- ja muita videosäiliöitä",
+        "Selkeä, kevyt käyttöliittymä välittömällä tallennuksella",
+        "100 % paikallinen käsittely — muuntaminen ei vaadi internetiä"
+      ],
+      "privacyNote": "Äänen erotus toimii täysin offline-tilassa laitteellasi. Video- ja äänitiedostosi eivät koskaan poistu puhelimestasi."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Reaaliaikainen näytön tekstin käännös Offline-, Pilvi- ja Tekoäly-moottoreilla.",
+      "description": "Käännä tekstiä suoraan näytöltäsi peleissä, sarjakuvissa, sovelluksissa ja verkkosivuilla kelluvan kuplan avulla. Vaihda joustavasti 100 % offline-tilassa toimivan laitepohjaisen OCR/käännöksen, pilvi-API:en ja tekoälykäännösmoottorien välillä.",
+      "features": [
+        "Kelluva peittokuva välittömään reaaliaikaiseen näytön kääntämiseen",
+        "Joustava moottorivalinta: Offline laitteella, Cloud API tai Tekoäly",
+        "Tarkka laitepohjainen OCR-tekstintunnistus useille kirjoitusjärjestelmille",
+        "Aluevalinta- ja koko näytön käännöstilat",
+        "Toimii saumattomasti sovelluksissa, peleissä ja selaimissa"
+      ],
+      "privacyNote": "Näytön kaappaus tapahtuu vain, kun käynnistät käännöksen aktiivisesti. Offline-tilassa OCR ja käännös pysyvät 100 % laitteella; jos valitset Pilvi- tai Tekoäly-moottorin, vain tunnistettu teksti lähetetään valitsemallesi käännöspalveluntarjoajalle."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Muunna englannin läksyt ja tekstit sanakorostetuiksi lukuharjoitus-MP4-videoiksi.",
+      "description": "Luo innostavaa englanninkielistä ääntä ja MP4-lukuharjoitusvideoita mistä tahansa tekstistä tai läksystä — mukana sana sanalta -korostus ja lause lauseelta -toisto tehokkaaseen kieliharjoitteluun.",
+      "features": [
+        "Muunna englanninkieliset tekstit ja läksyt MP4-lukuharjoitusvideoiksi",
+        "Synkronoitu sana sanalta -korostus karaoketyyliin",
+        "Lause lauseelta -toistotila shadowing-harjoitteluun",
+        "Mukautettava puhenopeus, tauot ja selkeä tekstitystyyli",
+        "Vie MP4-videot paikallisesti helppoa jakamista ja offline-opiskelua varten"
+      ],
+      "privacyNote": "Syötetty teksti ja luodut MP4-videot tallennetaan paikallisesti laitteellesi. Kehittäjäpalvelimet eivät kerää läksytekstejä tai vietyjä videoita."
+    }
+  }
+}

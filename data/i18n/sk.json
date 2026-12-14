@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Nástroje pre Android zamerané na súkromie",
+    "description": "Rýchle a spoľahlivé lokálne nástroje pre Android na médiá, PDF, siete, preklady a učenie od SamGor."
+  },
+  "nav": {
+    "apps": "Aplikácie",
+    "privacy": "Zásady ochrany súkromia",
+    "contact": "Kontakt",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Súkromie na prvom mieste · 100 % spracovanie v zariadení",
+    "title": "Špecializované nástroje pre Android stvorené pre rýchlosť a súkromie",
+    "subtitle": "Od prevodu videa a kompresie PDF až po diagnostiku siete a preklad obrazovky — praktické nástroje, ktoré rešpektujú vaše dáta a fungujú lokálne v zariadení.",
+    "exploreBtn": "Preskúmať aplikácie",
+    "privacyBtn": "Zásady ochrany súkromia"
+  },
+  "stats": {
+    "apps": "Aktívne aplikácie",
+    "onDevice": "Lokálne spracovanie",
+    "languages": "Svetové jazyky"
+  },
+  "catalog": {
+    "title": "Naše aplikácie",
+    "subtitle": "Prehliadajte všetky aplikácie pre Android podľa kategórií alebo vyhľadávajte podľa názvu a funkcií.",
+    "searchPlaceholder": "Hľadať aplikácie, funkcie alebo názov balíka...",
+    "emptyTitle": "Nenašli sa žiadne zodpovedajúce aplikácie",
+    "emptyDesc": "Skúste iné kľúčové slovo alebo sa vráťte do sekcie Všetky aplikácie.",
+    "viewDetails": "Podrobnosti",
+    "privacyLink": "Súkromie",
+    "version": "Verzia",
+    "packageId": "ID balíka",
+    "onDeviceBadge": "V zariadení",
+    "languageSearchPlaceholder": "Hľadať v 64 jazykoch..."
+  },
+  "categories": {
+    "all": "Všetky aplikácie",
+    "media": "Médiá a video",
+    "documents": "Dokumenty a PDF",
+    "network": "Sieťové nástroje",
+    "productivity": "Produktivita",
+    "education": "Vzdelávanie"
+  },
+  "detail": {
+    "backHome": "← Späť na všetky aplikácie",
+    "featuresTitle": "Kľúčové funkcie",
+    "privacyTitle": "Súkromie a bezpečnosť dát",
+    "privacyDesc": "Prečítajte si kompletné zásady ochrany súkromia tejto aplikácie, vrátane povolení, podrobností o lokálnom spracovaní a informácií o SDK tretích strán.",
+    "openPrivacy": "Zobraziť zásady ochrany súkromia",
+    "googlePlay": "Google Play",
+    "comingSoon": "Už čoskoro na Google Play",
+    "copyPrivacyUrl": "Kopírovať URL zásad",
+    "copied": "Skopírované!",
+    "notFoundTitle": "Aplikácia sa nenašla",
+    "notFoundDesc": "Požadovaná aplikácia sa v našom katalógu nenašla."
+  },
+  "privacy": {
+    "pageTitle": "Zásady ochrany súkromia",
+    "generalTitle": "Haiwaidao Apps — Všeobecné zásady ochrany súkromia",
+    "generalSubtitle": "Vyberte aplikáciu nižšie na zobrazenie jej konkrétnych zásad ochrany súkromia, alebo si prečítajte naše všeobecné princípy ochrany súkromia.",
+    "selectApp": "Vyberte aplikáciu:",
+    "generalOption": "Všeobecné zásady (Všetky aplikácie)",
+    "effectiveDate": "Dátum účinnosti",
+    "lastUpdated": "Posledná aktualizácia",
+    "developer": "Vývojár",
+    "packageName": "Názov balíka",
+    "contactEmail": "Kontaktný e-mail",
+    "backToApp": "← Späť na podrobnosti aplikácie",
+    "backHome": "← Späť na domovskú stránku",
+    "sections": {
+      "overview": "1. Prehľad",
+      "localProcessing": "2. Lokálne spracovanie a vaše súbory",
+      "dataCollection": "3. Zber údajov a služby tretích strán",
+      "permissions": "4. Povolenia",
+      "userRights": "5. Vaše voľby a vymazanie údajov",
+      "children": "6. Súkromie detí",
+      "changes": "7. Zmeny týchto zásad",
+      "contact": "8. Kontaktujte nás"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (vyvíjané SamGor) vytvára praktické nástroje pre Android navrhnuté s dôrazom na súkromie. Pokiaľ konkrétne zásady ochrany súkromia danej aplikácie výslovne neuvádzajú inak, naše nástroje spracúvajú vaše súbory lokálne na vašom zariadení.",
+      "localProcessing": "Neprevádzkujeme vývojárske servery na nahrávanie, ukladanie ani analýzu vašich osobných médií, fotografií, PDF alebo dokumentov. Súbory, ktoré vyberiete, zostávajú na vašom zariadení pod vašou kontrolou.",
+      "dataCollection": "Bezplatné aplikácie môžu integrovať Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) na správu súhlasu, Firebase Analytics alebo Firebase Crashlytics na podporu vývoja a zlepšenie stability aplikácie. Vaše osobné súbory nikdy nie sú súčasťou reklamných ani analytických požiadaviek.",
+      "permissions": "Každá aplikácia vyžaduje iba povolenia systému Android nevyhnutne potrebné pre jej základné funkcie, napríklad Storage Access Framework / MediaStore pre súbory vybrané používateľom.",
+      "userRights": "Vyrovnávaciu pamäť/dáta aplikácie môžete vymazať v Nastaveniach Androidu, výstupné súbory kedykoľvek odstrániť, aplikáciu odinštalovať alebo spravovať predvoľby súhlasu s reklamami v možnostiach súkromia priamo v aplikácii, ak sú k dispozícii.",
+      "children": "Naše aplikácie nie sú určené deťom mladším ako 13 rokov. Vedome nezhromažďujeme osobné údaje detí.",
+      "changes": "Naše zásady ochrany súkromia môžeme z času na čas aktualizovať s vývojom aplikácií. Aktualizácie budú zverejnené na tejto stránke s upraveným dátumom „Posledná aktualizácia“.",
+      "contact": "Ak máte akékoľvek otázky týkajúce sa súkromia alebo nakladania s údajmi, kontaktujte prosím SamGor na adrese anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Nezávislé nástroje pre Android vytvorené so starostlivosťou od SamGor.",
+    "quickLinks": "Rýchle odkazy",
+    "legal": "Právne informácie a podpora",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Všetky práva vyhradené."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Všestranný lokálny prevodník zvuku a videa s vlastným FFmpeg CLI.",
+      "description": "Tento všestranný nástroj pre Android poháňaný ffmpeg-kit-next umožňuje prevádzať, komprimovať, extrahovať zvuk, upravovať rýchlosť, spájať klipy a spúšťať vlastné príkazy FFmpeg úplne offline na vašom zariadení.",
+      "features": [
+        "Prevod medzi MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV a ďalšími",
+        "Kompresia videa, úprava rýchlosti, spájanie a mixovanie hudby na pozadí",
+        "Vstavaný režim vlastného príkazového riadka FFmpeg s opakovane použiteľnými šablónami",
+        "100 % lokálne spracovanie v zariadení — mediálne súbory nikdy neopustia váš telefón",
+        "História spracovania a flexibilná správa výstupných priečinkov"
+      ],
+      "privacyNote": "Všetok prevod videa, zvuku a obrázkov prebieha lokálne prostredníctvom dynamických knižníc FFmpeg. Nezávislý softvér; nie je prepojený s oficiálnym projektom FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesionálna sada nástrojov na diagnostiku a riešenie sieťových problémov v Androide.",
+      "description": "Diagnostikujte problémy s Wi-Fi a mobilnou sieťou za pár sekúnd vďaka vrstvenej autodiagnostike jedným klepnutím, priebežným grafom Ping v reálnom čase, porovnaniu DNS, Traceroute, skenovaniu TCP portov, kontrolám HTTP/TLS a vyhľadávaniu zariadení v sieti LAN.",
+      "features": [
+        "Vrstvená automatická diagnostika sieťových chýb jedným klepnutím",
+        "Priebežný Ping v reálnom čase s interaktívnymi grafmi latencie",
+        "Porovnanie prekladu DNS, Traceroute a skener TCP portov",
+        "Kontrola certifikátov HTTP/TLS a meranie času odozvy",
+        "Analýza signálu Wi-Fi a skener zariadení v miestnej sieti (LAN)"
+      ],
+      "privacyNote": "Sieťové testy spúšťate iba vy a bežia priamo z vášho zariadenia. Diagnostické protokoly zostávajú v zariadení, kým ich ručne neexportujete alebo nezdieľate."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Súkromný, 100 % lokálny kompresor PDF a kompletný editor PDF.",
+      "description": "Komprimujte PDF na cieľovú veľkosť alebo dávkovo, spájajte, rozdeľujte, extrahujte a organizujte strany, prevádzajte obrázky do PDF alebo PDF do obrázkov, chráňte heslom, odomykajte, pridávajte vodoznaky či čísla strán a odstraňujte metadáta — všetko offline.",
+      "features": [
+        "Inteligentná kompresia PDF s cieľovou veľkosťou súboru a dávkovým režimom",
+        "Spájanie, rozdeľovanie, extrakcia, zmena poradia a mazanie strán PDF",
+        "Obrázok do PDF, PDF do obrázka a extrakcia vložených obrázkov",
+        "Ochrana heslom, odomknutie, vodoznak a číslovanie strán",
+        "Odstránenie citlivých metadát PDF so 100 % lokálnym spracovaním"
+      ],
+      "privacyNote": "Vaše súbory PDF a obrázky sa spracúvajú výlučne na vašom zariadení Android a nikdy sa nenahrávajú na žiadny vývojársky server."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Komprimujte, meňte veľkosť a prevádzajte fotografie offline bez nahrávania.",
+      "description": "Zmenšite veľkosť súborov fotografií pri zachovaní vizuálnej kvality, zmeňte rozmery alebo prevádzajte medzi formátmi JPEG, PNG a WebP úplne offline, aby vaše osobné fotografie nikdy neopustili zariadenie.",
+      "features": [
+        "Rýchla jednotlivá aj dávková kompresia fotografií s kontrolou kvality",
+        "Zmena veľkosti fotografií podľa vlastných rozmerov alebo percent",
+        "Prevod formátov obrázkov medzi JPEG, PNG a WebP",
+        "Náhľad veľkosti súboru pred a po kompresii",
+        "100 % offline spracovanie bez nahrávania do cloudu"
+      ],
+      "privacyNote": "Vybrané fotografie sa komprimujú a zmenšujú lokálne v zariadení. Pôvodné fotografie zostávajú nedotknuté, pokiaľ sa nerozhodnete ich odstrániť."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Zmenšite veľkosť video súborov lokálne pri zachovaní súkromia vašich videí.",
+      "description": "Rýchlo komprimujte veľké videá na úsporu miesta alebo jednoduché zdieľanie v komunikačných aplikáciách. Upravte rozlíšenie, dátový tok a predvoľby kvality s rýchlym kódovaním priamo v zariadení.",
+      "features": [
+        "Kompresia s predvoľbami aj vlastným rozlíšením a dátovým tokom",
+        "Odhad veľkosti výstupného súboru pred kompresiou",
+        "Hardvérovo akcelerované lokálne kódovanie videa",
+        "Podpora MP4, MOV, MKV a bežných mobilných formátov videa",
+        "Udržiava všetky vaše osobné videá výlučne na vašom zariadení"
+      ],
+      "privacyNote": "Kompresia videa prebieha výlučne na vašom zariadení. Žiadne video súbory ani miniatúry sa nenahrávajú na vývojárske servery."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Extrahujte čistý zvuk MP3 z akéhokoľvek videa súkromne na svojom zariadení.",
+      "description": "Premeňte videá na vysokokvalitné zvukové súbory MP3 za pár sekúnd. Vyberte dátový tok, orežte zvukové úseky a uložte priamo do zariadenia so 100 % lokálnym spracovaním.",
+      "features": [
+        "Rýchla extrakcia zvuku z videa do MP3",
+        "Prispôsobiteľný dátový tok zvuku a možnosti kvality",
+        "Podpora video kontajnerov MP4, MKV, AVI, MOV a ďalších",
+        "Prehľadné, ľahké rozhranie s okamžitým ukladaním",
+        "100 % lokálne spracovanie — na prevod nie je potrebný internet"
+      ],
+      "privacyNote": "Extrakcia zvuku beží úplne offline na vašom zariadení. Vaše video a audio súbory nikdy neopustia váš telefón."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Preklad textu na obrazovke v reálnom čase s offline, cloudovými a AI enginmi.",
+      "description": "Prekladajte text priamo na obrazovke v hrách, komiksoch, aplikáciách a na webových stránkach pomocou plávajúcej bubliny. Flexibilne prepínajte medzi 100 % offline OCR/prekladom v zariadení, cloudovými API a AI prekladovými enginmi.",
+      "features": [
+        "Plávajúce prekrytie na okamžitý preklad obrazovky v reálnom čase",
+        "Flexibilný výber enginu: Offline v zariadení, Cloud API alebo AI",
+        "Presné rozpoznávanie textu OCR v zariadení pre rôzne systémy písma",
+        "Režimy výberu oblasti a prekladu celej obrazovky",
+        "Funguje plynule v aplikáciách, hrách aj prehliadačoch"
+      ],
+      "privacyNote": "Snímanie obrazovky prebieha iba vtedy, keď aktívne spustíte preklad. V offline režime zostáva OCR aj preklad 100 % v zariadení; ak zvolíte cloudové alebo AI enginy, vybranému poskytovateľovi prekladu sa odošle iba rozpoznaný text."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Premeňte anglické domáce úlohy a texty na videá MP4 na spoločné čítanie so zvýrazňovaním slov.",
+      "description": "Vytvárajte pútavé anglické audio a MP4 videá na spoločné čítanie z akéhokoľvek textu alebo domácej úlohy, vrátane zvýrazňovania slovo po slove a opakovania vetu po vete na efektívne precvičovanie jazyka.",
+      "features": [
+        "Prevod anglických textov a domácich úloh na MP4 videá na spoločné čítanie",
+        "Synchronizované zvýrazňovanie slovo po slove v štýle karaoke",
+        "Režim opakovania vetu po vete na precvičovanie metódy shadowing",
+        "Prispôsobiteľná rýchlosť reči, pauzy a prehľadný štýl titulkov",
+        "Lokálny export MP4 videí na jednoduché zdieľanie a offline štúdium"
+      ],
+      "privacyNote": "Zadaný text a vygenerované MP4 videá sú uložené lokálne na vašom zariadení. Vývojárske servery nezhromažďujú žiadne texty úloh ani exportované videá."
+    }
+  }
+}

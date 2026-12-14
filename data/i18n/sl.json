@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Orodja za Android, osredotočena na zasebnost",
+    "description": "Hitra, zanesljiva lokalna orodja za Android za medije, datoteke PDF, omrežja, prevajanje in učenje razvijalca SamGor."
+  },
+  "nav": {
+    "apps": "Aplikacije",
+    "privacy": "Pravilnik o zasebnosti",
+    "contact": "Kontakt",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Zasebnost na prvem mestu · 100 % lokalna obdelava",
+    "title": "Osredotočena orodja za Android, zasnovana za hitrost in zasebnost",
+    "subtitle": "Od prekodiranja videoposnetkov in stiskanja datotek PDF do diagnostike omrežja in prevajanja zaslona — praktična orodja, ki spoštujejo vaše podatke in delujejo lokalno v vaši napravi.",
+    "exploreBtn": "Razišči aplikacije",
+    "privacyBtn": "Pravilniki o zasebnosti"
+  },
+  "stats": {
+    "apps": "Aktivne aplikacije",
+    "onDevice": "Lokalna obdelava",
+    "languages": "Svetovni jeziki"
+  },
+  "catalog": {
+    "title": "Naše aplikacije",
+    "subtitle": "Brskajte po vseh aplikacijah za Android po kategorijah ali iščite po imenu in funkcijah.",
+    "searchPlaceholder": "Išči aplikacije, funkcije ali ime paketa...",
+    "emptyTitle": "Ni ustreznih aplikacij",
+    "emptyDesc": "Poskusite z drugo ključno besedo ali preklopite nazaj na Vse aplikacije.",
+    "viewDetails": "Podrobnosti",
+    "privacyLink": "Zasebnost",
+    "version": "Različica",
+    "packageId": "ID paketa",
+    "onDeviceBadge": "V napravi",
+    "languageSearchPlaceholder": "Išči med 64 jeziki..."
+  },
+  "categories": {
+    "all": "Vse aplikacije",
+    "media": "Mediji in video",
+    "documents": "Dokumenti in PDF",
+    "network": "Omrežna orodja",
+    "productivity": "Produktivnost",
+    "education": "Izobraževanje"
+  },
+  "detail": {
+    "backHome": "← Nazaj na vse aplikacije",
+    "featuresTitle": "Ključne funkcije",
+    "privacyTitle": "Zasebnost in varnost podatkov",
+    "privacyDesc": "Preberite celoten pravilnik o zasebnosti za to aplikacijo, vključno z dovoljenji, podrobnostmi lokalne obdelave in razkritji kompletov SDK tretjih oseb.",
+    "openPrivacy": "Ogled pravilnika o zasebnosti",
+    "googlePlay": "Google Play",
+    "comingSoon": "Kmalu na Google Play",
+    "copyPrivacyUrl": "Kopiraj URL pravilnika",
+    "copied": "Kopirano!",
+    "notFoundTitle": "Aplikacija ni najdena",
+    "notFoundDesc": "Zahtevane aplikacije ni bilo mogoče najti v našem katalogu."
+  },
+  "privacy": {
+    "pageTitle": "Pravilnik o zasebnosti",
+    "generalTitle": "Haiwaidao Apps — Splošni pravilnik o zasebnosti",
+    "generalSubtitle": "Spodaj izberite aplikacijo za ogled njenega namenskega pravilnika o zasebnosti ali preberite naša splošna načela zasebnosti.",
+    "selectApp": "Izberite aplikacijo:",
+    "generalOption": "Splošni pravilnik (vse aplikacije)",
+    "effectiveDate": "Datum začetka veljavnosti",
+    "lastUpdated": "Nazadnje posodobljeno",
+    "developer": "Razvijalec",
+    "packageName": "Ime paketa",
+    "contactEmail": "Kontaktni e-poštni naslov",
+    "backToApp": "← Nazaj na podrobnosti aplikacije",
+    "backHome": "← Nazaj na domačo stran",
+    "sections": {
+      "overview": "1. Pregled",
+      "localProcessing": "2. Lokalna obdelava in vaše datoteke",
+      "dataCollection": "3. Zbiranje podatkov in storitve tretjih oseb",
+      "permissions": "4. Dovoljenja",
+      "userRights": "5. Vaše izbire in brisanje podatkov",
+      "children": "6. Zasebnost otrok",
+      "changes": "7. Spremembe tega pravilnika",
+      "contact": "8. Kontaktirajte nas"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (ki jih razvija SamGor) ustvarja praktične pripomočke za Android z zasebnostjo v jedru. Če v pravilniku o zasebnosti posamezne aplikacije ni izrecno navedeno drugače, naša orodja vaše datoteke obdelujejo lokalno v vaši napravi.",
+      "localProcessing": "Ne upravljamo razvijalskih strežnikov za nalaganje, shranjevanje ali analiziranje vaših osebnih medijev, fotografij, datotek PDF ali dokumentov. Izbrane datoteke ostanejo v vaši napravi pod vašim nadzorom.",
+      "dataCollection": "Brezplačne aplikacije lahko vključujejo Google Mobile Ads (AdMob), Google UMP za upravljanje soglasij, Firebase Analytics ali Firebase Crashlytics za podporo razvoju in izboljšanje stabilnosti aplikacij. Vaše osebne datoteke niso nikoli vključene v zahteve za oglase ali analitiko.",
+      "permissions": "Vsaka aplikacija zahteva le dovoljenja za Android, ki so nujno potrebna za njene osnovne funkcije, kot sta Storage Access Framework / MediaStore za datoteke, ki jih izbere uporabnik.",
+      "userRights": "Predpomnilnik in podatke aplikacije lahko kadarkoli počistite v nastavitvah Androida, izbrišete izhodne datoteke, odstranite aplikacijo ali upravljate nastavitve soglasja za oglase v možnostih zasebnosti znotraj aplikacije, kjer je to na voljo.",
+      "children": "Naše aplikacije niso namenjene otrokom, mlajšim od 13 let. Osebnih podatkov otrok ne zbiramo zavestno.",
+      "changes": "Naše pravilnike o zasebnosti lahko občasno posodobimo, ko se aplikacije razvijajo. Posodobitve bodo objavljene na tej strani s spremenjenim datumom zadnje posodobitve.",
+      "contact": "Če imate kakršnakoli vprašanja glede zasebnosti ali ravnanja s podatki, kontaktirajte SamGor na anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Neodvisna orodja za Android, skrbno ustvarjena s strani SamGor.",
+    "quickLinks": "Hitre povezave",
+    "legal": "Pravne informacije in podpora",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Vse pravice pridržane."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Vsestranski lokalni prekodirnik zvoka in videa s prilagojeno ukazno vrstico FFmpeg.",
+      "description": "To vsestransko orodje za Android, ki ga poganja ffmpeg-kit-next, omogoča pretvarjanje, stiskanje, izvleček zvoka, prilagajanje hitrosti, združevanje posnetkov in izvajanje lastnih ukazov FFmpeg popolnoma brez povezave v vaši napravi.",
+      "features": [
+        "Pretvarjanje med MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV in drugimi formati",
+        "Stiskanje videa, prilagajanje hitrosti, združevanje in dodajanje glasbe v ozadju",
+        "Vgrajen način ukazne vrstice FFmpeg po meri s predlogami za ponovno uporabo",
+        "100 % lokalna obdelava v napravi — medijske datoteke nikoli ne zapustijo vašega telefona",
+        "Zgodovina obdelave in prilagodljivo upravljanje izhodnih map"
+      ],
+      "privacyNote": "Vse prekodiranje videa, zvoka in slik poteka lokalno prek dinamičnih knjižnic FFmpeg. Neodvisna programska oprema; ni povezana z uradnim projektom FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesionalni komplet za diagnostiko in odpravljanje težav z omrežjem v Androidu.",
+      "description": "V nekaj sekundah diagnosticirajte težave z omrežjem Wi-Fi in mobilnim omrežjem s samodejno večplastno diagnostiko z enim dotikom, neprekinjenimi grafi Ping v realnem času, primerjavo DNS, Traceroute, skeniranjem vrat TCP, preverjanjem HTTP/TLS in odkrivanjem naprav LAN.",
+      "features": [
+        "Samodejna večplastna diagnostika omrežnih napak z enim dotikom",
+        "Neprekinjen Ping v realnem času z interaktivnimi grafi zakasnitve",
+        "Primerjava razreševanja DNS, Traceroute in skener vrat TCP",
+        "Pregled potrdil HTTP/TLS in merjenje odzivnega časa",
+        "Analiza signala Wi-Fi in skener naprav v lokalnem omrežju (LAN)"
+      ],
+      "privacyNote": "Omrežne teste sprožite izključno sami in tečejo neposredno iz vaše naprave. Diagnostični dnevniki ostanejo v vaši napravi, razen če jih ročno izvozite ali delite."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Zaseben, 100 % lokalen stiskalnik PDF in celovit urejevalnik datotek PDF.",
+      "description": "Stiskajte datoteke PDF na ciljno velikost ali v paketih, združujte, razdeljujte, izvlecite in organizirajte strani, pretvarjajte slike v PDF ali PDF v slike, zaščitite z geslom, odklenite, dodajte vodne žige ali številke strani in odstranite metapodatke — vse brez povezave.",
+      "features": [
+        "Pametno stiskanje PDF s ciljno velikostjo datoteke in paketnim načinom",
+        "Združevanje, razdeljevanje, izvleček, prerazporejanje in brisanje strani PDF",
+        "Slika v PDF, PDF v sliko in izvleček vdelanih slik",
+        "Zaščita z geslom, odklepanje, vodni žigi in številčenje strani",
+        "Odstranjevanje občutljivih metapodatkov PDF s 100 % lokalno obdelavo"
+      ],
+      "privacyNote": "Vaše datoteke PDF in slike se obdelujejo izključno v vaši napravi Android in se nikoli ne naložijo na noben razvijalski strežnik."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Stiskajte, spreminjajte velikost in pretvarjajte fotografije brez povezave in brez nalaganja.",
+      "description": "Zmanjšajte velikost fotografij ob ohranjanju vizualne kakovosti, spremenite dimenzije ali pretvarjajte med formati JPEG, PNG in WebP popolnoma brez povezave, da vaše osebne fotografije nikoli ne zapustijo naprave.",
+      "features": [
+        "Hitro posamično in paketno stiskanje fotografij z nadzorom kakovosti",
+        "Spreminjanje velikosti fotografij po meri ali v odstotkih",
+        "Pretvarjanje slikovnih formatov med JPEG, PNG in WebP",
+        "Predogled velikosti datoteke pred in po obdelavi",
+        "100 % obdelava brez povezave brez nalaganja v oblak"
+      ],
+      "privacyNote": "Izbrane fotografije se stiskajo in spreminjajo lokalno v vaši napravi. Izvirne fotografije ostanejo nedotaknjene, razen če jih sami izbrišete."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Zmanjšajte velikost videoposnetkov lokalno in ohranite svojo zasebnost.",
+      "description": "Hitro stisnite velike videoposnetke, da prihranite prostor za shranjevanje ali jih preprosto delite v aplikacijah za sporočanje. Prilagodite ločljivost, bitno hitrost in prednastavitve kakovosti s hitrim lokalnim kodiranjem.",
+      "features": [
+        "Prednastavljeno in prilagojeno stiskanje ločljivosti ter bitne hitrosti",
+        "Ocena velikosti izhodne datoteke pred stiskanjem",
+        "Strojno pospešeno lokalno kodiranje videa",
+        "Podpira MP4, MOV, MKV in pogoste mobilne video formate",
+        "Vsi vaši osebni videoposnetki ostanejo izključno v vaši napravi"
+      ],
+      "privacyNote": "Stiskanje videoposnetkov poteka v celoti v vaši napravi. Nobeni videoposnetki ali sličice se ne nalagajo na razvijalske strežnike."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Izvlecite čist zvok MP3 iz kateregakoli videoposnetka zasebno v svoji napravi.",
+      "description": "V nekaj sekundah spremenite videoposnetke v visokokakovostne zvočne datoteke MP3. Izberite bitno hitrost, obrežite zvočne izseke in shranite neposredno v napravo s 100 % lokalno obdelavo.",
+      "features": [
+        "Hiter izvleček zvoka iz videa v MP3",
+        "Prilagodljiva bitna hitrost in možnosti kakovosti zvoka",
+        "Podpira MP4, MKV, AVI, MOV in druge video vsebnike",
+        "Čist, lahek vmesnik s takojšnjim shranjevanjem",
+        "100 % lokalna obdelava — za pretvorbo ni potrebna internetna povezava"
+      ],
+      "privacyNote": "Izvleček zvoka poteka popolnoma brez povezave v vaši napravi. Vaše video in zvočne datoteke nikoli ne zapustijo vašega telefona."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Prevajanje besedila na zaslonu v realnem času z motorji brez povezave, v oblaku in z umetno inteligenco.",
+      "description": "Prevajajte besedilo neposredno na zaslonu v igrah, stripih, aplikacijah in na spletnih straneh s plavajočim mehurčkom. Prilagodljivo preklapljajte med 100 % lokalnim OCR/prevajanjem brez povezave, oblačnimi API-ji in prevajalnimi motorji AI.",
+      "features": [
+        "Plavajoči sloj za takojšnje prevajanje zaslona v realnem času",
+        "Prilagodljiva izbira motorja: lokalno brez povezave, oblačni API ali AI",
+        "Natančno lokalno prepoznavanje besedila OCR v več pisavah",
+        "Načina prevajanja izbranega območja in celotnega zaslona",
+        "Brezhibno delovanje v aplikacijah, igrah in brskalnikih"
+      ],
+      "privacyNote": "Zajem zaslona se izvede le, ko aktivno sprožite prevajanje. V načinu brez povezave OCR in prevajanje ostaneta 100 % v napravi; če izberete motorje v oblaku ali AI, se izbranemu ponudniku prevajanja pošlje le prepoznano besedilo."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Spremenite angleške domače naloge in besedila v videoposnetke MP4 z označevanjem besed.",
+      "description": "Ustvarite privlačne angleške zvočne posnetke in videoposnetke MP4 za skupno branje iz kateregakoli besedila ali domače naloge, z označevanjem besedo za besedo in ponavljanjem stavek za stavkom za učinkovito učenje jezika.",
+      "features": [
+        "Pretvorite angleške odlomke in domače naloge v videoposnetke MP4 za branje",
+        "Sinhronizirano označevanje besedo za besedo v slogu karaok",
+        "Način ponavljanja stavek za stavkom za vajo izgovorjave",
+        "Prilagodljiva hitrost govora, premori in jasen slog podnapisov",
+        "Lokalni izvoz videoposnetkov MP4 za enostavno deljenje in učenje brez povezave"
+      ],
+      "privacyNote": "Vneseno besedilo in ustvarjeni videoposnetki MP4 se shranjujejo lokalno v vaši napravi. Razvijalski strežniki ne zbirajo besedil domačih nalog ali izvoženih videoposnetkov."
+    }
+  }
+}

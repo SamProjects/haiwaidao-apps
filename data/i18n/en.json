@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Privacy-First Android Utilities",
+    "description": "Fast, reliable, on-device Android tools for media, PDFs, networking, translation, and learning by SamGor."
+  },
+  "nav": {
+    "apps": "Apps",
+    "privacy": "Privacy Policy",
+    "contact": "Contact",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privacy-First · 100% On-Device Processing",
+    "title": "Focused Android Tools Built for Speed & Privacy",
+    "subtitle": "From video transcoding and PDF compression to network diagnostics and screen translation — practical utilities that respect your data and work locally on your device.",
+    "exploreBtn": "Explore Apps",
+    "privacyBtn": "Privacy Policies"
+  },
+  "stats": {
+    "apps": "Active Apps",
+    "onDevice": "Local Processing",
+    "languages": "Global Languages"
+  },
+  "catalog": {
+    "title": "Our Apps",
+    "subtitle": "Browse all Android applications by category or search by name and feature.",
+    "searchPlaceholder": "Search apps, features, or package name...",
+    "emptyTitle": "No matching apps found",
+    "emptyDesc": "Try a different keyword or switch back to All Apps.",
+    "viewDetails": "Details",
+    "privacyLink": "Privacy",
+    "version": "Version",
+    "packageId": "Package ID",
+    "onDeviceBadge": "On-Device",
+    "languageSearchPlaceholder": "Search 64 languages..."
+  },
+  "categories": {
+    "all": "All Apps",
+    "media": "Media & Video",
+    "documents": "Documents & PDF",
+    "network": "Network Tools",
+    "productivity": "Productivity",
+    "education": "Education"
+  },
+  "detail": {
+    "backHome": "← Back to All Apps",
+    "featuresTitle": "Key Features",
+    "privacyTitle": "Privacy & Data Safety",
+    "privacyDesc": "Read the full privacy policy for this application, including permissions, local processing details, and third-party SDK disclosures.",
+    "openPrivacy": "View Privacy Policy",
+    "googlePlay": "Google Play",
+    "comingSoon": "Coming Soon on Google Play",
+    "copyPrivacyUrl": "Copy Privacy URL",
+    "copied": "Copied!",
+    "notFoundTitle": "App Not Found",
+    "notFoundDesc": "The requested application could not be found in our catalog."
+  },
+  "privacy": {
+    "pageTitle": "Privacy Policy",
+    "generalTitle": "Haiwaidao Apps — General Privacy Policy",
+    "generalSubtitle": "Select an application below to view its dedicated privacy policy, or read our general privacy principles.",
+    "selectApp": "Select Application:",
+    "generalOption": "General Policy (All Apps)",
+    "effectiveDate": "Effective Date",
+    "lastUpdated": "Last Updated",
+    "developer": "Developer",
+    "packageName": "Package Name",
+    "contactEmail": "Contact Email",
+    "backToApp": "← Back to App Details",
+    "backHome": "← Back to Home",
+    "sections": {
+      "overview": "1. Overview",
+      "localProcessing": "2. Local Processing & Your Files",
+      "dataCollection": "3. Data Collection & Third-Party Services",
+      "permissions": "4. Permissions",
+      "userRights": "5. Your Choices & Data Deletion",
+      "children": "6. Children's Privacy",
+      "changes": "7. Changes to This Policy",
+      "contact": "8. Contact Us"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (developed by SamGor) builds practical Android utility applications designed with privacy at their core. Unless explicitly stated otherwise in an app's specific privacy policy, our tools process your files locally on your device.",
+      "localProcessing": "We do not operate developer servers to upload, store, or analyze your personal media, photos, PDFs, or documents. Files you select remain on your device under your control.",
+      "dataCollection": "Free applications may integrate Google Mobile Ads (AdMob), Google User Messaging Platform (UMP) for consent management, Firebase Analytics, or Firebase Crashlytics to support development and improve app stability. Your personal files are never included in ad or analytics requests.",
+      "permissions": "Each app only requests Android permissions strictly necessary for its core features, such as Storage Access Framework / MediaStore for user-selected files.",
+      "userRights": "You can clear app cache/data in Android Settings, delete output files at any time, uninstall the app, or manage ad consent preferences through the in-app Privacy Options where applicable.",
+      "children": "Our applications are not directed to children under the age of 13. We do not knowingly collect personal information from children.",
+      "changes": "We may update our privacy policies from time to time as apps evolve. Updates will be posted on this page with a revised 'Last Updated' date.",
+      "contact": "If you have any questions about privacy or data handling, please contact SamGor at anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Independent Android utilities crafted with care by SamGor.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal & Support",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. All rights reserved."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "All-in-one local audio & video transcoder with custom FFmpeg CLI.",
+      "description": "Powered by ffmpeg-kit-next, this versatile Android utility lets you convert, compress, extract audio, adjust speed, merge clips, and run custom FFmpeg commands completely offline on your device.",
+      "features": [
+        "Convert between MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV and more",
+        "Video compression, speed adjustment, merging, and background music mixing",
+        "Built-in custom FFmpeg command-line mode with reusable templates",
+        "100% local on-device processing — media files never leave your phone",
+        "Processing history and flexible output folder management"
+      ],
+      "privacyNote": "All video, audio, and image transcoding runs locally via FFmpeg dynamic libraries. Independent software; not affiliated with the official FFmpeg project."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Professional Android network diagnostics & troubleshooting toolkit.",
+      "description": "Diagnose Wi-Fi and mobile network issues in seconds with one-tap layered auto-diagnosis, real-time continuous Ping charts, DNS lookup comparison, Traceroute, TCP port scanning, HTTP/TLS checks, and LAN device discovery.",
+      "features": [
+        "One-tap layered automatic network fault diagnosis",
+        "Real-time continuous Ping with interactive latency charts",
+        "DNS resolution comparison, Traceroute, and TCP port scanner",
+        "HTTP/TLS certificate inspection and response timing",
+        "Wi-Fi signal analysis and local area network (LAN) device scanner"
+      ],
+      "privacyNote": "Network tests are initiated only by you and run directly from your device. Diagnostic logs stay on your device unless you manually export or share them."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Private, 100% on-device PDF compressor and complete PDF editor.",
+      "description": "Compress PDFs to a target file size or in batches, merge, split, extract & organize pages, convert Image to PDF or PDF to Image, protect, unlock, add watermarks or page numbers, and strip metadata — all offline.",
+      "features": [
+        "Smart PDF compression with target file size and batch mode",
+        "Merge, split, extract, reorder, and delete PDF pages",
+        "Image to PDF, PDF to Image, and embedded image extraction",
+        "Password protect, unlock, watermark, and add page numbers",
+        "Remove sensitive PDF metadata with 100% local processing"
+      ],
+      "privacyNote": "Your PDFs and images are processed exclusively on your Android device and are never uploaded to any developer server."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Compress, resize, and convert photos offline with zero uploads.",
+      "description": "Reduce photo file sizes while preserving visual quality, resize dimensions, or convert between JPEG, PNG, and WebP formats completely offline so your personal photos never leave your device.",
+      "features": [
+        "Fast single and batch photo compression with quality control",
+        "Resize photos by custom dimensions or percentage",
+        "Convert image formats between JPEG, PNG, and WebP",
+        "Before-and-after file size preview",
+        "100% offline processing with zero cloud uploads"
+      ],
+      "privacyNote": "Selected photos are compressed and resized locally on your device. Original photos remain untouched unless you choose to delete them."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Shrink video file sizes locally while keeping your videos private.",
+      "description": "Quickly compress large videos to save storage space or share easily on messaging apps. Adjust resolution, bitrate, and quality presets with fast on-device encoding.",
+      "features": [
+        "Preset and custom resolution & bitrate compression",
+        "Estimate output file size before compressing",
+        "Hardware-accelerated local video encoding",
+        "Supports MP4, MOV, MKV, and common mobile video formats",
+        "Keeps all your personal videos strictly on your device"
+      ],
+      "privacyNote": "Video compression is performed entirely on your device. No video files or thumbnails are uploaded to developer servers."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Extract crisp MP3 audio from any video privately on your device.",
+      "description": "Turn videos into high-quality MP3 audio files in seconds. Choose bitrate, trim audio segments, and save directly to your device with 100% local processing.",
+      "features": [
+        "Fast video-to-MP3 audio extraction",
+        "Customizable audio bitrate and quality options",
+        "Supports MP4, MKV, AVI, MOV, and more video containers",
+        "Clean, lightweight interface with instant saving",
+        "100% local processing — no internet required for conversion"
+      ],
+      "privacyNote": "Audio extraction runs completely offline on your device. Your video and audio files never leave your phone."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Real-time on-screen text translation with Offline, Cloud, and AI engines.",
+      "description": "Translate text directly on your screen in games, comics, apps, and web pages with a floating bubble. Switch flexibly between 100% offline on-device OCR/translation, Cloud APIs, and AI translation engines.",
+      "features": [
+        "Floating overlay for instant real-time screen translation",
+        "Flexible engine choice: Offline on-device, Cloud API, or AI",
+        "Accurate on-device OCR text recognition across multiple scripts",
+        "Area selection and full-screen translation modes",
+        "Works seamlessly across apps, games, and browsers"
+      ],
+      "privacyNote": "Screen capture occurs only when you actively trigger translation. In Offline mode, OCR and translation stay 100% on-device; if you choose Cloud or AI engines, only the recognized text is sent to your chosen translation provider."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Turn English homework & text into word-highlighted read-along MP4 videos.",
+      "description": "Create engaging English read-along audio and MP4 videos from any text or homework assignment, complete with word-by-word highlighting and sentence-by-sentence repetition for effective language practice.",
+      "features": [
+        "Convert English passages and homework into read-along MP4 videos",
+        "Synchronized word-by-word karaoke-style highlighting",
+        "Sentence-by-sentence repeat mode for shadowing practice",
+        "Customizable speech rate, pauses, and clear subtitle styling",
+        "Export MP4 videos locally for easy sharing and offline study"
+      ],
+      "privacyNote": "Text input and generated MP4 videos are stored locally on your device. No homework text or exported videos are collected by developer servers."
+    }
+  }
+}

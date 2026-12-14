@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "海外岛应用 (Haiwaidao Apps) — 注重隐私的 Android 实用工具集",
+    "description": "由 SamGor 独立开发的 Android 实用工具，涵盖音视频转码压缩、PDF 处理、网络诊断、屏幕翻译与英语跟读，坚持本地处理与隐私优先。"
+  },
+  "nav": {
+    "apps": "全部应用",
+    "privacy": "隐私政策",
+    "contact": "联系我们",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "隐私优先 · 100% 设备本地处理",
+    "title": "专注高效与隐私的 Android 实用工具",
+    "subtitle": "从音视频转码压缩、PDF 全能工具箱到网络故障诊断与实时屏幕翻译——尊重您的数据，在设备本地快速完成处理。",
+    "exploreBtn": "浏览应用",
+    "privacyBtn": "查看隐私政策"
+  },
+  "stats": {
+    "apps": "活跃应用",
+    "onDevice": "本地离线处理",
+    "languages": "支持全球语言"
+  },
+  "catalog": {
+    "title": "应用列表",
+    "subtitle": "按分类筛选或搜索应用名称、功能关键词与包名。",
+    "searchPlaceholder": "搜索应用名称、功能或包名...",
+    "emptyTitle": "未找到匹配的应用",
+    "emptyDesc": "请尝试其他关键词，或切换回“全部应用”分类。",
+    "viewDetails": "查看详情",
+    "privacyLink": "隐私政策",
+    "version": "版本",
+    "packageId": "应用包名",
+    "onDeviceBadge": "本地处理",
+    "languageSearchPlaceholder": "搜索 64 种语言..."
+  },
+  "categories": {
+    "all": "全部应用",
+    "media": "音视频与图片",
+    "documents": "文档与 PDF",
+    "network": "网络工具",
+    "productivity": "效率工具",
+    "education": "学习教育"
+  },
+  "detail": {
+    "backHome": "← 返回应用列表",
+    "featuresTitle": "核心功能",
+    "privacyTitle": "隐私与数据安全",
+    "privacyDesc": "查看本应用的完整隐私声明，了解权限用途、本地处理机制及第三方 SDK 说明。",
+    "openPrivacy": "查看隐私声明",
+    "googlePlay": "Google Play 下载",
+    "comingSoon": "即将上架 Google Play",
+    "copyPrivacyUrl": "复制隐私政策链接",
+    "copied": "已复制！",
+    "notFoundTitle": "未找到该应用",
+    "notFoundDesc": "应用目录中不存在您请求的页面。"
+  },
+  "privacy": {
+    "pageTitle": "隐私政策",
+    "generalTitle": "海外岛应用 (Haiwaidao Apps) — 通用隐私声明",
+    "generalSubtitle": "请在下方选择具体应用以查看其专属隐私声明，或阅读我们的通用隐私原则。",
+    "selectApp": "选择应用：",
+    "generalOption": "通用隐私声明（所有应用）",
+    "effectiveDate": "生效日期",
+    "lastUpdated": "最近更新",
+    "developer": "开发者",
+    "packageName": "应用包名",
+    "contactEmail": "联系邮箱",
+    "backToApp": "← 返回应用详情",
+    "backHome": "← 返回首页",
+    "sections": {
+      "overview": "1. 概述",
+      "localProcessing": "2. 本地处理与您的文件",
+      "dataCollection": "3. 数据收集与第三方服务",
+      "permissions": "4. 应用权限说明",
+      "userRights": "5. 您的选择与数据删除",
+      "children": "6. 儿童隐私",
+      "changes": "7. 隐私声明的更新",
+      "contact": "8. 联系方式"
+    },
+    "generalBody": {
+      "overview": "海外岛应用（Haiwaidao Apps，由 SamGor 独立开发）致力于打造注重隐私的 Android 实用工具。除非具体应用的隐私声明中另有说明，我们的应用均优先在您的设备本地完成文件处理。",
+      "localProcessing": "我们不运营用于上传、存储或分析您个人视频、音频、图片或 PDF 文档的开发者服务器。您选择的文件始终保存在您的设备中并由您自行控制。",
+      "dataCollection": "免费应用可能集成 Google Mobile Ads（AdMob）、Google UMP（隐私同意管理）、Firebase Analytics 或 Firebase Crashlytics，用于支持应用开发与提升稳定性。您的个人文件绝不会包含在广告或分析请求中。",
+      "permissions": "每款应用仅申请实现核心功能所必需的 Android 权限，例如通过系统文件选择器 / MediaStore 读取用户主动选择的文件。",
+      "userRights": "您可以随时在 Android 系统设置中清除应用缓存与数据、删除输出文件、卸载应用，或在支持 UMP 的应用内通过“隐私选项”管理广告隐私选择。",
+      "children": "我们的应用并非专门面向 13 岁以下儿童设计，我们不会故意收集儿童的个人信息。",
+      "changes": "随着应用功能或适用法律的变化，我们可能不时更新隐私声明。更新后的版本将发布在本页面并更新“最近更新”日期。",
+      "contact": "如您对隐私声明或数据处理有任何疑问，请通过 anheiyouxia@gmail.com 联系开发者 SamGor。"
+    }
+  },
+  "footer": {
+    "tagline": "由 SamGor 独立设计与开发的 Android 实用工具集。",
+    "quickLinks": "快速导航",
+    "legal": "隐私与支持",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. 保留所有权利。"
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "全能音视频转码工具 (FFmpeg)",
+      "tagline": "全能本地音视频转码压缩工具，支持自定义 FFmpeg 命令行。",
+      "description": "基于 ffmpeg-kit-next 构建的全能 Android 音视频处理工具，支持格式转换、视频压缩、音频提取、变速、合并、背景音乐处理与自定义 FFmpeg 命令行，全程在设备本地离线运行。",
+      "features": [
+        "支持 MP4、MKV、MOV、WebM、MP3、AAC、FLAC、WAV 等多种格式互转",
+        "支持视频压缩、变速调整、视频合并与背景音乐混音",
+        "内置自定义 FFmpeg 命令行模式与可复用参数模板",
+        "100% 设备本地处理，您的媒体文件绝不上传至任何服务器",
+        "支持本地处理历史记录与灵活的输出目录管理"
+      ],
+      "privacyNote": "所有视频、音频和图片转码均通过 FFmpeg 动态库在设备本地完成。本应用为独立软件，并非 FFmpeg 官方产品。"
+    },
+    "netdoctor": {
+      "name": "NetDoctor 网络医生",
+      "tagline": "专业的 Android 网络故障诊断与网络工具箱。",
+      "description": "一键分层自动诊断 Wi-Fi 与移动网络故障，提供实时连续 Ping 延迟图表、DNS 解析对比、Traceroute 路由跟踪、TCP 端口扫描、HTTP/TLS 检测、Wi-Fi 分析与局域网设备扫描。",
+      "features": [
+        "一键分层自动诊断网络故障，快速定位问题根源",
+        "实时连续 Ping 测试与直观的延迟波动图表",
+        "支持 DNS 解析对比、Traceroute 路由跟踪与 TCP 端口扫描",
+        "HTTP/TLS 证书与连接耗时检测",
+        "Wi-Fi 信号分析与局域网 (LAN) 设备发现"
+      ],
+      "privacyNote": "所有网络测试均由您主动发起并在设备本地直接执行。诊断日志仅保存在本地，除非您手动导出或分享。"
+    },
+    "pdfcompressor": {
+      "name": "PDF 压缩与全能工具箱",
+      "tagline": "100% 本地私密的 PDF 压缩与全能编辑工具箱。",
+      "description": "支持按目标文件大小压缩与批量压缩 PDF，提供合并、拆分、提取与页面排序、图片转 PDF、PDF 转图片、提取图片、加密、解密、添加水印、页码以及清除元数据等全套离线功能。",
+      "features": [
+        "智能 PDF 压缩，支持指定目标大小与批量压缩",
+        "支持合并、拆分、提取、重排与删除 PDF 页面",
+        "支持图片转 PDF、PDF 转图片及提取内嵌图片",
+        "支持密码加密、解除保护、添加水印与页码",
+        "一键清除 PDF 敏感元数据，全程 100% 本地处理"
+      ],
+      "privacyNote": "您的 PDF 与图片文件仅在 Android 设备本地处理，绝不会上传到任何开发者服务器。"
+    },
+    "photocompressor": {
+      "name": "Photo Compressor 图片压缩",
+      "tagline": "离线压缩、缩放与转换图片格式，零数据上传。",
+      "description": "在保持清晰画质的同时大幅减小照片体积，支持调整图片尺寸以及 JPEG、PNG、WebP 格式互转，全程离线运行，保护您的个人照片隐私。",
+      "features": [
+        "支持单张与批量快速压缩，自由调节画质参数",
+        "按自定义分辨率或比例灵活缩放图片尺寸",
+        "支持 JPEG、PNG 与 WebP 图片格式互转",
+        "压缩前后文件体积直观对比",
+        "100% 离线本地处理，照片绝不离开您的设备"
+      ],
+      "privacyNote": "所选照片仅在设备本地进行压缩和缩放。除非您主动删除，否则原始照片不会被修改。"
+    },
+    "videocompressor": {
+      "name": "Video Compressor 视频压缩",
+      "tagline": "本地快速压缩大体积视频，保护隐私不上传。",
+      "description": "轻松缩小大体积视频文件，释放手机存储空间并方便社交分享。支持自定义分辨率、码率与画质预设，采用设备本地高效编码。",
+      "features": [
+        "提供多种画质预设及自定义分辨率与码率压缩",
+        "压缩前预估输出文件大小",
+        "支持设备硬件加速本地编码",
+        "兼容 MP4、MOV、MKV 等常见手机视频格式",
+        "所有视频严格保留在您的设备本地处理"
+      ],
+      "privacyNote": "视频压缩完全在您的设备本地执行，不会向开发者服务器上传任何视频文件或缩略图。"
+    },
+    "video2mp3": {
+      "name": "Video to MP3 视频转音频",
+      "tagline": "在设备本地快速、私密地从视频提取 MP3 音频。",
+      "description": "几秒钟即可将视频转换为高品质 MP3 音频文件。支持自定义码率与快速保存，全程 100% 设备本地处理，无需联网即可转换。",
+      "features": [
+        "极速从各类视频中提取 MP3 音频",
+        "支持自定义音频比特率与音质选项",
+        "兼容 MP4、MKV、AVI、MOV 等主流视频格式",
+        "界面简洁轻量，一键保存至本地目录",
+        "100% 本地离线处理，转换过程无需网络"
+      ],
+      "privacyNote": "音频提取完全在设备本地离线完成，您的视频和音频文件绝不会离开您的手机。"
+    },
+    "screentranslator": {
+      "name": "Screen Translator 屏幕翻译",
+      "tagline": "支持离线、云端 API 与 AI 引擎的实时屏幕文字翻译。",
+      "description": "通过悬浮球实时翻译游戏、漫画、应用与网页中的屏幕文字。支持在 100% 离线本地引擎、云端翻译 API 与 AI 大模型翻译引擎之间自由切换。",
+      "features": [
+        "悬浮窗快捷触发，实现即时屏幕文字翻译",
+        "自由切换离线本地引擎、云端 API 与 AI 翻译引擎",
+        "精准的本地 OCR 多语言文字识别",
+        "支持区域框选翻译与全屏翻译模式",
+        "无缝适配各类应用、游戏与浏览器"
+      ],
+      "privacyNote": "仅在您主动触发翻译时截取当前屏幕。在离线模式下，OCR 与翻译 100% 在本地完成；若您主动选择云端或 AI 引擎，仅将识别后的文本发送至您所选的翻译服务商。"
+    },
+    "readalongvideo": {
+      "name": "英语跟读视频 (ReadAlong Video)",
+      "tagline": "将英文作业与文本一键生成逐词高亮、分句跟读的 MP4 视频。",
+      "description": "专为英语学习与作业练习打造的跟读视频生成器，可将英文文章或作业文本转换为带逐词卡拉 OK 高亮、分句跟读的语音与 MP4 视频。",
+      "features": [
+        "将英文作业与文本快速生成跟读 MP4 视频",
+        "同步逐词高亮显示，跟读节奏清晰直观",
+        "支持分句重复跟读模式，助力口语与听力练习",
+        "可自定义语速、停顿间隔与字幕样式",
+        "本地导出 MP4 视频，方便分享与离线反复学习"
+      ],
+      "privacyNote": "您输入的文本与生成的 MP4 视频均保存在设备本地，开发者服务器不会收集任何作业文本或导出视频。"
+    }
+  }
+}

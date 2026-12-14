@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — 隱私優先的 Android 實用工具",
+    "description": "由 SamGor 打造的快速、可靠、本機端處理 Android 工具，涵蓋影音、PDF、網路診斷、螢幕翻譯與語言學習。"
+  },
+  "nav": {
+    "apps": "應用程式",
+    "privacy": "隱私權政策",
+    "contact": "聯絡我們",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "隱私優先 · 100% 本機端處理",
+    "title": "專注速度與隱私的 Android 實用工具",
+    "subtitle": "從影片轉檔與 PDF 壓縮，到網路診斷與螢幕翻譯——尊重您的資料、全程在裝置本機運作的實用工具。",
+    "exploreBtn": "探索應用程式",
+    "privacyBtn": "隱私權政策"
+  },
+  "stats": {
+    "apps": "上架應用",
+    "onDevice": "本機處理",
+    "languages": "支援語言"
+  },
+  "catalog": {
+    "title": "我們的應用程式",
+    "subtitle": "依分類瀏覽所有 Android 應用程式，或依名稱與功能搜尋。",
+    "searchPlaceholder": "搜尋應用程式、功能或套件名稱...",
+    "emptyTitle": "找不到符合的應用程式",
+    "emptyDesc": "請嘗試其他關鍵字，或切回「所有應用」。",
+    "viewDetails": "詳細資訊",
+    "privacyLink": "隱私權",
+    "version": "版本",
+    "packageId": "套件 ID",
+    "onDeviceBadge": "本機處理",
+    "languageSearchPlaceholder": "搜尋 64 種語言..."
+  },
+  "categories": {
+    "all": "所有應用",
+    "media": "影音媒體",
+    "documents": "文件與 PDF",
+    "network": "網路工具",
+    "productivity": "效率工具",
+    "education": "教育學習"
+  },
+  "detail": {
+    "backHome": "← 返回所有應用",
+    "featuresTitle": "主要功能",
+    "privacyTitle": "隱私與資料安全",
+    "privacyDesc": "閱讀此應用程式的完整隱私權政策，包含權限說明、本機處理細節與第三方 SDK 揭露。",
+    "openPrivacy": "檢視隱私權政策",
+    "googlePlay": "Google Play",
+    "comingSoon": "即將在 Google Play 推出",
+    "copyPrivacyUrl": "複製隱私權網址",
+    "copied": "已複製！",
+    "notFoundTitle": "找不到應用程式",
+    "notFoundDesc": "在我們的目錄中找不到您請求的應用程式。"
+  },
+  "privacy": {
+    "pageTitle": "隱私權政策",
+    "generalTitle": "Haiwaidao Apps — 通用隱私權政策",
+    "generalSubtitle": "請在下方選擇應用程式以檢視其專屬隱私權政策，或閱讀我們的通用隱私原則。",
+    "selectApp": "選擇應用程式：",
+    "generalOption": "通用政策（所有應用）",
+    "effectiveDate": "生效日期",
+    "lastUpdated": "最後更新",
+    "developer": "開發者",
+    "packageName": "套件名稱",
+    "contactEmail": "聯絡電子郵件",
+    "backToApp": "← 返回應用詳情",
+    "backHome": "← 返回首頁",
+    "sections": {
+      "overview": "1. 概述",
+      "localProcessing": "2. 本機處理與您的檔案",
+      "dataCollection": "3. 資料收集與第三方服務",
+      "permissions": "4. 權限說明",
+      "userRights": "5. 您的選擇與資料刪除",
+      "children": "6. 兒童隱私",
+      "changes": "7. 本政策的變更",
+      "contact": "8. 聯絡我們"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps（由 SamGor 開發）致力於打造以隱私為核心的實用 Android 工具應用程式。除非個別應用程式的專屬隱私權政策另有明確說明，我們的工具皆在您的裝置本機處理檔案。",
+      "localProcessing": "我們不營運開發者伺服器來上傳、儲存或分析您的個人影音、照片、PDF 或文件。您選取的檔案全程保留在您的裝置上，由您完全掌控。",
+      "dataCollection": "免費應用程式可能會整合 Google Mobile Ads (AdMob)、用於同意管理的 Google UMP (User Messaging Platform)、Firebase Analytics 或 Firebase Crashlytics，以支援開發並提升應用程式穩定性。您的個人檔案絕不會包含在廣告或分析請求中。",
+      "permissions": "每個應用程式僅要求核心功能絕對必要的 Android 權限，例如用於選取使用者檔案的 Storage Access Framework / MediaStore。",
+      "userRights": "您可以隨時在 Android 設定中清除應用程式快取/資料、刪除輸出檔案、解除安裝應用程式，或在支援的應用程式中透過內建的「隱私選項」管理廣告同意偏好。",
+      "children": "我們的應用程式並非針對 13 歲以下兒童設計，我們不會刻意收集兒童的個人資訊。",
+      "changes": "隨著應用程式演進，我們可能會不定期更新隱私權政策。更新內容將公佈於此頁面，並修訂「最後更新」日期。",
+      "contact": "如果您對隱私或資料處理有任何疑問，請透過 anheiyouxia@gmail.com 聯絡 SamGor。"
+    }
+  },
+  "footer": {
+    "tagline": "由 SamGor 用心打造的獨立 Android 實用工具。",
+    "quickLinks": "快速連結",
+    "legal": "法律與支援",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. 保留所有權利。"
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "影音轉檔工具 (FFmpeg)",
+      "tagline": "全功能本機影音轉檔工具，內建自訂 FFmpeg 命令列。",
+      "description": "採用 ffmpeg-kit-next 驅動，這款多功能的 Android 工具讓您完全離線在裝置上完成轉檔、壓縮、擷取音訊、調整倍速、合併片段，以及執行自訂 FFmpeg 指令。",
+      "features": [
+        "支援 MP4、MKV、MOV、WebM、MP3、AAC、FLAC、WAV 等多種格式互轉",
+        "影片壓縮、播放速度調整、片段合併與背景音樂混音",
+        "內建自訂 FFmpeg 命令列模式，支援可重複使用的範本",
+        "100% 本機端處理——影音檔案絕不離開您的手機",
+        "處理歷史紀錄與彈性的輸出資料夾管理"
+      ],
+      "privacyNote": "所有影片、音訊與圖片轉檔皆透過 FFmpeg 動態函式庫在本機執行。本軟體為獨立開發，與官方 FFmpeg 專案無關。"
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "專業的 Android 網路診斷與故障排除工具組。",
+      "description": "透過一鍵分層自動診斷、即時連續 Ping 圖表、DNS 解析比對、Traceroute、TCP 連接埠掃描、HTTP/TLS 檢測與區域網路裝置探索，在幾秒內排查 Wi-Fi 與行動網路問題。",
+      "features": [
+        "一鍵分層自動網路故障診斷",
+        "即時連續 Ping，搭配互動式延遲圖表",
+        "DNS 解析比對、Traceroute 與 TCP 連接埠掃描器",
+        "HTTP/TLS 憑證檢查與回應時間分析",
+        "Wi-Fi 訊號分析與區域網路 (LAN) 裝置掃描"
+      ],
+      "privacyNote": "網路測試僅由您主動發起並直接從您的裝置執行。除非您手動匯出或分享，否則診斷紀錄皆保留在您的裝置本機。"
+    },
+    "pdfcompressor": {
+      "name": "PDF 壓縮與工具箱",
+      "tagline": "私密、100% 本機處理的 PDF 壓縮與全方位編輯工具。",
+      "description": "將 PDF 壓縮至指定檔案大小或批次壓縮，並支援合併、分割、擷取與整理頁面、圖片轉 PDF 或 PDF 轉圖片、加密保護、解鎖、加入浮水印或頁碼，以及清除中繼資料——全程離線完成。",
+      "features": [
+        "智慧 PDF 壓縮，支援指定目標大小與批次模式",
+        "合併、分割、擷取、重新排序與刪除 PDF 頁面",
+        "圖片轉 PDF、PDF 轉圖片及內嵌圖片擷取",
+        "密碼保護、解鎖、浮水印與頁碼添加",
+        "100% 本機處理，安全移除敏感 PDF 中繼資料"
+      ],
+      "privacyNote": "您的 PDF 與圖片完全在您的 Android 裝置上處理，絕不會上傳至任何開發者伺服器。"
+    },
+    "photocompressor": {
+      "name": "照片壓縮工具",
+      "tagline": "離線壓縮、調整尺寸與轉換照片格式，零上傳更安心。",
+      "description": "在維持畫質的同時縮減照片檔案大小、調整解析度尺寸，或在 JPEG、PNG 與 WebP 格式之間轉換；全程離線運作，讓您的個人照片絕不離開裝置。",
+      "features": [
+        "快速的單張與批次照片壓縮，可自訂畫質控制",
+        "依自訂像素尺寸或百分比調整照片大小",
+        "支援 JPEG、PNG 與 WebP 圖片格式互轉",
+        "壓縮前後檔案大小即時預覽",
+        "100% 離線處理，零雲端上傳"
+      ],
+      "privacyNote": "選取的照片皆在您的裝置本機進行壓縮與縮放。除非您自行選擇刪除，否則原始照片將保持完整不受更動。"
+    },
+    "videocompressor": {
+      "name": "影片壓縮工具",
+      "tagline": "在本機縮小影片檔案大小，同時守護您的影片隱私。",
+      "description": "快速壓縮大型影片以節省儲存空間，或輕鬆透過通訊軟體分享。透過快速的本機編碼，自由調整解析度、位元率與畫質預設。",
+      "features": [
+        "提供預設與自訂解析度及位元率壓縮選項",
+        "壓縮前即可預估輸出檔案大小",
+        "硬體加速的本機影片編碼",
+        "支援 MP4、MOV、MKV 與常見行動裝置影片格式",
+        "所有個人影片嚴格保留在您的裝置上"
+      ],
+      "privacyNote": "影片壓縮完全在您的裝置上執行，不會將任何影片檔案或縮圖上傳至開發者伺服器。"
+    },
+    "video2mp3": {
+      "name": "影片轉 MP3",
+      "tagline": "在裝置上私密地從任何影片擷取清晰 MP3 音訊。",
+      "description": "幾秒內將影片轉換為高品質 MP3 音訊檔。可自訂位元率、剪輯音訊片段，並以 100% 本機處理直接儲存至您的裝置。",
+      "features": [
+        "快速的影片轉 MP3 音訊擷取",
+        "可自訂音訊位元率與音質選項",
+        "支援 MP4、MKV、AVI、MOV 等多種影片容器格式",
+        "簡潔輕量的介面，支援即時儲存",
+        "100% 本機處理——轉檔無需網際網路連線"
+      ],
+      "privacyNote": "音訊擷取完全在您的裝置離線執行，您的影片與音訊檔案絕不會離開手機。"
+    },
+    "screentranslator": {
+      "name": "螢幕翻譯工具",
+      "tagline": "結合離線、雲端與 AI 引擎的即時螢幕文字翻譯。",
+      "description": "透過懸浮球直接翻譯遊戲、漫畫、應用程式與網頁上的螢幕文字。彈性切換 100% 離線本機 OCR/翻譯、雲端 API 或 AI 翻譯引擎。",
+      "features": [
+        "懸浮視窗覆蓋，實現即時螢幕翻譯",
+        "彈性選擇引擎：本機離線、雲端 API 或 AI",
+        "精準的本機 OCR 文字辨識，支援多種文字系統",
+        "支援區域選取與全螢幕翻譯模式",
+        "在各式應用程式、遊戲與瀏覽器間順暢運作"
+      ],
+      "privacyNote": "僅在您主動觸發翻譯時才會擷取螢幕畫面。在離線模式下，OCR 與翻譯 100% 於本機完成；若您選擇雲端或 AI 引擎，僅會將辨識出的文字傳送至您選定的翻譯服務供應商。"
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "將英文作業與文章轉換為逐字高亮跟讀 MP4 影片。",
+      "description": "將任何英文文章或課後作業製作成生動的跟讀音訊與 MP4 影片，搭配逐字高亮顯示與逐句重複播放功能，讓語言練習更有效率。",
+      "features": [
+        "將英文短文與作業轉換為跟讀 MP4 影片",
+        "同步逐字卡拉 OK 式高亮標示",
+        "逐句重複模式，專為影子跟讀練習設計",
+        "可自訂語速、停頓時間與清晰的字幕樣式",
+        "本機匯出 MP4 影片，方便分享與離線學習"
+      ],
+      "privacyNote": "輸入的文字與產生的 MP4 影片皆儲存在您的裝置本機，開發者伺服器不會收集任何作業文字或匯出的影片。"
+    }
+  }
+}

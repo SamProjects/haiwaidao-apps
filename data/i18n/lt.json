@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Privatumą gerbiančios Android priemonės",
+    "description": "Greitos, patikimos, įrenginyje veikiančios Android priemonės medijai, PDF failams, tinklui, vertimui ir mokymuisi iš SamGor."
+  },
+  "nav": {
+    "apps": "Programėlės",
+    "privacy": "Privatumo politika",
+    "contact": "Kontaktai",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privatumas pirmiausia · 100 % apdorojimas įrenginyje",
+    "title": "Tikslingi Android įrankiai, sukurti greičiui ir privatumui",
+    "subtitle": "Nuo vaizdo perkodavimo ir PDF glaudinimo iki tinklo diagnostikos ir ekrano vertimo — praktiškos priemonės, kurios gerbia jūsų duomenis ir veikia lokaliai jūsų įrenginyje.",
+    "exploreBtn": "Naršyti programėles",
+    "privacyBtn": "Privatumo politikos"
+  },
+  "stats": {
+    "apps": "Aktyvios programėlės",
+    "onDevice": "Lokali apdoroja",
+    "languages": "Pasaulio kalbos"
+  },
+  "catalog": {
+    "title": "Mūsų programėlės",
+    "subtitle": "Naršykite visas Android programėles pagal kategoriją arba ieškokite pagal pavadinimą ir funkcijas.",
+    "searchPlaceholder": "Ieškoti programėlių, funkcijų ar paketo pavadinimo...",
+    "emptyTitle": "Atitinkančių programėlių nerasta",
+    "emptyDesc": "Išbandykite kitą raktažodį arba grįžkite į Visos programėlės.",
+    "viewDetails": "Išsamiau",
+    "privacyLink": "Privatumas",
+    "version": "Versija",
+    "packageId": "Paketo ID",
+    "onDeviceBadge": "Įrenginyje",
+    "languageSearchPlaceholder": "Ieškoti tarp 64 kalbų..."
+  },
+  "categories": {
+    "all": "Visos programėlės",
+    "media": "Medija ir vaizdo įrašai",
+    "documents": "Dokumentai ir PDF",
+    "network": "Tinklo įrankiai",
+    "productivity": "Produktyvumas",
+    "education": "Švietimas"
+  },
+  "detail": {
+    "backHome": "← Grįžti į visas programėles",
+    "featuresTitle": "Pagrindinės funkcijos",
+    "privacyTitle": "Privatumas ir duomenų sauga",
+    "privacyDesc": "Perskaitykite visą šios programėlės privatumo politiką, įskaitant leidimus, lokalaus apdorojimo detales ir trečiųjų šalių SDK informaciją.",
+    "openPrivacy": "Peržiūrėti privatumo politiką",
+    "googlePlay": "Google Play",
+    "comingSoon": "Netrukus Google Play",
+    "copyPrivacyUrl": "Kopijuoti privatumo URL",
+    "copied": "Nukopijuota!",
+    "notFoundTitle": "Programėlė nerasta",
+    "notFoundDesc": "Ieškomos programėlės nepavyko rasti mūsų kataloge."
+  },
+  "privacy": {
+    "pageTitle": "Privatumo politika",
+    "generalTitle": "Haiwaidao Apps — Bendroji privatumo politika",
+    "generalSubtitle": "Pasirinkite programėlę žemiau, kad peržiūrėtumėte jos privatumo politiką, arba perskaitykite mūsų bendruosius privatumo principus.",
+    "selectApp": "Pasirinkite programėlę:",
+    "generalOption": "Bendroji politika (visos programėlės)",
+    "effectiveDate": "Įsigaliojimo data",
+    "lastUpdated": "Paskutinį kartą atnaujinta",
+    "developer": "Kūrėjas",
+    "packageName": "Paketo pavadinimas",
+    "contactEmail": "Kontaktinis el. paštas",
+    "backToApp": "← Grįžti į programėlės aprašymą",
+    "backHome": "← Grįžti į pradžią",
+    "sections": {
+      "overview": "1. Apžvalga",
+      "localProcessing": "2. Lokalus apdorojimas ir jūsų failai",
+      "dataCollection": "3. Duomenų rinkimas ir trečiųjų šalių paslaugos",
+      "permissions": "4. Leidimai",
+      "userRights": "5. Jūsų pasirinkimai ir duomenų ištrynimas",
+      "children": "6. Vaikų privatumas",
+      "changes": "7. Šios politikos pakeitimai",
+      "contact": "8. Susisiekite su mumis"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (kurias sukūrė SamGor) kuria praktiškas Android priemones, kurių pagrindas — privatumas. Jei konkrečios programėlės privatumo politikoje nenurodyta kitaip, mūsų įrankiai apdoroja jūsų failus lokaliai jūsų įrenginyje.",
+      "localProcessing": "Mes nenaudojame kūrėjo serverių jūsų asmeninei medijai, nuotraukoms, PDF ar dokumentams įkelti, saugoti ar analizuoti. Pasirinkti failai lieka jūsų įrenginyje ir jūsų kontrolėje.",
+      "dataCollection": "Nemokamose programėlėse gali būti integruotos Google Mobile Ads (AdMob), Google UMP sutikimų valdymui, Firebase Analytics arba Firebase Crashlytics, kad būtų remiamas kūrimas ir gerinamas stabilumas. Jūsų asmeniniai failai niekada neįtraukiami į reklamų ar analitikos užklausas.",
+      "permissions": "Kiekviena programėlė prašo tik tų Android leidimų, kurie yra būtini jos pagrindinėms funkcijoms, pavyzdžiui, Storage Access Framework / MediaStore vartotojo pasirinktiems failams.",
+      "userRights": "Galite išvalyti programėlės talpyklą ir duomenis Android nustatymuose, bet kada ištrinti išvesties failus, pašalinti programėlę arba tvarkyti reklamų sutikimo parinktis programėlės privatumo nustatymuose, kur tai taikoma.",
+      "children": "Mūsų programėlės nėra skirtos vaikams iki 13 metų. Mes sąmoningai nerenkame asmeninės informacijos iš vaikų.",
+      "changes": "Kartais galime atnaujinti savo privatumo politikas, kai programėlės tobulėja. Atnaujinimai bus paskelbti šiame puslapyje su pakeista paskutinio atnaujinimo data.",
+      "contact": "Jei turite klausimų apie privatumą ar duomenų tvarkymą, susisiekite su SamGor el. paštu anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Nepriklausomi Android įrankiai, kruopščiai sukurti SamGor.",
+    "quickLinks": "Greitosios nuorodos",
+    "legal": "Teisinė informacija ir pagalba",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Visos teisės saugomos."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Viskas viename lokalus garso ir vaizdo perkoduotojas su pasirinktine FFmpeg CLI.",
+      "description": "Veikianti su ffmpeg-kit-next, ši universali Android priemonė leidžia konvertuoti, glaudinti, išskirti garsą, keisti greitį, sujungti klipus ir vykdyti pasirinktines FFmpeg komandas visiškai be interneto jūsų įrenginyje.",
+      "features": [
+        "Konvertuokite tarp MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ir kitų formatų",
+        "Vaizdo glaudinimas, greičio reguliavimas, sujungimas ir foninės muzikos maišymas",
+        "Integruotas pasirinktinis FFmpeg komandinės eilutės režimas su pakartotinai naudojamais šablonais",
+        "100 % lokalus apdorojimas įrenginyje — medijos failai niekada nepalieka jūsų telefono",
+        "Apdorojimo istorija ir lankstus išvesties aplankų valdymas"
+      ],
+      "privacyNote": "Visas vaizdo, garso ir vaizdų perkodavimas vyksta lokaliai per FFmpeg dinamines bibliotekas. Nepriklausoma programinė įranga; nesusijusi su oficialiu FFmpeg projektu."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesionalus Android tinklo diagnostikos ir trikčių šalinimo įrankių rinkinys.",
+      "description": "Per kelias sekundes diagnozuokite Wi-Fi ir mobiliojo tinklo problemas naudodami vieno paspaudimo sluoksniuotą automatinę diagnostiką, nuolatines realaus laiko Ping diagramas, DNS paieškos palyginimą, Traceroute, TCP prievadų skenavimą, HTTP/TLS patikras ir LAN įrenginių paiešką.",
+      "features": [
+        "Vieno paspaudimo sluoksniuota automatinė tinklo trikčių diagnostika",
+        "Nuolatinis realaus laiko Ping su interaktyviomis delsos diagramomis",
+        "DNS skiriamosios gebos palyginimas, Traceroute ir TCP prievadų skeneris",
+        "HTTP/TLS sertifikatų tikrinimas ir atsako laiko matavimas",
+        "Wi-Fi signalo analizė ir vietinio tinklo (LAN) įrenginių skeneris"
+      ],
+      "privacyNote": "Tinklo testus inicijuojate tik jūs ir jie vykdomi tiesiogiai iš jūsų įrenginio. Diagnostikos žurnalai lieka jūsų įrenginyje, nebent juos patys eksportuojate ar bendrinate."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privatus, 100 % įrenginyje veikiantis PDF glaudintuvas ir visapusiškas PDF redaktorius.",
+      "description": "Glaudinkite PDF failus iki tikslinio dydžio arba paketais, sujunkite, padalinkite, išskirkite ir tvarkykite puslapius, konvertuokite vaizdus į PDF arba PDF į vaizdus, apsaugokite, atrakinkite, pridėkite vandens ženklus ar puslapių numerius ir pašalinkite metaduomenis — viskas be interneto.",
+      "features": [
+        "Išmanusis PDF glaudinimas su tiksliniu failo dydžiu ir paketiniu režimu",
+        "PDF puslapių sujungimas, padalijimas, išskyrimas, pertvarkymas ir trynimas",
+        "Vaizdas į PDF, PDF į vaizdą ir įterptųjų vaizdų išskyrimas",
+        "Apsauga slaptažodžiu, atrakinimas, vandens ženklai ir puslapių numeravimas",
+        "Jautrių PDF metaduomenų šalinimas su 100 % lokaliu apdorojimu"
+      ],
+      "privacyNote": "Jūsų PDF failai ir vaizdai apdorojami išskirtinai jūsų Android įrenginyje ir niekada neįkeliami į jokį kūrėjo serverį."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Glaudinkite, keiskite dydį ir konvertuokite nuotraukas be interneto ir be įkėlimų.",
+      "description": "Sumažinkite nuotraukų failų dydį išsaugodami vaizdo kokybę, pakeiskite matmenis arba konvertuokite tarp JPEG, PNG ir WebP formatų visiškai be interneto, kad asmeninės nuotraukos niekada nepaliktų jūsų įrenginio.",
+      "features": [
+        "Greitas pavienis ir paketinis nuotraukų glaudinimas su kokybės kontrole",
+        "Nuotraukų dydžio keitimas pagal pasirinktus matmenis arba procentus",
+        "Vaizdo formatų konvertavimas tarp JPEG, PNG ir WebP",
+        "Failo dydžio peržiūra prieš ir po glaudinimo",
+        "100 % apdorojimas be interneto, be jokio įkėlimo į debesį"
+      ],
+      "privacyNote": "Pasirinktos nuotraukos glaudinamos ir jų dydis keičiamas lokaliai jūsų įrenginyje. Originalios nuotraukos lieka nepaliestos, nebent pasirinksite jas ištrinti."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Sumažinkite vaizdo įrašų failų dydį lokaliai, išsaugodami savo privatumą.",
+      "description": "Greitai suglaudinkite didelius vaizdo įrašus, kad sutaupytumėte vietos arba lengvai bendrintumėte susirašinėjimo programėlėse. Reguliuokite skiriamąją gebą, bitų spartą ir kokybės nustatymus naudodami greitą lokalų kodavimą.",
+      "features": [
+        "Iš anksto nustatytas ir pasirinktinis skiriamosios gebos bei bitų spartos glaudinimas",
+        "Išvesties failo dydžio įvertinimas prieš glaudinimą",
+        "Aparatine įranga paspartintas lokalus vaizdo kodavimas",
+        "Palaiko MP4, MOV, MKV ir populiarius mobiliųjų vaizdo įrašų formatus",
+        "Visi jūsų asmeniniai vaizdo įrašai lieka tik jūsų įrenginyje"
+      ],
+      "privacyNote": "Vaizdo įrašų glaudinimas atliekamas tik jūsų įrenginyje. Jokie vaizdo failai ar miniatiūros neįkeliami į kūrėjo serverius."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Išskirkite aiškų MP3 garsą iš bet kurio vaizdo įrašo privačiai savo įrenginyje.",
+      "description": "Per kelias sekundes paverskite vaizdo įrašus aukštos kokybės MP3 garso failais. Pasirinkite bitų spartą, apkarpykite garso ištraukas ir išsaugokite tiesiogiai įrenginyje su 100 % lokaliu apdorojimu.",
+      "features": [
+        "Greitas garso išskyrimas iš vaizdo įrašo į MP3",
+        "Pasirinktinė garso bitų sparta ir kokybės parinktys",
+        "Palaiko MP4, MKV, AVI, MOV ir kitus vaizdo konteinerius",
+        "Švari, lengva sąsaja su momentiniu išsaugojimu",
+        "100 % lokalus apdorojimas — konvertavimui nereikia interneto"
+      ],
+      "privacyNote": "Garso išskyrimas vyksta visiškai be interneto jūsų įrenginyje. Jūsų vaizdo ir garso failai niekada nepalieka jūsų telefono."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Realaus laiko ekrano teksto vertimas su neprisijungus, debesies ir AI varikliais.",
+      "description": "Verskite tekstą tiesiogiai ekrane žaidimuose, komiksuose, programėlėse ir tinklalapiuose naudodami slankiojantį burbulą. Lanksčiai perjunkite tarp 100 % neprisijungus veikiančio OCR/vertimo, debesies API ir AI vertimo variklių.",
+      "features": [
+        "Slankiojantis sluoksnis momentiniam realaus laiko ekrano vertimui",
+        "Lankstus variklio pasirinkimas: neprisijungus įrenginyje, debesies API arba AI",
+        "Tikslus įrenginyje veikiantis OCR teksto atpažinimas įvairiomis rašto sistemomis",
+        "Pasirinktos srities ir viso ekrano vertimo režimai",
+        "Sklandžiai veikia programėlėse, žaidimuose ir naršyklėse"
+      ],
+      "privacyNote": "Ekrano fiksavimas vyksta tik tada, kai aktyviai paleidžiate vertimą. Neprisijungus režime OCR ir vertimas lieka 100 % įrenginyje; pasirinkus debesies ar AI variklius, pasirinktam vertimo teikėjui siunčiamas tik atpažintas tekstas."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Paverskite anglų kalbos namų darbus ir tekstus MP4 vaizdo įrašais su žodžių paryškinimu.",
+      "description": "Kurkite įtraukiančius anglų kalbos skaitymo garso ir MP4 vaizdo įrašus iš bet kurio teksto ar namų darbų užduoties, su žodis po žodžio paryškinimu ir kartojimu sakinys po sakinio efektyviai kalbos praktikai.",
+      "features": [
+        "Paverskite angliškus tekstus ir namų darbus skaitymo MP4 vaizdo įrašais",
+        "Sinchronizuotas žodis po žodžio karaokės stiliaus paryškinimas",
+        "Kartojimo sakinys po sakinio režimas tarimo praktikai",
+        "Pasirinktinis kalbėjimo greitis, pauzės ir aiškus subtitrų stilius",
+        "Eksportuokite MP4 vaizdo įrašus lokaliai lengvam bendrinimui ir mokymuisi be interneto"
+      ],
+      "privacyNote": "Įvestas tekstas ir sugeneruoti MP4 vaizdo įrašai saugomi lokaliai jūsų įrenginyje. Kūrėjo serveriai nerenka namų darbų tekstų ar eksportuotų vaizdo įrašų."
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Piranti Android sing Ngutamakake Privasi",
+    "description": "Piranti Android sing cepet, andel, lan diproses langsung ing piranti kanggo media, PDF, jaringan, terjemahan, lan sinau dening SamGor."
+  },
+  "nav": {
+    "apps": "Aplikasi",
+    "privacy": "Kabijakan Privasi",
+    "contact": "Kontak",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privasi Utama · 100% Diproses ing Piranti",
+    "title": "Piranti Android Fokus kanggo Kacepetan lan Privasi",
+    "subtitle": "Saka konversi video lan kompresi PDF nganti diagnostik jaringan lan terjemahan layar — piranti praktis sing ngajeni data sampeyan lan mlaku lokal ing piranti sampeyan.",
+    "exploreBtn": "Jelajahi Aplikasi",
+    "privacyBtn": "Kabijakan Privasi"
+  },
+  "stats": {
+    "apps": "Aplikasi Aktif",
+    "onDevice": "Proses Lokal",
+    "languages": "Basa Global"
+  },
+  "catalog": {
+    "title": "Aplikasi Kita",
+    "subtitle": "Telusuri kabeh aplikasi Android miturut kategori utawa goleki miturut jeneng lan fitur.",
+    "searchPlaceholder": "Goleki aplikasi, fitur, utawa jeneng paket...",
+    "emptyTitle": "Ora ana aplikasi sing cocog",
+    "emptyDesc": "Coba tembung kunci liyane utawa bali menyang Kabeh Aplikasi.",
+    "viewDetails": "Rincian",
+    "privacyLink": "Privasi",
+    "version": "Versi",
+    "packageId": "ID Paket",
+    "onDeviceBadge": "Ing Piranti",
+    "languageSearchPlaceholder": "Goleki ing 64 basa..."
+  },
+  "categories": {
+    "all": "Kabeh Aplikasi",
+    "media": "Media lan Video",
+    "documents": "Dokumen lan PDF",
+    "network": "Piranti Jaringan",
+    "productivity": "Produktivitas",
+    "education": "Pendhidhikan"
+  },
+  "detail": {
+    "backHome": "← Bali menyang Kabeh Aplikasi",
+    "featuresTitle": "Fitur Utama",
+    "privacyTitle": "Privasi lan Keamanan Data",
+    "privacyDesc": "Waca kabijakan privasi lengkap kanggo aplikasi iki, kalebu idin, rincian proses lokal, lan informasi SDK pihak katelu.",
+    "openPrivacy": "Deleng Kabijakan Privasi",
+    "googlePlay": "Google Play",
+    "comingSoon": "Bakal Teka ing Google Play",
+    "copyPrivacyUrl": "Salin URL Privasi",
+    "copied": "Disalin!",
+    "notFoundTitle": "Aplikasi Ora Ditemokake",
+    "notFoundDesc": "Aplikasi sing dijaluk ora bisa ditemokake ing katalog kita."
+  },
+  "privacy": {
+    "pageTitle": "Kabijakan Privasi",
+    "generalTitle": "Haiwaidao Apps — Kabijakan Privasi Umum",
+    "generalSubtitle": "Pilih aplikasi ing ngisor iki kanggo ndeleng kabijakan privasi khususe, utawa waca prinsip privasi umum kita.",
+    "selectApp": "Pilih Aplikasi:",
+    "generalOption": "Kabijakan Umum (Kabeh Aplikasi)",
+    "effectiveDate": "Tanggal Wiwit Berlaku",
+    "lastUpdated": "Dianyari Pungkasan",
+    "developer": "Pangembang",
+    "packageName": "Jeneng Paket",
+    "contactEmail": "Email Kontak",
+    "backToApp": "← Bali menyang Rincian Aplikasi",
+    "backHome": "← Bali menyang Beranda",
+    "sections": {
+      "overview": "1. Ringkesan",
+      "localProcessing": "2. Proses Lokal lan File Sampeyan",
+      "dataCollection": "3. Pangumpulan Data lan Layanan Pihak Katelu",
+      "permissions": "4. Idin",
+      "userRights": "5. Pilihan Sampeyan lan Pambusakan Data",
+      "children": "6. Privasi Bocah",
+      "changes": "7. Owah-owahan ing Kabijakan Iki",
+      "contact": "8. Hubungi Kita"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (dikembangake dening SamGor) nggawe aplikasi utilitas Android praktis kanthi privasi minangka dhasare. Kajaba disebutake kanthi jelas ing kabijakan privasi aplikasi tartamtu, piranti kita ngolah file sampeyan kanthi lokal ing piranti sampeyan.",
+      "localProcessing": "Kita ora nganggo server pangembang kanggo ngunggah, nyimpen, utawa nganalisis media pribadi, foto, PDF, utawa dokumen sampeyan. File sing sampeyan pilih tetep ana ing piranti sampeyan ing sangisore kontrol sampeyan.",
+      "dataCollection": "Aplikasi gratis bisa nggabungake Google Mobile Ads (AdMob), Google UMP kanggo manajemen idin, Firebase Analytics, utawa Firebase Crashlytics kanggo ndhukung pangembangan lan ningkatake stabilitas aplikasi. File pribadi sampeyan ora tau dilebokake ing panjaluk iklan utawa analitik.",
+      "permissions": "Saben aplikasi mung njaluk idin Android sing pancen dibutuhake kanggo fitur utamane, kayata Storage Access Framework / MediaStore kanggo file sing dipilih pangguna.",
+      "userRights": "Sampeyan bisa mbusak cache/data aplikasi ing Setelan Android, mbusak file output kapan wae, nyopot aplikasi, utawa ngatur preferensi idin iklan liwat Pilihan Privasi ing jero aplikasi yen kasedhiya.",
+      "children": "Aplikasi kita ora ditujokake kanggo bocah sing umure kurang saka 13 taun. Kita ora kanthi sengaja ngumpulake informasi pribadi saka bocah-bocah.",
+      "changes": "Kita bisa nganyari kabijakan privasi saka wektu menyang wektu nalika aplikasi berkembang. Pembaruan bakal dipasang ing kaca iki kanthi tanggal 'Dianyari Pungkasan' sing anyar.",
+      "contact": "Yen sampeyan duwe pitakon babagan privasi utawa pangolahan data, hubungi SamGor ing anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Piranti Android mandhiri sing digawe kanthi tliti dening SamGor.",
+    "quickLinks": "Tautan Cepet",
+    "legal": "Legal lan Dhukungan",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Kabeh hak dilindhungi."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Transcoder audio lan video lokal lengkap kanthi FFmpeg CLI khusus.",
+      "description": "Didhukung dening ffmpeg-kit-next, piranti Android serbaguna iki ngidini sampeyan ngowahi format, ngompres, njupuk audio, nyetel kacepetan, nggabungake klip, lan nglakokake prentah FFmpeg khusus kanthi offline ing piranti sampeyan.",
+      "features": [
+        "Konversi antarane MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV lan liyane",
+        "Kompresi video, pangaturan kacepetan, panggabungan, lan campuran musik latar",
+        "Mode baris prentah FFmpeg khusus bawaan kanthi cithakan sing bisa digunakake maneh",
+        "100% proses lokal ing piranti — file media ora tau metu saka ponsel sampeyan",
+        "Riwayat proses lan manajemen folder output sing fleksibel"
+      ],
+      "privacyNote": "Kabeh transcoding video, audio, lan gambar mlaku lokal liwat pustaka dinamis FFmpeg. Piranti lunak mandhiri; ora ana hubungane karo proyek resmi FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Piranti profesional diagnostik lan pemecahan masalah jaringan Android.",
+      "description": "Diagnosa masalah Wi-Fi lan jaringan seluler mung sawetara detik nganggo auto-diagnosa berlapis sak tutulan, grafik Ping wektu nyata, perbandingan DNS, Traceroute, pemindaian port TCP, pamriksan HTTP/TLS, lan panemuan piranti LAN.",
+      "features": [
+        "Diagnosa otomatis gangguan jaringan berlapis sak tutulan",
+        "Ping terus-terusan wektu nyata kanthi grafik latensi interaktif",
+        "Perbandingan resolusi DNS, Traceroute, lan pemindai port TCP",
+        "Pamriksan sertifikat HTTP/TLS lan wektu respons",
+        "Analisis sinyal Wi-Fi lan pemindai piranti jaringan lokal (LAN)"
+      ],
+      "privacyNote": "Tes jaringan mung diwiwiti dening sampeyan lan mlaku langsung saka piranti sampeyan. Log diagnostik tetep ing piranti sampeyan kajaba sampeyan ekspor utawa bagikake kanthi manual."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Kompresor PDF pribadi 100% ing piranti lan editor PDF lengkap.",
+      "description": "Kompres PDF menyang ukuran file target utawa kanthi massal, gabungake, pisahake, ekstrak lan atur kaca, owahi Gambar dadi PDF utawa PDF dadi Gambar, lindungi nganggo sandhi, buka kunci, tambahake watermark utawa nomer kaca, lan busak metadata — kabeh offline.",
+      "features": [
+        "Kompresi PDF pinter kanthi ukuran file target lan mode massal",
+        "Gabungake, pisahake, ekstrak, atur ulang, lan busak kaca PDF",
+        "Gambar dadi PDF, PDF dadi Gambar, lan ekstraksi gambar sing dipasang",
+        "Proteksi sandhi, buka kunci, watermark, lan panomeran kaca",
+        "Busak metadata PDF sensitif kanthi 100% proses lokal"
+      ],
+      "privacyNote": "PDF lan gambar sampeyan diproses mung ing piranti Android sampeyan lan ora tau diunggah menyang server pangembang."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Kompres, owahi ukuran, lan konversi foto kanthi offline tanpa unggahan.",
+      "description": "Kurangi ukuran file foto kanthi njaga kualitas visual, owahi dimensi, utawa konversi antarane format JPEG, PNG, lan WebP kanthi offline supaya foto pribadi sampeyan ora tau metu saka piranti.",
+      "features": [
+        "Kompresi foto tunggal lan massal kanthi cepet nganggo kontrol kualitas",
+        "Owahi ukuran foto miturut dimensi khusus utawa persentase",
+        "Konversi format gambar antarane JPEG, PNG, lan WebP",
+        "Pratinjau ukuran file sadurunge lan sawise",
+        "100% proses offline tanpa unggahan menyang cloud"
+      ],
+      "privacyNote": "Foto sing dipilih dikompres lan diowahi ukurane kanthi lokal ing piranti sampeyan. Foto asli tetep utuh kajaba sampeyan milih mbusak."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Cilikake ukuran file video kanthi lokal nalika njaga privasi video sampeyan.",
+      "description": "Kompres video gedhe kanthi cepet kanggo ngirit ruang panyimpenan utawa gampang dibagi ing aplikasi pesen. Atur resolusi, bitrate, lan prasetel kualitas kanthi enkoding lokal sing cepet.",
+      "features": [
+        "Kompresi resolusi lan bitrate prasetel uga khusus",
+        "Prakiraan ukuran file output sadurunge ngompres",
+        "Enkoding video lokal kanthi akselerasi perangkat keras",
+        "Ndhukung MP4, MOV, MKV, lan format video seluler umum",
+        "Njaga kabeh video pribadi sampeyan tetep ing piranti sampeyan"
+      ],
+      "privacyNote": "Kompresi video ditindakake kabeh ing piranti sampeyan. Ora ana file video utawa gambar cilik sing diunggah menyang server pangembang."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Ekstrak audio MP3 sing bening saka video apa wae kanthi pribadi ing piranti sampeyan.",
+      "description": "Owahi video dadi file audio MP3 kualitas dhuwur mung sawetara detik. Pilih bitrate, potong bagean audio, lan simpen langsung ing piranti kanthi 100% proses lokal.",
+      "features": [
+        "Ekstraksi audio cepet saka video dadi MP3",
+        "Pilihan bitrate lan kualitas audio sing bisa diatur",
+        "Ndhukung MP4, MKV, AVI, MOV, lan wadhah video liyane",
+        "Antarmuka resik lan entheng kanthi panyimpenan instan",
+        "100% proses lokal — ora butuh internet kanggo konversi"
+      ],
+      "privacyNote": "Ekstraksi audio mlaku kanthi offline ing piranti sampeyan. File video lan audio sampeyan ora tau metu saka ponsel sampeyan."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Terjemahan teks layar wektu nyata nganggo mesin Offline, Cloud, lan AI.",
+      "description": "Terjemahake teks langsung ing layar ing game, komik, aplikasi, lan kaca web nganggo gelembung ngambang. Ganti kanthi fleksibel antarane OCR/terjemahan 100% offline ing piranti, Cloud API, lan mesin terjemahan AI.",
+      "features": [
+        "Lapisan ngambang kanggo terjemahan layar instan wektu nyata",
+        "Pilihan mesin fleksibel: Offline ing piranti, Cloud API, utawa AI",
+        "Pangenalan teks OCR akurat ing piranti kanggo macem-macem aksara",
+        "Mode terjemahan area pilihan lan layar kebak",
+        "Mlaku lancar ing aplikasi, game, lan browser"
+      ],
+      "privacyNote": "Tangkapan layar mung kedadeyan nalika sampeyan ngaktifake terjemahan. Ing mode Offline, OCR lan terjemahan tetep 100% ing piranti; yen sampeyan milih mesin Cloud utawa AI, mung teks sing dikenali sing dikirim menyang panyedhiya terjemahan pilihan sampeyan."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Owahi PR basa Inggris lan teks dadi video MP4 maca bareng kanthi sorotan tembung.",
+      "description": "Gawe audio lan video MP4 maca bareng basa Inggris sing menarik saka teks utawa PR apa wae, lengkap kanthi sorotan tembung demi tembung lan pangulangan ukara demi ukara kanggo latihan basa sing efektif.",
+      "features": [
+        "Owahi wacan lan PR basa Inggris dadi video MP4 maca bareng",
+        "Sorotan tembung demi tembung sinkron gaya karaoke",
+        "Mode baleni ukara demi ukara kanggo latihan pangucapan",
+        "Kacepetan wicara, jeda, lan gaya subtitle sing jelas lan bisa diatur",
+        "Ekspor video MP4 kanthi lokal kanggo gampang dibagi lan sinau offline"
+      ],
+      "privacyNote": "Teks sing dilebokake lan video MP4 sing digawe disimpen kanthi lokal ing piranti sampeyan. Ora ana teks PR utawa video ekspor sing dikumpulake dening server pangembang."
+    }
+  }
+}

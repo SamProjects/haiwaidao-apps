@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Haiwaidao Apps</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-lang-link="index.html">
+        <span class="brand-mark">H</span>
+        <span>Haiwaidao Apps</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" data-lang-link="index.html" data-i18n="nav.apps">Apps</a>
+        <a href="privacy.html" data-lang-link="privacy.html" class="active" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="mailto:anheiyouxia@gmail.com" data-i18n="nav.contact">Contact</a>
+        <a href="https://github.com/SamProjects/haiwaidao-apps" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn" id="langPickerBtn" aria-label="Select language">
+          🌐 <span id="langPickerBtnLabel">English</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container">
+      <a class="back-link" id="privacyBackLink" href="index.html">← Back to Home</a>
+
+      <div class="privacy-toolbar">
+        <label for="privacyAppSelect" style="font-weight:600;" data-i18n="privacy.selectApp">Select Application:</label>
+        <select id="privacyAppSelect"></select>
+      </div>
+
+      <article class="privacy-doc" id="privacyDocRoot"></article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div data-i18n="footer.copyright">© 2026 SamGor · Haiwaidao Apps. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="index.html" data-lang-link="index.html" data-i18n="nav.apps">Apps</a>
+        <a href="privacy.html" data-lang-link="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="mailto:anheiyouxia@gmail.com" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 64-Language Searchable Modal -->
+  <div class="modal-backdrop" id="langModal" role="dialog" aria-modal="true" aria-label="Language Selector">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🌐 Language (64+)</h3>
+        <button type="button" class="icon-btn" id="langModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-search">
+        <input type="search" id="langSearchInput" data-i18n-placeholder="catalog.languageSearchPlaceholder" placeholder="Search 64 languages..." />
+      </div>
+      <div class="lang-grid" id="langGrid"></div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/privacy-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "slug": "photocompressor",
+  "packageId": "com.aistudio.photocompressor.qrvmpx",
+  "version": "1.0",
+  "category": "media",
+  "accentColor": "#8b5cf6",
+  "icon": "assets/images/apps/photocompressor/icon.png",
+  "fallbackGlyph": "IMG",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-10-09",
+  "lastUpdated": "2026-10-09",
+  "permissions": [
+    "READ_MEDIA_IMAGES / Photo Picker",
+    "INTERNET (Ads & Diagnostics only)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

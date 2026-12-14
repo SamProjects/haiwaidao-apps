@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Privacygerichte Android-hulpprogramma's",
+    "description": "Snelle, betrouwbare Android-tools op het apparaat voor media, PDF's, netwerken, vertaling en leren door SamGor."
+  },
+  "nav": {
+    "apps": "Apps",
+    "privacy": "Privacybeleid",
+    "contact": "Contact",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privacy eerst · 100% verwerking op het apparaat",
+    "title": "Gerichte Android-tools gebouwd voor snelheid en privacy",
+    "subtitle": "Van videotranscodering en PDF-compressie tot netwerkdiagnostiek en schermvertaling — praktische hulpprogramma's die uw gegevens respecteren en lokaal op uw apparaat werken.",
+    "exploreBtn": "Apps ontdekken",
+    "privacyBtn": "Privacybeleid"
+  },
+  "stats": {
+    "apps": "Actieve apps",
+    "onDevice": "Lokale verwerking",
+    "languages": "Wereldtalen"
+  },
+  "catalog": {
+    "title": "Onze apps",
+    "subtitle": "Blader door alle Android-apps per categorie of zoek op naam en functie.",
+    "searchPlaceholder": "Zoek apps, functies of pakketnaam...",
+    "emptyTitle": "Geen overeenkomende apps gevonden",
+    "emptyDesc": "Probeer een ander trefwoord of schakel terug naar Alle apps.",
+    "viewDetails": "Details",
+    "privacyLink": "Privacy",
+    "version": "Versie",
+    "packageId": "Pakket-ID",
+    "onDeviceBadge": "Op apparaat",
+    "languageSearchPlaceholder": "Zoek in 64 talen..."
+  },
+  "categories": {
+    "all": "Alle apps",
+    "media": "Media & video",
+    "documents": "Documenten & PDF",
+    "network": "Netwerktools",
+    "productivity": "Productiviteit",
+    "education": "Onderwijs"
+  },
+  "detail": {
+    "backHome": "← Terug naar alle apps",
+    "featuresTitle": "Belangrijkste functies",
+    "privacyTitle": "Privacy & gegevensveiligheid",
+    "privacyDesc": "Lees het volledige privacybeleid voor deze applicatie, inclusief machtigingen, details over lokale verwerking en informatie over SDK's van derden.",
+    "openPrivacy": "Privacybeleid bekijken",
+    "googlePlay": "Google Play",
+    "comingSoon": "Binnenkort op Google Play",
+    "copyPrivacyUrl": "Privacy-URL kopiëren",
+    "copied": "Gekopieerd!",
+    "notFoundTitle": "App niet gevonden",
+    "notFoundDesc": "De opgevraagde applicatie kon niet worden gevonden in onze catalogus."
+  },
+  "privacy": {
+    "pageTitle": "Privacybeleid",
+    "generalTitle": "Haiwaidao Apps — Algemeen privacybeleid",
+    "generalSubtitle": "Selecteer hieronder een applicatie om het specifieke privacybeleid te bekijken, of lees onze algemene privacyprincipes.",
+    "selectApp": "Selecteer applicatie:",
+    "generalOption": "Algemeen beleid (Alle apps)",
+    "effectiveDate": "Ingangsdatum",
+    "lastUpdated": "Laatst bijgewerkt",
+    "developer": "Ontwikkelaar",
+    "packageName": "Pakketnaam",
+    "contactEmail": "Contact-e-mail",
+    "backToApp": "← Terug naar app-details",
+    "backHome": "← Terug naar startpagina",
+    "sections": {
+      "overview": "1. Overzicht",
+      "localProcessing": "2. Lokale verwerking & uw bestanden",
+      "dataCollection": "3. Gegevensverzameling & diensten van derden",
+      "permissions": "4. Machtigingen",
+      "userRights": "5. Uw keuzes & gegevensverwijdering",
+      "children": "6. Privacy van kinderen",
+      "changes": "7. Wijzigingen in dit beleid",
+      "contact": "8. Contact opnemen"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (ontwikkeld door SamGor) bouwt praktische Android-hulpprogramma's met privacy als kernwaarde. Tenzij uitdrukkelijk anders vermeld in het specifieke privacybeleid van een app, verwerken onze tools uw bestanden lokaal op uw apparaat.",
+      "localProcessing": "Wij beheren geen ontwikkelaarsservers om uw persoonlijke media, foto's, PDF's of documenten te uploaden, op te slaan of te analyseren. Bestanden die u selecteert blijven op uw apparaat onder uw controle.",
+      "dataCollection": "Gratis applicaties kunnen Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) voor toestemmingsbeheer, Firebase Analytics of Firebase Crashlytics integreren om de ontwikkeling te ondersteunen en de stabiliteit te verbeteren. Uw persoonlijke bestanden worden nooit opgenomen in advertentie- of analyseverzoeken.",
+      "permissions": "Elke app vraagt alleen de Android-machtigingen aan die strikt noodzakelijk zijn voor de kernfuncties, zoals Storage Access Framework / MediaStore voor door de gebruiker geselecteerde bestanden.",
+      "userRights": "U kunt de cache/gegevens van de app wissen in de Android-instellingen, uitvoerbestanden op elk moment verwijderen, de app verwijderen of advertentietoestemmingsvoorkeuren beheren via de in-app Privacyopties waar van toepassing.",
+      "children": "Onze applicaties zijn niet gericht op kinderen onder de 13 jaar. Wij verzamelen niet bewust persoonlijke gegevens van kinderen.",
+      "changes": "We kunnen ons privacybeleid van tijd tot tijd bijwerken naarmate apps zich ontwikkelen. Updates worden op deze pagina geplaatst met een herziene datum bij 'Laatst bijgewerkt'.",
+      "contact": "Als u vragen heeft over privacy of gegevensverwerking, neem dan contact op met SamGor via anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Onafhankelijke Android-hulpprogramma's met zorg gemaakt door SamGor.",
+    "quickLinks": "Snelle links",
+    "legal": "Juridisch & ondersteuning",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Alle rechten voorbehouden."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Alles-in-één lokale audio- en videotranscoder met aangepaste FFmpeg CLI.",
+      "description": "Aangedreven door ffmpeg-kit-next laat dit veelzijdige Android-hulpprogramma u converteren, comprimeren, audio extraheren, snelheid aanpassen, clips samenvoegen en aangepaste FFmpeg-opdrachten volledig offline op uw apparaat uitvoeren.",
+      "features": [
+        "Converteer tussen MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV en meer",
+        "Videocompressie, snelheidsaanpassing, samenvoegen en achtergrondmuziek mixen",
+        "Ingebouwde aangepaste FFmpeg-opdrachtregelmodus met herbruikbare sjablonen",
+        "100% lokale verwerking op het apparaat — mediabestanden verlaten uw telefoon nooit",
+        "Verwerkingsgeschiedenis en flexibel beheer van uitvoermappen"
+      ],
+      "privacyNote": "Alle video-, audio- en afbeeldingstranscodering wordt lokaal uitgevoerd via dynamische FFmpeg-bibliotheken. Onafhankelijke software; niet gelieerd aan het officiële FFmpeg-project."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Professionele Android-toolkit voor netwerkdiagnostiek en probleemoplossing.",
+      "description": "Diagnosticeer Wi-Fi- en mobiele netwerkproblemen binnen enkele seconden met gelaagde autodiagnose met één tik, realtime continue Ping-grafieken, DNS-vergelijking, Traceroute, TCP-poortscanning, HTTP/TLS-controles en LAN-apparaatdetectie.",
+      "features": [
+        "Gelaagde automatische netwerkfoutdiagnose met één tik",
+        "Realtime continue Ping met interactieve latentiegrafieken",
+        "DNS-omzettingsvergelijking, Traceroute en TCP-poortscanner",
+        "HTTP/TLS-certificaatinspectie en responstijdmeting",
+        "Wi-Fi-signaalanalyse en scanner voor apparaten in het lokale netwerk (LAN)"
+      ],
+      "privacyNote": "Netwerktests worden alleen door u gestart en rechtstreeks vanaf uw apparaat uitgevoerd. Diagnostische logboeken blijven op uw apparaat, tenzij u ze handmatig exporteert of deelt."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privé, 100% op het apparaat werkende PDF-compressor en complete PDF-editor.",
+      "description": "Comprimeer PDF's naar een doelbestandsgrootte of in batches, voeg samen, splits, extraheer en organiseer pagina's, converteer afbeelding naar PDF of PDF naar afbeelding, beveilig, ontgrendel, voeg watermerken of paginanummers toe en verwijder metagegevens — volledig offline.",
+      "features": [
+        "Slimme PDF-compressie met doelbestandsgrootte en batchmodus",
+        "PDF-pagina's samenvoegen, splitsen, extraheren, herschikken en verwijderen",
+        "Afbeelding naar PDF, PDF naar afbeelding en extractie van ingesloten afbeeldingen",
+        "Wachtwoordbeveiliging, ontgrendelen, watermerken en paginanummers toevoegen",
+        "Gevoelige PDF-metagegevens verwijderen met 100% lokale verwerking"
+      ],
+      "privacyNote": "Uw PDF's en afbeeldingen worden uitsluitend op uw Android-apparaat verwerkt en nooit naar een ontwikkelaarsserver geüpload."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Comprimeer, wijzig het formaat en converteer foto's offline zonder uploads.",
+      "description": "Verklein fotobestanden met behoud van visuele kwaliteit, wijzig afmetingen of converteer tussen JPEG-, PNG- en WebP-formaten volledig offline, zodat uw persoonlijke foto's uw apparaat nooit verlaten.",
+      "features": [
+        "Snelle enkele en batch-fotocompressie met kwaliteitscontrole",
+        "Formaat van foto's wijzigen op aangepaste afmetingen of percentage",
+        "Afbeeldingsformaten converteren tussen JPEG, PNG en WebP",
+        "Voorbeeld van bestandsgrootte voor en na compressie",
+        "100% offline verwerking zonder clouduploads"
+      ],
+      "privacyNote": "Geselecteerde foto's worden lokaal op uw apparaat gecomprimeerd en verkleind. Originele foto's blijven onaangeroerd, tenzij u ervoor kiest ze te verwijderen."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Verklein videobestanden lokaal terwijl uw video's privé blijven.",
+      "description": "Comprimeer grote video's snel om opslagruimte te besparen of eenvoudig te delen via berichtenapps. Pas resolutie, bitrate en kwaliteitsvoorinstellingen aan met snelle codering op het apparaat.",
+      "features": [
+        "Vooraf ingestelde en aangepaste resolutie- en bitratecompressie",
+        "Schat de uitvoerbestandsgrootte vóór het comprimeren",
+        "Hardwareversnelde lokale videocodering",
+        "Ondersteunt MP4, MOV, MKV en gangbare mobiele videoformaten",
+        "Houdt al uw persoonlijke video's strikt op uw apparaat"
+      ],
+      "privacyNote": "Videocompressie wordt volledig op uw apparaat uitgevoerd. Er worden geen videobestanden of miniaturen naar ontwikkelaarsservers geüpload."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Extraheer heldere MP3-audio uit elke video, privé op uw apparaat.",
+      "description": "Zet video's binnen enkele seconden om in hoogwaardige MP3-audiobestanden. Kies bitrate, knip audiosegmenten bij en sla rechtstreeks op uw apparaat op met 100% lokale verwerking.",
+      "features": [
+        "Snelle audio-extractie van video naar MP3",
+        "Aanpasbare audiobitrate en kwaliteitsopties",
+        "Ondersteunt MP4, MKV, AVI, MOV en meer videocontainers",
+        "Strakke, lichte interface met direct opslaan",
+        "100% lokale verwerking — geen internet nodig voor conversie"
+      ],
+      "privacyNote": "Audio-extractie werkt volledig offline op uw apparaat. Uw video- en audiobestanden verlaten uw telefoon nooit."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Realtime schermtekstvertaling met Offline-, Cloud- en AI-engines.",
+      "description": "Vertaal tekst rechtstreeks op uw scherm in games, strips, apps en webpagina's met een zwevende bubbel. Schakel flexibel tussen 100% offline OCR/vertaling op het apparaat, Cloud-API's en AI-vertaalengines.",
+      "features": [
+        "Zwevende overlay voor directe realtime schermvertaling",
+        "Flexibele enginekeuze: Offline op apparaat, Cloud API of AI",
+        "Nauwkeurige OCR-tekstherkenning op het apparaat voor meerdere schriften",
+        "Gebiedsselectie en volledig scherm vertaalmodi",
+        "Werkt naadloos in apps, games en browsers"
+      ],
+      "privacyNote": "Schermopname vindt alleen plaats wanneer u actief een vertaling start. In de Offline-modus blijven OCR en vertaling 100% op het apparaat; als u Cloud- of AI-engines kiest, wordt alleen de herkende tekst naar uw gekozen vertaalprovider verzonden."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Zet Engels huiswerk en tekst om in meelees-MP4-video's met woordmarkering.",
+      "description": "Maak boeiende Engelse meeleesaudio en MP4-video's van elke tekst of huiswerkopdracht, compleet met woord-voor-woord-markering en zin-voor-zin-herhaling voor effectieve taaloefening.",
+      "features": [
+        "Zet Engelse teksten en huiswerk om in meelees-MP4-video's",
+        "Gesynchroniseerde woord-voor-woord-markering in karaokestijl",
+        "Zin-voor-zin-herhaalmodus voor shadowing-oefeningen",
+        "Aanpasbare spreeksnelheid, pauzes en duidelijke ondertitelstijl",
+        "Exporteer MP4-video's lokaal om eenvoudig te delen en offline te studeren"
+      ],
+      "privacyNote": "Tekstinvoer en gegenereerde MP4-video's worden lokaal op uw apparaat opgeslagen. Er worden geen huiswerkteksten of geëxporteerde video's verzameld door ontwikkelaarsservers."
+    }
+  }
+}

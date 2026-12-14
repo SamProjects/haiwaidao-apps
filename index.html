@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haiwaidao Apps — Privacy-First Android Utilities</title>
+  <meta name="description" content="Fast, reliable, on-device Android tools for media, PDFs, networking, translation, and learning by SamGor." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-lang-link="index.html">
+        <span class="brand-mark">H</span>
+        <span>Haiwaidao Apps</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#apps" class="active" data-i18n="nav.apps">Apps</a>
+        <a href="privacy.html" data-lang-link="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="mailto:anheiyouxia@gmail.com" data-i18n="nav.contact">Contact</a>
+        <a href="https://github.com/SamProjects/haiwaidao-apps" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn" id="langPickerBtn" aria-label="Select language">
+          🌐 <span id="langPickerBtnLabel">English</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge" data-i18n="hero.badge">Privacy-First · 100% On-Device Processing</div>
+        <h1 data-i18n="hero.title">Focused Android Tools Built for Speed & Privacy</h1>
+        <p data-i18n="hero.subtitle">From video transcoding and PDF compression to network diagnostics and screen translation — practical utilities that respect your data and work locally on your device.</p>
+        <div class="hero-actions">
+          <a href="#apps" class="btn btn-primary btn-lg" data-i18n="hero.exploreBtn">Explore Apps</a>
+          <a href="privacy.html" data-lang-link="privacy.html" class="btn btn-lg" data-i18n="hero.privacyBtn">Privacy Policies</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-value" id="statAppCount">8</div>
+            <div class="stat-label" data-i18n="stats.apps">Active Apps</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">100%</div>
+            <div class="stat-label" data-i18n="stats.onDevice">Local Processing</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="statLangCount">64+</div>
+            <div class="stat-label" data-i18n="stats.languages">Global Languages</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="catalog.title">Our Apps</h2>
+            <p data-i18n="catalog.subtitle">Browse all Android applications by category or search by name and feature.</p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-tabs" id="categoryTabs"></div>
+          <div class="search-box">
+            <input type="search" id="appSearchInput" data-i18n-placeholder="catalog.searchPlaceholder" placeholder="Search apps, features, or package name..." />
+          </div>
+        </div>
+
+        <div class="apps-grid" id="appsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div style="font-weight:700;color:var(--text);margin-bottom:4px;">Haiwaidao Apps</div>
+        <div data-i18n="footer.copyright">© 2026 SamGor · Haiwaidao Apps. All rights reserved.</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-lang-link="index.html" data-i18n="nav.apps">Apps</a>
+        <a href="privacy.html" data-lang-link="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="mailto:anheiyouxia@gmail.com" data-i18n="nav.contact">Contact</a>
+        <a href="https://github.com/SamProjects/haiwaidao-apps" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 64-Language Searchable Modal -->
+  <div class="modal-backdrop" id="langModal" role="dialog" aria-modal="true" aria-label="Language Selector">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🌐 Language (64+)</h3>
+        <button type="button" class="icon-btn" id="langModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-search">
+        <input type="search" id="langSearchInput" data-i18n-placeholder="catalog.languageSearchPlaceholder" placeholder="Search 64 languages..." />
+      </div>
+      <div class="lang-grid" id="langGrid"></div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/home.js"></script>
+</body>
+</html>

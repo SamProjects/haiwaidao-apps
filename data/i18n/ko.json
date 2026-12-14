@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — 개인정보 보호 중심 Android 유틸리티",
+    "description": "SamGor가 제작한 미디어, PDF, 네트워크, 번역 및 학습을 위한 빠르고 신뢰할 수 있는 온디바이스 Android 도구."
+  },
+  "nav": {
+    "apps": "앱",
+    "privacy": "개인정보 처리방침",
+    "contact": "문의하기",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "개인정보 최우선 · 100% 온디바이스 처리",
+    "title": "속도와 개인정보 보호를 위한 Android 도구",
+    "subtitle": "동영상 변환 및 PDF 압축부터 네트워크 진단, 화면 번역까지 — 데이터를 존중하며 기기 내부에서 직접 작동하는 실용적인 유틸리티입니다.",
+    "exploreBtn": "앱 둘러보기",
+    "privacyBtn": "개인정보 처리방침"
+  },
+  "stats": {
+    "apps": "제공 중인 앱",
+    "onDevice": "로컬 처리",
+    "languages": "지원 언어"
+  },
+  "catalog": {
+    "title": "우리의 앱",
+    "subtitle": "카테고리별로 모든 Android 앱을 살펴보거나 이름 및 기능으로 검색해 보세요.",
+    "searchPlaceholder": "앱, 기능 또는 패키지 이름 검색...",
+    "emptyTitle": "일치하는 앱이 없습니다",
+    "emptyDesc": "다른 키워드를 입력하거나 '전체 앱'으로 돌아가 보세요.",
+    "viewDetails": "상세 보기",
+    "privacyLink": "개인정보",
+    "version": "버전",
+    "packageId": "패키지 ID",
+    "onDeviceBadge": "온디바이스",
+    "languageSearchPlaceholder": "64개 언어 검색..."
+  },
+  "categories": {
+    "all": "전체 앱",
+    "media": "미디어 및 동영상",
+    "documents": "문서 및 PDF",
+    "network": "네트워크 도구",
+    "productivity": "생산성",
+    "education": "교육"
+  },
+  "detail": {
+    "backHome": "← 전체 앱으로 돌아가기",
+    "featuresTitle": "주요 기능",
+    "privacyTitle": "개인정보 및 데이터 안전",
+    "privacyDesc": "권한, 로컬 처리 세부 사항 및 제3자 SDK 고지를 포함한 이 앱의 전체 개인정보 처리방침을 확인하세요.",
+    "openPrivacy": "개인정보 처리방침 보기",
+    "googlePlay": "Google Play",
+    "comingSoon": "Google Play 출시 예정",
+    "copyPrivacyUrl": "개인정보 URL 복사",
+    "copied": "복사됨!",
+    "notFoundTitle": "앱을 찾을 수 없습니다",
+    "notFoundDesc": "요청하신 앱을 카탈로그에서 찾을 수 없습니다."
+  },
+  "privacy": {
+    "pageTitle": "개인정보 처리방침",
+    "generalTitle": "Haiwaidao Apps — 일반 개인정보 처리방침",
+    "generalSubtitle": "아래에서 앱을 선택하여 전용 개인정보 처리방침을 확인하거나 일반 개인정보 보호 원칙을 읽어보세요.",
+    "selectApp": "앱 선택:",
+    "generalOption": "일반 정책 (전체 앱)",
+    "effectiveDate": "시행일",
+    "lastUpdated": "최종 업데이트",
+    "developer": "개발자",
+    "packageName": "패키지 이름",
+    "contactEmail": "문의 이메일",
+    "backToApp": "← 앱 상세로 돌아가기",
+    "backHome": "← 홈으로 돌아가기",
+    "sections": {
+      "overview": "1. 개요",
+      "localProcessing": "2. 로컬 처리 및 사용자 파일",
+      "dataCollection": "3. 데이터 수집 및 제3자 서비스",
+      "permissions": "4. 권한",
+      "userRights": "5. 사용자 선택 및 데이터 삭제",
+      "children": "6. 아동의 개인정보 보호",
+      "changes": "7. 본 방침의 변경",
+      "contact": "8. 문의하기"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps(개발자: SamGor)는 개인정보 보호를 핵심으로 설계된 실용적인 Android 유틸리티 앱을 개발합니다. 개별 앱의 개인정보 처리방침에 별도로 명시되지 않는 한, 모든 도구는 사용자의 기기에서 로컬로 파일을 처리합니다.",
+      "localProcessing": "당사는 개인 미디어, 사진, PDF 또는 문서를 업로드, 저장 또는 분석하는 개발자 서버를 운영하지 않습니다. 선택한 파일은 사용자의 기기에 그대로 유지되며 사용자가 직접 관리합니다.",
+      "dataCollection": "무료 앱은 개발 지원 및 앱 안정성 향상을 위해 Google Mobile Ads (AdMob), 동의 관리를 위한 Google UMP (User Messaging Platform), Firebase Analytics 또는 Firebase Crashlytics를 통합할 수 있습니다. 사용자의 개인 파일은 광고 또는 분석 요청에 절대 포함되지 않습니다.",
+      "permissions": "각 앱은 사용자가 선택한 파일에 접근하기 위한 Storage Access Framework / MediaStore 등 핵심 기능에 반드시 필요한 Android 권한만 요청합니다.",
+      "userRights": "Android 설정에서 앱 캐시/데이터를 삭제하거나 출력 파일을 언제든 지울 수 있으며, 앱을 제거하거나 해당되는 경우 앱 내 개인정보 옵션을 통해 광고 동의 설정을 관리할 수 있습니다.",
+      "children": "당사의 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.",
+      "changes": "앱의 발전에 따라 개인정보 처리방침이 수시로 업데이트될 수 있습니다. 변경 사항은 수정된 '최종 업데이트' 날짜와 함께 본 페이지에 게시됩니다.",
+      "contact": "개인정보 보호 또는 데이터 처리에 관한 문의 사항이 있으시면 anheiyouxia@gmail.com으로 SamGor에게 연락해 주세요."
+    }
+  },
+  "footer": {
+    "tagline": "SamGor가 정성껏 제작한 독립 Android 유틸리티.",
+    "quickLinks": "빠른 링크",
+    "legal": "법적 고지 및 지원",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. All rights reserved."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "미디어 변환기 (FFmpeg)",
+      "tagline": "커스텀 FFmpeg CLI를 지원하는 올인원 로컬 오디오 및 동영상 변환기.",
+      "description": "ffmpeg-kit-next 기반으로 구동되는 다재다능한 Android 유틸리티로, 기기에서 완전히 오프라인 상태로 변환, 압축, 오디오 추출, 속도 조절, 클립 병합 및 커스텀 FFmpeg 명령 실행을 수행할 수 있습니다.",
+      "features": [
+        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV 등 다양한 포맷 간 변환",
+        "동영상 압축, 속도 조절, 병합 및 배경음악 믹싱",
+        "재사용 가능한 템플릿이 포함된 내장 커스텀 FFmpeg 명령줄 모드",
+        "100% 기기 내 로컬 처리 — 미디어 파일이 휴대폰 외부로 전송되지 않음",
+        "처리 기록 및 유연한 출력 폴더 관리"
+      ],
+      "privacyNote": "모든 동영상, 오디오 및 이미지 변환은 FFmpeg 동적 라이브러리를 통해 로컬에서 실행됩니다. 독립 소프트웨어이며 공식 FFmpeg 프로젝트와 제휴되어 있지 않습니다."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "전문적인 Android 네트워크 진단 및 문제 해결 툴킷.",
+      "description": "원탭 계층별 자동 진단, 실시간 연속 Ping 차트, DNS 조회 비교, Traceroute, TCP 포트 스캔, HTTP/TLS 검사 및 LAN 기기 검색으로 Wi-Fi 및 모바일 네트워크 문제를 몇 초 만에 진단하세요.",
+      "features": [
+        "원탭 계층별 자동 네트워크 장애 진단",
+        "대화형 지연 시간 차트가 포함된 실시간 연속 Ping",
+        "DNS 해석 비교, Traceroute 및 TCP 포트 스캐너",
+        "HTTP/TLS 인증서 검사 및 응답 시간 측정",
+        "Wi-Fi 신호 분석 및 로컬 네트워크(LAN) 기기 스캐너"
+      ],
+      "privacyNote": "네트워크 테스트는 사용자가 직접 시작할 때만 기기에서 바로 실행됩니다. 진단 로그는 사용자가 수동으로 내보내거나 공유하지 않는 한 기기에만 저장됩니다."
+    },
+    "pdfcompressor": {
+      "name": "PDF 압축기 및 툴킷",
+      "tagline": "100% 온디바이스로 안전하게 처리하는 PDF 압축기 및 올인원 PDF 편집기.",
+      "description": "목표 파일 크기에 맞춘 PDF 압축 및 일괄 압축, 병합, 분할, 페이지 추출 및 정리, 이미지→PDF 및 PDF→이미지 변환, 암호 보호, 잠금 해제, 워터마크 및 페이지 번호 추가, 메타데이터 제거까지 모두 오프라인으로 처리하세요.",
+      "features": [
+        "목표 파일 크기 지정 및 일괄 모드를 지원하는 스마트 PDF 압축",
+        "PDF 페이지 병합, 분할, 추출, 순서 변경 및 삭제",
+        "이미지→PDF, PDF→이미지 및 내장 이미지 추출",
+        "암호 보호, 잠금 해제, 워터마크 및 페이지 번호 추가",
+        "100% 로컬 처리로 민감한 PDF 메타데이터 제거"
+      ],
+      "privacyNote": "PDF 및 이미지는 사용자의 Android 기기에서만 처리되며 어떤 개발자 서버에도 업로드되지 않습니다."
+    },
+    "photocompressor": {
+      "name": "사진 압축기",
+      "tagline": "업로드 없이 오프라인으로 사진을 압축, 크기 조정 및 형식 변환.",
+      "description": "화질을 유지하면서 사진 파일 크기를 줄이고 해상도를 조정하거나 JPEG, PNG, WebP 형식 간에 완전히 오프라인으로 변환하여 개인 사진이 기기 밖으로 나가지 않도록 보호합니다.",
+      "features": [
+        "화질 제어가 가능한 빠른 단일 및 일괄 사진 압축",
+        "사용자 지정 크기 또는 비율로 사진 크기 조정",
+        "JPEG, PNG, WebP 간 이미지 형식 변환",
+        "압축 전후 파일 크기 미리보기",
+        "클라우드 업로드 없는 100% 오프라인 처리"
+      ],
+      "privacyNote": "선택한 사진은 기기에서 로컬로 압축 및 크기 조정됩니다. 사용자가 직접 삭제하지 않는 한 원본 사진은 그대로 유지됩니다."
+    },
+    "videocompressor": {
+      "name": "동영상 압축기",
+      "tagline": "동영상 프라이버시를 지키면서 기기에서 바로 파일 크기를 축소.",
+      "description": "대용량 동영상을 빠르게 압축해 저장 공간을 절약하거나 메신저 앱으로 간편하게 공유하세요. 빠른 온디바이스 인코딩으로 해상도, 비트레이트 및 화질 프리셋을 조절할 수 있습니다.",
+      "features": [
+        "프리셋 및 사용자 지정 해상도·비트레이트 압축",
+        "압축 전 예상 출력 파일 크기 확인",
+        "하드웨어 가속 로컬 동영상 인코딩",
+        "MP4, MOV, MKV 및 일반 모바일 동영상 형식 지원",
+        "모든 개인 동영상을 기기 내부에만 안전하게 보관"
+      ],
+      "privacyNote": "동영상 압축은 전적으로 사용자의 기기에서 수행됩니다. 동영상 파일이나 썸네일은 개발자 서버로 업로드되지 않습니다."
+    },
+    "video2mp3": {
+      "name": "동영상 MP3 변환기",
+      "tagline": "기기에서 안전하게 모든 동영상의 선명한 MP3 오디오를 추출.",
+      "description": "동영상을 몇 초 만에 고음질 MP3 오디오 파일로 변환하세요. 비트레이트를 선택하고 오디오 구간을 자른 뒤 100% 로컬 처리로 기기에 바로 저장할 수 있습니다.",
+      "features": [
+        "빠른 동영상→MP3 오디오 추출",
+        "사용자 지정 오디오 비트레이트 및 음질 옵션",
+        "MP4, MKV, AVI, MOV 등 다양한 동영상 컨테이너 지원",
+        "즉시 저장을 지원하는 깔끔하고 가벼운 인터페이스",
+        "100% 로컬 처리 — 변환 시 인터넷 연결 불필요"
+      ],
+      "privacyNote": "오디오 추출은 기기에서 완전히 오프라인으로 실행됩니다. 동영상 및 오디오 파일은 휴대폰 외부로 전송되지 않습니다."
+    },
+    "screentranslator": {
+      "name": "화면 번역기",
+      "tagline": "오프라인, 클라우드 및 AI 엔진을 지원하는 실시간 화면 텍스트 번역.",
+      "description": "플로팅 버블로 게임, 만화, 앱 및 웹 페이지의 텍스트를 화면에서 바로 번역하세요. 100% 오프라인 온디바이스 OCR/번역, 클라우드 API 및 AI 번역 엔진을 유연하게 전환할 수 있습니다.",
+      "features": [
+        "즉각적인 실시간 화면 번역을 위한 플로팅 오버레이",
+        "유연한 엔진 선택: 오프라인 온디바이스, 클라우드 API 또는 AI",
+        "다양한 문자를 지원하는 정확한 온디바이스 OCR 텍스트 인식",
+        "영역 선택 및 전체 화면 번역 모드",
+        "앱, 게임 및 브라우저 전반에서 매끄럽게 작동"
+      ],
+      "privacyNote": "화면 캡처는 사용자가 번역을 직접 실행할 때만 이루어집니다. 오프라인 모드에서는 OCR과 번역이 100% 기기 내에서 처리되며, 클라우드 또는 AI 엔진을 선택한 경우에만 인식된 텍스트가 선택한 번역 제공업체로 전송됩니다."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "영어 숙제와 지문을 단어 하이라이트 따라 읽기 MP4 동영상으로 변환.",
+      "description": "모든 영어 텍스트나 숙제를 단어별 하이라이트와 문장별 반복 재생이 포함된 흥미로운 영어 따라 읽기 오디오 및 MP4 동영상으로 제작해 효과적인 언어 연습을 돕습니다.",
+      "features": [
+        "영어 지문과 숙제를 따라 읽기 MP4 동영상으로 변환",
+        "동기화된 단어별 노래방 스타일 하이라이트",
+        "쉐도잉 연습을 위한 문장별 반복 모드",
+        "사용자 지정 말하기 속도, 일시 정지 및 선명한 자막 스타일",
+        "간편한 공유 및 오프라인 학습을 위한 MP4 로컬 내보내기"
+      ],
+      "privacyNote": "입력한 텍스트와 생성된 MP4 동영상은 사용자의 기기에 로컬로 저장됩니다. 숙제 텍스트나 내보낸 동영상은 개발자 서버에서 수집하지 않습니다."
+    }
+  }
+}

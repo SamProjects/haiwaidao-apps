@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Parabot Android nu Ngutamakeun Privasi",
+    "description": "Parabot Android nu gancang, bisa diandelkeun, sarta jalan langsung dina alat pikeun média, PDF, jaringan, tarjamahan, jeung diajar ku SamGor."
+  },
+  "nav": {
+    "apps": "Aplikasi",
+    "privacy": "Kawijakan Privasi",
+    "contact": "Kontak",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privasi Utama · 100% Diprosés dina Alat",
+    "title": "Parabot Android Fokus pikeun Kacepetan jeung Privasi",
+    "subtitle": "Ti mimiti konvérsi vidéo jeung komprési PDF nepi ka diagnostik jaringan jeung tarjamahan layar — parabot praktis nu ngajénan data anjeun sarta jalan sacara lokal dina alat anjeun.",
+    "exploreBtn": "Jelajah Aplikasi",
+    "privacyBtn": "Kawijakan Privasi"
+  },
+  "stats": {
+    "apps": "Aplikasi Aktif",
+    "onDevice": "Prosés Lokal",
+    "languages": "Basa Global"
+  },
+  "catalog": {
+    "title": "Aplikasi Urang",
+    "subtitle": "Téang sakabéh aplikasi Android dumasar kategori atawa panggihan dumasar ngaran jeung fitur.",
+    "searchPlaceholder": "Téang aplikasi, fitur, atawa ngaran pakét...",
+    "emptyTitle": "Teu aya aplikasi nu cocog",
+    "emptyDesc": "Coba kecap konci séjén atawa balik deui ka Sakabéh Aplikasi.",
+    "viewDetails": "Rincian",
+    "privacyLink": "Privasi",
+    "version": "Vérsi",
+    "packageId": "ID Pakét",
+    "onDeviceBadge": "Dina Alat",
+    "languageSearchPlaceholder": "Téang dina 64 basa..."
+  },
+  "categories": {
+    "all": "Sakabéh Aplikasi",
+    "media": "Média & Vidéo",
+    "documents": "Dokumén & PDF",
+    "network": "Parabot Jaringan",
+    "productivity": "Produktivitas",
+    "education": "Atikan"
+  },
+  "detail": {
+    "backHome": "← Balik ka Sakabéh Aplikasi",
+    "featuresTitle": "Fitur Utama",
+    "privacyTitle": "Privasi & Kaamanan Data",
+    "privacyDesc": "Baca kawijakan privasi lengkep pikeun aplikasi ieu, kaasup idin, rincian prosés lokal, jeung informasi SDK pihak katilu.",
+    "openPrivacy": "Tingali Kawijakan Privasi",
+    "googlePlay": "Google Play",
+    "comingSoon": "Moal Lila Deui di Google Play",
+    "copyPrivacyUrl": "Salin URL Privasi",
+    "copied": "Disalin!",
+    "notFoundTitle": "Aplikasi Teu Kapanggih",
+    "notFoundDesc": "Aplikasi nu dipénta teu bisa kapanggih dina katalog urang."
+  },
+  "privacy": {
+    "pageTitle": "Kawijakan Privasi",
+    "generalTitle": "Haiwaidao Apps — Kawijakan Privasi Umum",
+    "generalSubtitle": "Pilih aplikasi di handap pikeun ningali kawijakan privasi hususna, atawa baca prinsip privasi umum urang.",
+    "selectApp": "Pilih Aplikasi:",
+    "generalOption": "Kawijakan Umum (Sakabéh Aplikasi)",
+    "effectiveDate": "Tanggal Mimiti Berlaku",
+    "lastUpdated": "Diropéa Panungtungan",
+    "developer": "Pamekar",
+    "packageName": "Ngaran Pakét",
+    "contactEmail": "Surélék Kontak",
+    "backToApp": "← Balik ka Rincian Aplikasi",
+    "backHome": "← Balik ka Tepas",
+    "sections": {
+      "overview": "1. Ringkesan",
+      "localProcessing": "2. Prosés Lokal & File Anjeun",
+      "dataCollection": "3. Pangumpulan Data & Layanan Pihak Katilu",
+      "permissions": "4. Idin",
+      "userRights": "5. Pilihan Anjeun & Panghapusan Data",
+      "children": "6. Privasi Barudak",
+      "changes": "7. Parobahan kana Kawijakan Ieu",
+      "contact": "8. Hubungi Urang"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (dimekarkeun ku SamGor) nyieun aplikasi utilitas Android praktis nu dirancang kalayan privasi salaku dadasarna. Kajaba dinyatakeun sacara jelas dina kawijakan privasi husus hiji aplikasi, parabot urang ngolah file anjeun sacara lokal dina alat anjeun.",
+      "localProcessing": "Urang henteu ngajalankeun sérver pamekar pikeun ngunggah, nyimpen, atawa nganalisis média pribadi, poto, PDF, atawa dokumén anjeun. File nu dipilih ku anjeun tetep aya dina alat anjeun dina kadali anjeun.",
+      "dataCollection": "Aplikasi gratis bisa ngagabungkeun Google Mobile Ads (AdMob), Google UMP pikeun ngatur idin, Firebase Analytics, atawa Firebase Crashlytics pikeun ngarojong pamekaran jeung ningkatkeun stabilitas aplikasi. File pribadi anjeun moal pernah kaasup dina paménta iklan atawa analitik.",
+      "permissions": "Unggal aplikasi ngan ménta idin Android nu bener-bener diperlukeun pikeun fitur utamana, saperti Storage Access Framework / MediaStore pikeun file nu dipilih pangguna.",
+      "userRights": "Anjeun bisa mupus cache/data aplikasi dina Setélan Android, mupus file hasil iraha waé, nyabut aplikasi, atawa ngatur préferénsi idin iklan ngaliwatan Pilihan Privasi di jero aplikasi lamun sayogi.",
+      "children": "Aplikasi urang henteu ditujukeun pikeun barudak di handapeun umur 13 taun. Urang henteu sacara ngahaja ngumpulkeun informasi pribadi ti barudak.",
+      "changes": "Urang bisa ngaropéa kawijakan privasi ti waktu ka waktu sabab aplikasi terus mekar. Pembaruan bakal dipasang dina kaca ieu kalayan tanggal 'Diropéa Panungtungan' nu anyar.",
+      "contact": "Lamun anjeun boga patarosan ngeunaan privasi atawa pangolahan data, mangga hubungi SamGor di anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Parabot Android mandiri nu dijieun kalayan taliti ku SamGor.",
+    "quickLinks": "Tautan Gancang",
+    "legal": "Légal & Rojongan",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Sakabéh hak ditangtayungan."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Transcoder audio jeung vidéo lokal sagala-bisa kalayan FFmpeg CLI husus.",
+      "description": "Didukung ku ffmpeg-kit-next, parabot Android serbaguna ieu ngamungkinkeun anjeun ngonvérsi, ngomprés, nyokot audio, nyetél kacepetan, ngagabungkeun klip, jeung ngajalankeun paréntah FFmpeg husus sapinuhna offline dina alat anjeun.",
+      "features": [
+        "Konvérsi antara MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV jeung sajabana",
+        "Komprési vidéo, pangaturan kacepetan, ngagabungkeun, jeung nyampur musik latar",
+        "Modeu baris paréntah FFmpeg husus bawaan kalayan citakan nu bisa dipaké deui",
+        "100% prosés lokal dina alat — file média moal pernah kaluar tina ponsel anjeun",
+        "Riwayat prosés jeung manajemen polder hasil nu fléksibel"
+      ],
+      "privacyNote": "Sakabéh transcoding vidéo, audio, jeung gambar jalan lokal ngaliwatan pustaka dinamis FFmpeg. Parangkat lunak mandiri; henteu pakait jeung proyék resmi FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Parabot profésional diagnostik jaringan jeung ngaréngsékeun masalah Android.",
+      "description": "Diagnosa masalah Wi-Fi jeung jaringan sélulér dina sababaraha detik ku auto-diagnosa berlapis sakali ketok, grafik Ping langsung, babandingan DNS, Traceroute, panyekenan port TCP, pamariksaan HTTP/TLS, jeung panemuan alat LAN.",
+      "features": [
+        "Diagnosa otomatis gangguan jaringan berlapis sakali ketok",
+        "Ping terus-terusan langsung kalayan grafik laténsi interaktif",
+        "Babandingan résolusi DNS, Traceroute, jeung panyeken port TCP",
+        "Pamariksaan sértipikat HTTP/TLS jeung waktu réspon",
+        "Analisis sinyal Wi-Fi jeung panyeken alat jaringan lokal (LAN)"
+      ],
+      "privacyNote": "Tés jaringan ngan dimimitian ku anjeun sarta jalan langsung tina alat anjeun. Log diagnostik tetep aya dina alat anjeun kajaba anjeun ékspor atawa bagikeun sacara manual."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Komprésor PDF pribadi 100% dina alat jeung éditor PDF lengkep.",
+      "description": "Komprés PDF ka ukuran file targét atawa sacara massal, gabungkeun, pisahkeun, ékstrak jeung susun kaca, robah Gambar jadi PDF atawa PDF jadi Gambar, jaga ku sandi, buka konci, tambahkeun watermark atawa nomer kaca, sarta pupus metadata — kabéh offline.",
+      "features": [
+        "Komprési PDF pinter kalayan ukuran file targét jeung modeu massal",
+        "Gabungkeun, pisahkeun, ékstrak, susun ulang, jeung pupus kaca PDF",
+        "Gambar jadi PDF, PDF jadi Gambar, jeung ékstraksi gambar nu napel",
+        "Protéksi sandi, buka konci, watermark, jeung panomeran kaca",
+        "Pupus metadata PDF sénsitip kalayan 100% prosés lokal"
+      ],
+      "privacyNote": "PDF jeung gambar anjeun diprosés ngan dina alat Android anjeun sarta moal pernah diunggah ka sérver pamekar mana waé."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Komprés, robah ukuran, jeung konvérsi poto sacara offline tanpa unggahan.",
+      "description": "Kurangan ukuran file poto bari ngajaga kualitas visual, robah diménsi, atawa konvérsi antara format JPEG, PNG, jeung WebP sapinuhna offline sangkan poto pribadi anjeun moal pernah kaluar tina alat.",
+      "features": [
+        "Komprési poto tunggal jeung massal nu gancang kalayan kadali kualitas",
+        "Robah ukuran poto dumasar diménsi husus atawa perséntase",
+        "Konvérsi format gambar antara JPEG, PNG, jeung WebP",
+        "Pratinjau ukuran file saméméh jeung sanggeus",
+        "100% prosés offline tanpa unggahan ka cloud"
+      ],
+      "privacyNote": "Poto nu dipilih dikomprés jeung dirobah ukuranna sacara lokal dina alat anjeun. Poto asli tetep teu kaganggu kajaba anjeun milih mupusna."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Leutikkeun ukuran file vidéo sacara lokal bari ngajaga privasi vidéo anjeun.",
+      "description": "Komprés vidéo badag kalayan gancang pikeun ngahemat rohangan panyimpenan atawa gampang dibagikeun dina aplikasi pesen. Atur résolusi, bitrate, jeung prasétél kualitas ku énkoding lokal nu gancang.",
+      "features": [
+        "Komprési résolusi jeung bitrate prasétél atawa husus",
+        "Perkiraan ukuran file hasil saméméh ngomprés",
+        "Énkoding vidéo lokal nu digancangkeun ku parangkat keras",
+        "Ngarojong MP4, MOV, MKV, jeung format vidéo sélulér umum",
+        "Ngajaga sakabéh vidéo pribadi anjeun tetep dina alat anjeun"
+      ],
+      "privacyNote": "Komprési vidéo dilakukeun sapinuhna dina alat anjeun. Teu aya file vidéo atawa gambar leutik nu diunggah ka sérver pamekar."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Ékstrak audio MP3 nu hérang tina vidéo naon waé sacara pribadi dina alat anjeun.",
+      "description": "Robah vidéo jadi file audio MP3 kualitas luhur dina sababaraha detik. Pilih bitrate, potong bagian audio, sarta simpen langsung dina alat kalayan 100% prosés lokal.",
+      "features": [
+        "Ékstraksi audio gancang tina vidéo ka MP3",
+        "Pilihan bitrate jeung kualitas audio nu bisa disaluyukeun",
+        "Ngarojong MP4, MKV, AVI, MOV, jeung wadah vidéo séjénna",
+        "Antarmuka beresih jeung hampang kalayan panyimpenan instan",
+        "100% prosés lokal — teu perlu internét pikeun konvérsi"
+      ],
+      "privacyNote": "Ékstraksi audio jalan sapinuhna offline dina alat anjeun. File vidéo jeung audio anjeun moal pernah kaluar tina ponsel anjeun."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Tarjamahan téks layar langsung ku mesin Offline, Cloud, jeung AI.",
+      "description": "Tarjamahkeun téks langsung dina layar dina gim, komik, aplikasi, jeung kaca wéb maké gelembung ngambang. Ganti sacara fléksibel antara OCR/tarjamahan 100% offline dina alat, Cloud API, jeung mesin tarjamahan AI.",
+      "features": [
+        "Lapisan ngambang pikeun tarjamahan layar instan langsung",
+        "Pilihan mesin fléksibel: Offline dina alat, Cloud API, atawa AI",
+        "Pangenalan téks OCR akurat dina alat pikeun rupa-rupa aksara",
+        "Modeu tarjamahan wewengkon pilihan jeung layar pinuh",
+        "Jalan lancar dina aplikasi, gim, jeung panyungsi"
+      ],
+      "privacyNote": "Tangkapan layar ngan kajadian nalika anjeun ngaktipkeun tarjamahan. Dina modeu Offline, OCR jeung tarjamahan tetep 100% dina alat; lamun anjeun milih mesin Cloud atawa AI, ngan téks nu dikenal wungkul nu dikirim ka panyadia tarjamahan pilihan anjeun."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Robah PR basa Inggris jeung téks jadi vidéo MP4 maca babarengan kalayan sorotan kecap.",
+      "description": "Jieun audio jeung vidéo MP4 maca babarengan basa Inggris nu pikaresepeun tina téks atawa PR naon waé, lengkep ku sorotan kecap demi kecap jeung pangulangan kalimah demi kalimah pikeun latihan basa nu éféktif.",
+      "features": [
+        "Robah bacaan jeung PR basa Inggris jadi vidéo MP4 maca babarengan",
+        "Sorotan kecap demi kecap sinkron gaya karaoke",
+        "Modeu malikan kalimah demi kalimah pikeun latihan pangucapan",
+        "Kacepetan nyarita, jeda, jeung gaya subtitle nu jelas sarta bisa diatur",
+        "Ékspor vidéo MP4 sacara lokal pikeun gampang dibagikeun jeung diajar offline"
+      ],
+      "privacyNote": "Téks nu diasupkeun jeung vidéo MP4 nu dijieun disimpen sacara lokal dina alat anjeun. Teu aya téks PR atawa vidéo ékspor nu dikumpulkeun ku sérver pamekar."
+    }
+  }
+}

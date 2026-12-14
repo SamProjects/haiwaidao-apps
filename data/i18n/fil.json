@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Mga Android Utility na Una ang Privacy",
+    "description": "Mabilis, maaasahan, at on-device na mga Android tool para sa media, PDF, networking, pagsasalin, at pag-aaral mula kay SamGor."
+  },
+  "nav": {
+    "apps": "Mga App",
+    "privacy": "Patakaran sa Privacy",
+    "contact": "Makipag-ugnayan",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privacy-First · 100% Pagproseso sa Device",
+    "title": "Mga Nakatutok na Android Tool para sa Bilis at Privacy",
+    "subtitle": "Mula sa video transcoding at PDF compression hanggang sa network diagnostics at screen translation — mga praktikal na utility na gumagalang sa iyong data at gumagana nang lokal sa iyong device.",
+    "exploreBtn": "Tuklasin ang mga App",
+    "privacyBtn": "Mga Patakaran sa Privacy"
+  },
+  "stats": {
+    "apps": "Mga Aktibong App",
+    "onDevice": "Lokal na Pagproseso",
+    "languages": "Mga Pandaigdigang Wika"
+  },
+  "catalog": {
+    "title": "Ang Aming mga App",
+    "subtitle": "Mag-browse sa lahat ng Android application ayon sa kategorya o maghanap ayon sa pangalan at feature.",
+    "searchPlaceholder": "Maghanap ng app, feature, o package name...",
+    "emptyTitle": "Walang nahanap na tumutugmang app",
+    "emptyDesc": "Subukan ang ibang keyword o bumalik sa Lahat ng App.",
+    "viewDetails": "Mga Detalye",
+    "privacyLink": "Privacy",
+    "version": "Bersyon",
+    "packageId": "Package ID",
+    "onDeviceBadge": "Sa Device",
+    "languageSearchPlaceholder": "Maghanap sa 64 na wika..."
+  },
+  "categories": {
+    "all": "Lahat ng App",
+    "media": "Media at Video",
+    "documents": "Mga Dokumento at PDF",
+    "network": "Mga Tool sa Network",
+    "productivity": "Produktibidad",
+    "education": "Edukasyon"
+  },
+  "detail": {
+    "backHome": "← Bumalik sa Lahat ng App",
+    "featuresTitle": "Mga Pangunahing Feature",
+    "privacyTitle": "Privacy at Kaligtasan ng Data",
+    "privacyDesc": "Basahin ang buong patakaran sa privacy para sa application na ito, kabilang ang mga pahintulot, detalye ng lokal na pagproseso, at mga pagsisiwalat ng third-party SDK.",
+    "openPrivacy": "Tingnan ang Patakaran sa Privacy",
+    "googlePlay": "Google Play",
+    "comingSoon": "Malapit na sa Google Play",
+    "copyPrivacyUrl": "Kopyahin ang Privacy URL",
+    "copied": "Nakopya!",
+    "notFoundTitle": "Hindi Nahanap ang App",
+    "notFoundDesc": "Hindi mahanap ang hiniling na application sa aming katalogo."
+  },
+  "privacy": {
+    "pageTitle": "Patakaran sa Privacy",
+    "generalTitle": "Haiwaidao Apps — Pangkalahatang Patakaran sa Privacy",
+    "generalSubtitle": "Pumili ng application sa ibaba upang tingnan ang nakalaang patakaran sa privacy nito, o basahin ang aming pangkalahatang mga prinsipyo sa privacy.",
+    "selectApp": "Pumili ng Application:",
+    "generalOption": "Pangkalahatang Patakaran (Lahat ng App)",
+    "effectiveDate": "Petsa ng Pagkabisa",
+    "lastUpdated": "Huling Na-update",
+    "developer": "Developer",
+    "packageName": "Package Name",
+    "contactEmail": "Email sa Pakikipag-ugnayan",
+    "backToApp": "← Bumalik sa Mga Detalye ng App",
+    "backHome": "← Bumalik sa Home",
+    "sections": {
+      "overview": "1. Pangkalahatang-ideya",
+      "localProcessing": "2. Lokal na Pagproseso at Iyong mga File",
+      "dataCollection": "3. Pangongolekta ng Data at Mga Serbisyo ng Third-Party",
+      "permissions": "4. Mga Pahintulot",
+      "userRights": "5. Iyong mga Pagpipilian at Pagbura ng Data",
+      "children": "6. Privacy ng mga Bata",
+      "changes": "7. Mga Pagbabago sa Patakarang Ito",
+      "contact": "8. Makipag-ugnayan sa Amin"
+    },
+    "generalBody": {
+      "overview": "Ang Haiwaidao Apps (binuo ni SamGor) ay gumagawa ng mga praktikal na Android utility na idinisenyo na may privacy sa kaibuturan. Maliban kung tahasang nakasaad nang iba sa partikular na patakaran sa privacy ng isang app, lokal na pinoproseso ng aming mga tool ang iyong mga file sa iyong device.",
+      "localProcessing": "Hindi kami nagpapatakbo ng mga server ng developer upang mag-upload, mag-imbak, o mag-analisa ng iyong personal na media, larawan, PDF, o dokumento. Ang mga file na pinili mo ay nananatili sa iyong device sa ilalim ng iyong kontrol.",
+      "dataCollection": "Maaaring isama ng mga libreng application ang Google Mobile Ads (AdMob), Google UMP para sa pamamahala ng pahintulot, Firebase Analytics, o Firebase Crashlytics upang suportahan ang pag-develop at pahusayin ang katatagan ng app. Hindi kailanman isinasama ang iyong mga personal na file sa mga kahilingan ng ad o analytics.",
+      "permissions": "Ang bawat app ay humihiling lamang ng mga pahintulot sa Android na talagang kinakailangan para sa mga pangunahing feature nito, tulad ng Storage Access Framework / MediaStore para sa mga file na pinili ng user.",
+      "userRights": "Maaari mong i-clear ang cache/data ng app sa Mga Setting ng Android, burahin ang mga output file anumang oras, i-uninstall ang app, o pamahalaan ang mga kagustuhan sa pahintulot ng ad sa pamamagitan ng in-app na Mga Opsyon sa Privacy kung saan naaangkop.",
+      "children": "Ang aming mga application ay hindi nakatuon sa mga batang wala pang 13 taong gulang. Hindi kami sadyang nangongolekta ng personal na impormasyon mula sa mga bata.",
+      "changes": "Maaari naming i-update ang aming mga patakaran sa privacy paminsan-minsan habang nagbabago ang mga app. Ang mga update ay ipo-post sa pahinang ito na may binagong petsa ng 'Huling Na-update'.",
+      "contact": "Kung mayroon kang anumang katanungan tungkol sa privacy o paghawak ng data, mangyaring makipag-ugnayan kay SamGor sa anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Mga independiyenteng Android utility na maingat na ginawa ni SamGor.",
+    "quickLinks": "Mga Mabilisang Link",
+    "legal": "Legal at Suporta",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Nakalaan ang lahat ng karapatan."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "All-in-one na lokal na audio at video transcoder na may custom na FFmpeg CLI.",
+      "description": "Pinapagana ng ffmpeg-kit-next, ang maraming-gamit na Android utility na ito ay nagbibigay-daan sa iyong mag-convert, mag-compress, kumuha ng audio, mag-adjust ng bilis, magsama ng mga clip, at magpatakbo ng mga custom na FFmpeg command nang ganap na offline sa iyong device.",
+      "features": [
+        "Mag-convert sa pagitan ng MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV at iba pa",
+        "Video compression, pagsasaayos ng bilis, pagsasama, at paghahalo ng background music",
+        "Built-in na custom FFmpeg command-line mode na may mga magagamit muli na template",
+        "100% lokal na pagproseso sa device — hindi kailanman umaalis sa iyong telepono ang mga media file",
+        "Kasaysayan ng pagproseso at nababaluktot na pamamahala ng output folder"
+      ],
+      "privacyNote": "Lahat ng video, audio, at image transcoding ay tumatakbo nang lokal sa pamamagitan ng FFmpeg dynamic libraries. Independiyenteng software; hindi kaakibat ng opisyal na proyektong FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Propesyonal na toolkit para sa Android network diagnostics at pag-troubleshoot.",
+      "description": "I-diagnose ang mga isyu sa Wi-Fi at mobile network sa loob ng ilang segundo gamit ang one-tap layered auto-diagnosis, real-time na tuloy-tuloy na Ping chart, paghahambing ng DNS lookup, Traceroute, TCP port scanning, mga pagsusuri sa HTTP/TLS, at pagtuklas ng LAN device.",
+      "features": [
+        "One-tap na layered automatic network fault diagnosis",
+        "Real-time na tuloy-tuloy na Ping na may interactive na latency chart",
+        "Paghahambing ng DNS resolution, Traceroute, at TCP port scanner",
+        "Inspeksyon ng HTTP/TLS certificate at oras ng pagtugon",
+        "Pagsusuri ng signal ng Wi-Fi at scanner ng local area network (LAN) device"
+      ],
+      "privacyNote": "Ikaw lamang ang nagsisimula ng mga network test at direktang tumatakbo ang mga ito mula sa iyong device. Nananatili sa iyong device ang mga diagnostic log maliban kung manu-mano mo itong i-export o ibahagi."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Pribado, 100% on-device na PDF compressor at kumpletong PDF editor.",
+      "description": "I-compress ang mga PDF sa target na laki ng file o nang maramihan, pagsamahin, hatiin, kunin at ayusin ang mga pahina, i-convert ang Larawan sa PDF o PDF sa Larawan, protektahan, i-unlock, magdagdag ng watermark o numero ng pahina, at alisin ang metadata — lahat ay offline.",
+      "features": [
+        "Matalinong PDF compression na may target na laki ng file at batch mode",
+        "Pagsamahin, hatiin, kunin, ayusin muli, at burahin ang mga pahina ng PDF",
+        "Larawan sa PDF, PDF sa Larawan, at pagkuha ng naka-embed na larawan",
+        "Proteksyon ng password, pag-unlock, watermark, at paglalagay ng numero ng pahina",
+        "Alisin ang sensitibong PDF metadata na may 100% lokal na pagproseso"
+      ],
+      "privacyNote": "Ang iyong mga PDF at larawan ay eksklusibong pinoproseso sa iyong Android device at hindi kailanman ina-upload sa anumang server ng developer."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "I-compress, i-resize, at i-convert ang mga larawan nang offline nang walang upload.",
+      "description": "Paliitin ang laki ng file ng larawan habang pinapanatili ang kalidad ng imahe, i-resize ang mga dimensyon, o i-convert sa pagitan ng JPEG, PNG, at WebP nang ganap na offline upang hindi kailanman umalis sa iyong device ang iyong mga personal na larawan.",
+      "features": [
+        "Mabilis na isahan at maramihang photo compression na may kontrol sa kalidad",
+        "I-resize ang mga larawan ayon sa custom na dimensyon o porsyento",
+        "I-convert ang format ng larawan sa pagitan ng JPEG, PNG, at WebP",
+        "Preview ng laki ng file bago at pagkatapos",
+        "100% offline na pagproseso nang walang cloud upload"
+      ],
+      "privacyNote": "Ang mga napiling larawan ay kino-compress at nire-resize nang lokal sa iyong device. Nananatiling hindi nagagalaw ang mga orihinal na larawan maliban kung pipiliin mong burahin ang mga ito."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Paliitin ang laki ng video file nang lokal habang pinananatiling pribado ang iyong mga video.",
+      "description": "Mabilis na i-compress ang malalaking video upang makatipid ng storage o madaling maibahagi sa mga messaging app. I-adjust ang resolution, bitrate, at quality preset gamit ang mabilis na on-device encoding.",
+      "features": [
+        "Preset at custom na compression ng resolution at bitrate",
+        "Tantyahin ang laki ng output file bago mag-compress",
+        "Hardware-accelerated na lokal na video encoding",
+        "Sumusuporta sa MP4, MOV, MKV, at karaniwang mga format ng mobile video",
+        "Pinapanatili ang lahat ng iyong personal na video sa iyong device lamang"
+      ],
+      "privacyNote": "Ang video compression ay ganap na isinasagawa sa iyong device. Walang video file o thumbnail na ina-upload sa mga server ng developer."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Kumuha ng malinaw na MP3 audio mula sa anumang video nang pribado sa iyong device.",
+      "description": "Gawing de-kalidad na MP3 audio file ang mga video sa loob ng ilang segundo. Pumili ng bitrate, mag-trim ng mga bahagi ng audio, at direktang i-save sa iyong device na may 100% lokal na pagproseso.",
+      "features": [
+        "Mabilis na pagkuha ng audio mula sa video patungong MP3",
+        "Nako-customize na audio bitrate at mga opsyon sa kalidad",
+        "Sumusuporta sa MP4, MKV, AVI, MOV, at iba pang video container",
+        "Malinis at magaan na interface na may agarang pag-save",
+        "100% lokal na pagproseso — hindi kailangan ng internet para sa conversion"
+      ],
+      "privacyNote": "Ang pagkuha ng audio ay tumatakbo nang ganap na offline sa iyong device. Hindi kailanman umaalis sa iyong telepono ang iyong mga video at audio file."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Real-time na pagsasalin ng teksto sa screen gamit ang Offline, Cloud, at AI engine.",
+      "description": "Isalin ang teksto nang direkta sa iyong screen sa mga laro, komiks, app, at web page gamit ang floating bubble. Lumipat nang malaya sa pagitan ng 100% offline na on-device OCR/translation, Cloud API, at mga AI translation engine.",
+      "features": [
+        "Floating overlay para sa agarang real-time na pagsasalin sa screen",
+        "Nababaluktot na pagpili ng engine: Offline sa device, Cloud API, o AI",
+        "Tumpak na on-device OCR text recognition sa maraming sistema ng pagsulat",
+        "Mga mode ng pagsasalin para sa piling bahagi at buong screen",
+        "Gumagana nang maayos sa mga app, laro, at browser"
+      ],
+      "privacyNote": "Nagaganap lamang ang screen capture kapag aktibo mong sinimulan ang pagsasalin. Sa Offline mode, 100% sa device nananatili ang OCR at pagsasalin; kung pipiliin mo ang Cloud o AI engine, tanging ang nakilalang teksto lamang ang ipinapadala sa napili mong translation provider."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Gawing read-along MP4 video na may word highlighting ang English homework at teksto.",
+      "description": "Gumawa ng nakakaengganyong English read-along audio at MP4 video mula sa anumang teksto o takdang-aralin, na may salita-por-salitang pag-highlight at paulit-ulit na pangungusap para sa epektibong pagsasanay sa wika.",
+      "features": [
+        "I-convert ang mga tekstong Ingles at takdang-aralin sa read-along MP4 video",
+        "Naka-sync na salita-por-salitang pag-highlight na parang karaoke",
+        "Sentence-by-sentence repeat mode para sa pagsasanay ng pagbigkas",
+        "Nako-customize na bilis ng pagsasalita, mga paghinto, at malinaw na estilo ng subtitle",
+        "I-export ang mga MP4 video nang lokal para sa madaling pagbabahagi at offline na pag-aaral"
+      ],
+      "privacyNote": "Ang inilagay na teksto at nabuong MP4 video ay nakaimbak nang lokal sa iyong device. Walang teksto ng takdang-aralin o na-export na video ang kinokolekta ng mga server ng developer."
+    }
+  }
+}

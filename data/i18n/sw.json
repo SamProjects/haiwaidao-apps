@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Zana za Android Zinazozingatia Faragha",
+    "description": "Zana za haraka, za kuaminika na zinazofanya kazi ndani ya kifaa za Android kwa media, PDF, mtandao, tafsiri na kujifunza kutoka kwa SamGor."
+  },
+  "nav": {
+    "apps": "Programu",
+    "privacy": "Sera ya Faragha",
+    "contact": "Wasiliana",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Faragha Kwanza · Uchakataji wa 100% Ndani ya Kifaa",
+    "title": "Zana Makini za Android Zilizojengwa kwa Kasi na Faragha",
+    "subtitle": "Kuanzia kubadilisha video na kubana PDF hadi uchunguzi wa mtandao na tafsiri ya skrini — zana za vitendo zinazoheshimu data yako na kufanya kazi ndani ya kifaa chako.",
+    "exploreBtn": "Chunguza Programu",
+    "privacyBtn": "Sera za Faragha"
+  },
+  "stats": {
+    "apps": "Programu Zinazotumika",
+    "onDevice": "Uchakataji wa Ndani",
+    "languages": "Lugha za Kimataifa"
+  },
+  "catalog": {
+    "title": "Programu Zetu",
+    "subtitle": "Vinjari programu zote za Android kwa kategoria au tafuta kwa jina na kipengele.",
+    "searchPlaceholder": "Tafuta programu, vipengele au jina la kifurushi...",
+    "emptyTitle": "Hakuna programu zinazolingana zilizopatikana",
+    "emptyDesc": "Jaribu neno jingine kuu au rudi kwenye Programu Zote.",
+    "viewDetails": "Maelezo",
+    "privacyLink": "Faragha",
+    "version": "Toleo",
+    "packageId": "Kitambulisho cha Kifurushi",
+    "onDeviceBadge": "Ndani ya Kifaa",
+    "languageSearchPlaceholder": "Tafuta lugha 64..."
+  },
+  "categories": {
+    "all": "Programu Zote",
+    "media": "Media na Video",
+    "documents": "Nyaraka na PDF",
+    "network": "Zana za Mtandao",
+    "productivity": "Uzalishaji",
+    "education": "Elimu"
+  },
+  "detail": {
+    "backHome": "← Rudi kwenye Programu Zote",
+    "featuresTitle": "Vipengele Muhimu",
+    "privacyTitle": "Faragha na Usalama wa Data",
+    "privacyDesc": "Soma sera kamili ya faragha ya programu hii, ikijumuisha ruhusa, maelezo ya uchakataji wa ndani na ufichuzi wa SDK za wahusika wengine.",
+    "openPrivacy": "Tazama Sera ya Faragha",
+    "googlePlay": "Google Play",
+    "comingSoon": "Inakuja Hivi Karibuni kwenye Google Play",
+    "copyPrivacyUrl": "Nakili URL ya Faragha",
+    "copied": "Imenakiliwa!",
+    "notFoundTitle": "Programu Haijapatikana",
+    "notFoundDesc": "Programu uliyoomba haikupatikana katika orodha yetu."
+  },
+  "privacy": {
+    "pageTitle": "Sera ya Faragha",
+    "generalTitle": "Haiwaidao Apps — Sera ya Jumla ya Faragha",
+    "generalSubtitle": "Chagua programu hapa chini ili kutazama sera yake maalum ya faragha, au soma kanuni zetu za jumla za faragha.",
+    "selectApp": "Chagua Programu:",
+    "generalOption": "Sera ya Jumla (Programu Zote)",
+    "effectiveDate": "Tarehe ya Kuanza Kutumika",
+    "lastUpdated": "Ilisasishwa Mwisho",
+    "developer": "Msanidi Programu",
+    "packageName": "Jina la Kifurushi",
+    "contactEmail": "Barua Pepe ya Mawasiliano",
+    "backToApp": "← Rudi kwenye Maelezo ya Programu",
+    "backHome": "← Rudi Nyumbani",
+    "sections": {
+      "overview": "1. Muhtasari",
+      "localProcessing": "2. Uchakataji wa Ndani na Faili Zako",
+      "dataCollection": "3. Ukusanyaji wa Data na Huduma za Wahusika Wengine",
+      "permissions": "4. Ruhusa",
+      "userRights": "5. Chaguo Zako na Kufuta Data",
+      "children": "6. Faragha ya Watoto",
+      "changes": "7. Mabadiliko ya Sera Hii",
+      "contact": "8. Wasiliana Nasi"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (iliyotengenezwa na SamGor) huunda programu za vitendo za Android zilizoundwa kwa kuzingatia faragha. Isipokuwa pale ambapo imeelezwa waziwazi vinginevyo katika sera maalum ya faragha ya programu, zana zetu huchakata faili zako ndani ya kifaa chako.",
+      "localProcessing": "Hatuendeshi seva za wasanidi programu ili kupakia, kuhifadhi au kuchambua media zako za kibinafsi, picha, PDF au nyaraka. Faili unazochagua hubaki kwenye kifaa chako chini ya udhibiti wako.",
+      "dataCollection": "Programu za bure zinaweza kuunganisha Google Mobile Ads (AdMob), Google UMP kwa usimamizi wa idhini, Firebase Analytics au Firebase Crashlytics ili kusaidia maendeleo na kuboresha uthabiti wa programu. Faili zako za kibinafsi hazijumuishwi kamwe katika maombi ya matangazo au takwimu.",
+      "permissions": "Kila programu huomba tu ruhusa za Android zinazohitajika kabisa kwa vipengele vyake vya msingi, kama vile Storage Access Framework / MediaStore kwa faili zilizochaguliwa na mtumiaji.",
+      "userRights": "Unaweza kufuta akiba/data ya programu katika Mipangilio ya Android, kufuta faili zilizotolewa wakati wowote, kuondoa programu au kudhibiti mapendeleo ya idhini ya matangazo kupitia Chaguo za Faragha ndani ya programu inapohusika.",
+      "children": "Programu zetu hazijaelekezwa kwa watoto chini ya umri wa miaka 13. Hatukusanyi taarifa za kibinafsi kutoka kwa watoto kwa makusudi.",
+      "changes": "Tunaweza kusasisha sera zetu za faragha mara kwa mara kadri programu zinavyokua. Masasisho yatachapishwa kwenye ukurasa huu pamoja na tarehe iliyorekebishwa ya 'Ilisasishwa Mwisho'.",
+      "contact": "Ikiwa una maswali yoyote kuhusu faragha au ushughulikiaji wa data, tafadhali wasiliana na SamGor kupitia anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Zana huru za Android zilizotengenezwa kwa umakini na SamGor.",
+    "quickLinks": "Viungo vya Haraka",
+    "legal": "Sheria na Msaada",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Haki zote zimehifadhiwa."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Kibadilisha sauti na video cha ndani chenye FFmpeg CLI maalum.",
+      "description": "Inaendeshwa na ffmpeg-kit-next, zana hii ya Android hukuruhusu kubadilisha, kubana, kutoa sauti, kurekebisha kasi, kuunganisha klipu na kuendesha amri maalum za FFmpeg nje ya mtandao kabisa kwenye kifaa chako.",
+      "features": [
+        "Badilisha kati ya MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV na zaidi",
+        "Kubana video, kurekebisha kasi, kuunganisha na kuchanganya muziki wa chinichini",
+        "Hali ya amri maalum ya FFmpeg iliyojengewa ndani yenye violezo vinavyoweza kutumika tena",
+        "Uchakataji wa 100% ndani ya kifaa — faili za media haziondoki kamwe kwenye simu yako",
+        "Historia ya uchakataji na usimamizi rahisi wa folda ya matokeo"
+      ],
+      "privacyNote": "Ubadilishaji wote wa video, sauti na picha hufanyika ndani ya kifaa kupitia maktaba za FFmpeg. Programu huru; haina uhusiano na mradi rasmi wa FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Zana ya kitaalamu ya uchunguzi na utatuzi wa matatizo ya mtandao wa Android.",
+      "description": "Gundua matatizo ya Wi-Fi na mtandao wa simu kwa sekunde ukitumia uchunguzi otomatiki wa mguso mmoja, chati za Ping za wakati halisi, ulinganisho wa DNS, Traceroute, uchunguzi wa bandari ya TCP, ukaguzi wa HTTP/TLS na ugunduzi wa vifaa vya LAN.",
+      "features": [
+        "Uchunguzi otomatiki wa hitilafu ya mtandao kwa mguso mmoja",
+        "Ping ya wakati halisi inayoendelea yenye chati shirikishi za ucheleweshaji",
+        "Ulinganisho wa utatuzi wa DNS, Traceroute na skana ya bandari ya TCP",
+        "Ukaguzi wa cheti cha HTTP/TLS na muda wa majibu",
+        "Uchambuzi wa mawimbi ya Wi-Fi na skana ya vifaa vya mtandao wa ndani (LAN)"
+      ],
+      "privacyNote": "Majaribio ya mtandao huanzishwa nawe pekee na huendeshwa moja kwa moja kutoka kwa kifaa chako. Kumbukumbu za uchunguzi hubaki kwenye kifaa chako isipokuwa uzihamishe au uzishiriki mwenyewe."
+    },
+    "pdfcompressor": {
+      "name": "Kibani cha PDF na Zana",
+      "tagline": "Kibani cha PDF cha faragha, 100% ndani ya kifaa na kihariri kamili cha PDF.",
+      "description": "Bana PDF hadi ukubwa lengwa wa faili au kwa makundi, unganisha, gawanya, toa na panga kurasa, badilisha Picha kuwa PDF au PDF kuwa Picha, linda kwa nenosiri, fungua, ongeza alama za maji au namba za kurasa na ondoa metadata — yote nje ya mtandao.",
+      "features": [
+        "Ubanaji mahiri wa PDF wenye ukubwa lengwa wa faili na hali ya makundi",
+        "Unganisha, gawanya, toa, panga upya na futa kurasa za PDF",
+        "Picha kuwa PDF, PDF kuwa Picha na kutoa picha zilizopachikwa",
+        "Ulinzi wa nenosiri, kufungua, alama ya maji na kuongeza namba za kurasa",
+        "Ondoa metadata nyeti ya PDF kwa uchakataji wa 100% wa ndani"
+      ],
+      "privacyNote": "PDF na picha zako huchakatwa pekee kwenye kifaa chako cha Android na hazipakiwi kamwe kwenye seva yoyote ya msanidi programu."
+    },
+    "photocompressor": {
+      "name": "Kibani cha Picha",
+      "tagline": "Bana, badilisha ukubwa na geuza picha nje ya mtandao bila kupakia popote.",
+      "description": "Punguza ukubwa wa faili za picha huku ukihifadhi ubora wa mwonekano, badilisha vipimo au geuza kati ya miundo ya JPEG, PNG na WebP nje ya mtandao kabisa.",
+      "features": [
+        "Ubanaji wa haraka wa picha moja na makundi wenye udhibiti wa ubora",
+        "Badilisha ukubwa wa picha kwa vipimo maalum au asilimia",
+        "Geuza miundo ya picha kati ya JPEG, PNG na WebP",
+        "Onyesho la kukagua ukubwa wa faili kabla na baada",
+        "Uchakataji wa 100% nje ya mtandao bila kupakia kwenye wingu"
+      ],
+      "privacyNote": "Picha zilizochaguliwa hubanwa na kubadilishwa ukubwa ndani ya kifaa chako. Picha asili hubaki bila kuguswa isipokuwa uchague kuzifuta."
+    },
+    "videocompressor": {
+      "name": "Kibani cha Video",
+      "tagline": "Punguza ukubwa wa faili za video ndani ya kifaa huku ukihifadhi faragha ya video zako.",
+      "description": "Bana video kubwa haraka ili kuokoa nafasi ya kuhifadhi au kushiriki kwa urahisi kwenye programu za ujumbe. Rekebisha ubora, kiwango cha biti na mipangilio ya awali kwa usimbaji wa haraka ndani ya kifaa.",
+      "features": [
+        "Ubanaji wa ubora na kiwango cha biti cha awali na maalum",
+        "Kadiria ukubwa wa faili ya matokeo kabla ya kubana",
+        "Usimbaji wa video wa ndani unaoharakishwa na maunzi",
+        "Inaauni MP4, MOV, MKV na miundo ya kawaida ya video za simu",
+        "Huwaweka video zako zote za kibinafsi kwenye kifaa chako pekee"
+      ],
+      "privacyNote": "Ubanaji wa video hufanyika kikamilifu kwenye kifaa chako. Hakuna faili za video au vijipicha vinavyopakiwa kwenye seva za wasanidi programu."
+    },
+    "video2mp3": {
+      "name": "Video kuwa MP3",
+      "tagline": "Toa sauti safi ya MP3 kutoka kwa video yoyote kwa faragha kwenye kifaa chako.",
+      "description": "Geuza video kuwa faili za sauti za MP3 za ubora wa juu kwa sekunde. Chagua kiwango cha biti, kata sehemu za sauti na hifadhi moja kwa moja kwenye kifaa chako kwa uchakataji wa 100% wa ndani.",
+      "features": [
+        "Utoaji wa haraka wa sauti kutoka video kuwa MP3",
+        "Chaguo zinazoweza kurekebishwa za kiwango cha biti na ubora wa sauti",
+        "Inaauni MP4, MKV, AVI, MOV na vyombo vingine vya video",
+        "Kiolesura safi, chepesi chenye uhifadhi wa papo hapo",
+        "Uchakataji wa 100% wa ndani — hakuna intaneti inayohitajika kwa ubadilishaji"
+      ],
+      "privacyNote": "Utoaji wa sauti hufanya kazi nje ya mtandao kabisa kwenye kifaa chako. Faili zako za video na sauti haziondoki kamwe kwenye simu yako."
+    },
+    "screentranslator": {
+      "name": "Mtafsiri wa Skrini",
+      "tagline": "Tafsiri ya maandishi ya wakati halisi kwenye skrini yenye injini za Nje ya Mtandao, Wingu na AI.",
+      "description": "Tafsiri maandishi moja kwa moja kwenye skrini yako katika michezo, katuni, programu na kurasa za wavuti kwa kiputo kinachoelea. Badili kwa urahisi kati ya OCR/tafsiri ya 100% nje ya mtandao ndani ya kifaa, API za Wingu na injini za tafsiri za AI.",
+      "features": [
+        "Kifuniko kinachoelea kwa tafsiri ya papo hapo ya wakati halisi kwenye skrini",
+        "Chaguo rahisi la injini: Nje ya mtandao ndani ya kifaa, API ya Wingu au AI",
+        "Utambuzi sahihi wa maandishi ya OCR ndani ya kifaa katika hati nyingi",
+        "Hali za uteuzi wa eneo na tafsiri ya skrini nzima",
+        "Inafanya kazi bila tatizo katika programu, michezo na vivinjari"
+      ],
+      "privacyNote": "Picha ya skrini inachukuliwa tu unapoanzisha tafsiri kikamilifu. Katika hali ya Nje ya Mtandao, OCR na tafsiri hubaki 100% ndani ya kifaa; ukichagua injini za Wingu au AI, maandishi yaliyotambuliwa pekee ndiyo yanayotumwa kwa mtoa huduma wa tafsiri uliyemchagua."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Geuza kazi za nyumbani za Kiingereza na maandishi kuwa video za MP4 za kusoma pamoja zenye kuangazia maneno.",
+      "description": "Unda sauti na video za MP4 za kuvutia za kusoma pamoja za Kiingereza kutoka kwa maandishi au kazi yoyote ya nyumbani, zikiwa na kuangazia neno kwa neno na kurudia sentensi kwa sentensi kwa mazoezi bora ya lugha.",
+      "features": [
+        "Badilisha vifungu vya Kiingereza na kazi za nyumbani kuwa video za MP4 za kusoma pamoja",
+        "Kuangazia neno kwa neno kwa mtindo wa karaoke uliosawazishwa",
+        "Hali ya kurudia sentensi kwa sentensi kwa mazoezi ya kuiga matamshi",
+        "Kasi ya kuzungumza, mapumziko na mtindo safi wa manukuu unaoweza kurekebishwa",
+        "Hamisha video za MP4 ndani ya kifaa kwa kushiriki rahisi na kujifunza nje ya mtandao"
+      ],
+      "privacyNote": "Maandishi yaliyoingizwa na video za MP4 zilizoundwa huhifadhiwa ndani ya kifaa chako. Hakuna maandishi ya kazi za nyumbani au video zilizohamishwa zinazokusanywa na seva za wasanidi programu."
+    }
+  }
+}

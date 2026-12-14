@@ -1,0 +1,26 @@
+{
+  "slug": "video2mp3",
+  "packageId": "com.aistudio.videotomp3.kxmpzq",
+  "version": "1.0",
+  "category": "media",
+  "accentColor": "#ec4899",
+  "icon": "assets/images/apps/video2mp3/icon.png",
+  "screenshots": [
+    "assets/images/apps/video2mp3/screenshots/01.png",
+    "assets/images/apps/video2mp3/screenshots/02.png",
+    "assets/images/apps/video2mp3/screenshots/03.png",
+    "assets/images/apps/video2mp3/screenshots/04.png",
+    "assets/images/apps/video2mp3/screenshots/05.png",
+    "assets/images/apps/video2mp3/screenshots/06.png"
+  ],
+  "fallbackGlyph": "MP3",
+  "onDevice": true,
+  "playStoreUrl": "",
+  "effectiveDate": "2026-10-09",
+  "lastUpdated": "2026-10-09",
+  "permissions": [
+    "READ_MEDIA_VIDEO / Storage Access Framework",
+    "INTERNET (Ads & Diagnostics only)"
+  ],
+  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+}

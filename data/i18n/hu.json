@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Adatvédelem-központú Android segédprogramok",
+    "description": "Gyors, megbízható, helyben futó Android eszközök médiához, PDF-ekhez, hálózathoz, fordításhoz és tanuláshoz a SamGor-tól."
+  },
+  "nav": {
+    "apps": "Alkalmazások",
+    "privacy": "Adatvédelmi irányelvek",
+    "contact": "Kapcsolat",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Adatvédelem mindenekelőtt · 100%-ban eszközön történő feldolgozás",
+    "title": "Gyorsaságra és adatvédelemre tervezett Android eszközök",
+    "subtitle": "A videókonvertálástól és PDF-tömörítéstől a hálózati diagnosztikáig és képernyőfordításig — praktikus segédprogramok, amelyek tiszteletben tartják adatait, és helyben működnek az eszközén.",
+    "exploreBtn": "Alkalmazások felfedezése",
+    "privacyBtn": "Adatvédelmi irányelvek"
+  },
+  "stats": {
+    "apps": "Aktív alkalmazás",
+    "onDevice": "Helyi feldolgozás",
+    "languages": "Globális nyelv"
+  },
+  "catalog": {
+    "title": "Alkalmazásaink",
+    "subtitle": "Böngésszen az összes Android alkalmazás között kategória szerint, vagy keressen név és funkció alapján.",
+    "searchPlaceholder": "Alkalmazások, funkciók vagy csomagnév keresése...",
+    "emptyTitle": "Nem található megfelelő alkalmazás",
+    "emptyDesc": "Próbáljon meg egy másik kulcsszót, vagy váltson vissza az Összes alkalmazás nézetre.",
+    "viewDetails": "Részletek",
+    "privacyLink": "Adatvédelem",
+    "version": "Verzió",
+    "packageId": "Csomagazonosító",
+    "onDeviceBadge": "Eszközön",
+    "languageSearchPlaceholder": "Keresés 64 nyelv között..."
+  },
+  "categories": {
+    "all": "Összes alkalmazás",
+    "media": "Média és videó",
+    "documents": "Dokumentumok és PDF",
+    "network": "Hálózati eszközök",
+    "productivity": "Hatékonyság",
+    "education": "Oktatás"
+  },
+  "detail": {
+    "backHome": "← Vissza az összes alkalmazáshoz",
+    "featuresTitle": "Főbb funkciók",
+    "privacyTitle": "Adatvédelem és adatbiztonság",
+    "privacyDesc": "Olvassa el az alkalmazás teljes adatvédelmi irányelveit, beleértve az engedélyeket, a helyi feldolgozás részleteit és a harmadik féltől származó SDK-k tájékoztatóját.",
+    "openPrivacy": "Adatvédelmi irányelvek megtekintése",
+    "googlePlay": "Google Play",
+    "comingSoon": "Hamarosan a Google Play áruházban",
+    "copyPrivacyUrl": "Adatvédelmi URL másolása",
+    "copied": "Másolva!",
+    "notFoundTitle": "Az alkalmazás nem található",
+    "notFoundDesc": "A kért alkalmazás nem található a katalógusunkban."
+  },
+  "privacy": {
+    "pageTitle": "Adatvédelmi irányelvek",
+    "generalTitle": "Haiwaidao Apps — Általános adatvédelmi irányelvek",
+    "generalSubtitle": "Válasszon ki egy alkalmazást alább a saját adatvédelmi irányelveinek megtekintéséhez, vagy olvassa el általános adatvédelmi elveinket.",
+    "selectApp": "Alkalmazás kiválasztása:",
+    "generalOption": "Általános irányelvek (Összes alkalmazás)",
+    "effectiveDate": "Hatálybalépés dátuma",
+    "lastUpdated": "Utoljára frissítve",
+    "developer": "Fejlesztő",
+    "packageName": "Csomagnév",
+    "contactEmail": "Kapcsolattartási e-mail",
+    "backToApp": "← Vissza az alkalmazás részleteihez",
+    "backHome": "← Vissza a kezdőlapra",
+    "sections": {
+      "overview": "1. Áttekintés",
+      "localProcessing": "2. Helyi feldolgozás és az Ön fájljai",
+      "dataCollection": "3. Adatgyűjtés és harmadik féltől származó szolgáltatások",
+      "permissions": "4. Engedélyek",
+      "userRights": "5. Az Ön választásai és adattörlés",
+      "children": "6. Gyermekek adatvédelme",
+      "changes": "7. Az irányelvek módosítása",
+      "contact": "8. Kapcsolatfelvétel"
+    },
+    "generalBody": {
+      "overview": "A Haiwaidao Apps (fejlesztő: SamGor) praktikus Android segédprogramokat készít, amelyek középpontjában az adatvédelem áll. Hacsak egy alkalmazás saját adatvédelmi irányelve kifejezetten másként nem rendelkezik, eszközeink helyben, az Ön eszközén dolgozzák fel a fájlokat.",
+      "localProcessing": "Nem üzemeltetünk fejlesztői szervereket személyes médiái, fotói, PDF-fájljai vagy dokumentumai feltöltésére, tárolására vagy elemzésére. A kiválasztott fájlok az Ön eszközén, az Ön felügyelete alatt maradnak.",
+      "dataCollection": "Az ingyenes alkalmazások integrálhatják a Google Mobile Ads (AdMob), a hozzájárulás-kezeléshez használt Google UMP (User Messaging Platform), a Firebase Analytics vagy a Firebase Crashlytics szolgáltatásokat a fejlesztés támogatása és a stabilitás javítása érdekében. Személyes fájljai soha nem kerülnek bele hirdetési vagy elemzési kérésekbe.",
+      "permissions": "Minden alkalmazás kizárólag az alapvető funkcióihoz feltétlenül szükséges Android-engedélyeket kéri, például a Storage Access Framework / MediaStore hozzáférést a felhasználó által kiválasztott fájlokhoz.",
+      "userRights": "Az Android Beállításokban törölheti az alkalmazás gyorsítótárát/adatait, bármikor törölheti a kimeneti fájlokat, eltávolíthatja az alkalmazást, vagy ahol elérhető, az alkalmazáson belüli Adatvédelmi beállításokban kezelheti a hirdetési hozzájárulásokat.",
+      "children": "Alkalmazásaink nem 13 év alatti gyermekeknek szólnak. Tudatosan nem gyűjtünk személyes adatokat gyermekektől.",
+      "changes": "Az alkalmazások fejlődésével időről időre frissíthetjük adatvédelmi irányelveinket. A frissítéseket ezen az oldalon tesszük közzé a módosított „Utoljára frissítve” dátummal.",
+      "contact": "Ha bármilyen kérdése van az adatvédelemmel vagy az adatkezeléssel kapcsolatban, kérjük, lépjen kapcsolatba SamGor-ral az anheiyouxia@gmail.com címen."
+    }
+  },
+  "footer": {
+    "tagline": "Független Android segédprogramok, amelyeket SamGor gondossággal készített.",
+    "quickLinks": "Gyorslinkek",
+    "legal": "Jogi információk és támogatás",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Minden jog fenntartva."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Minden az egyben helyi hang- és videókonvertáló egyéni FFmpeg CLI-vel.",
+      "description": "Az ffmpeg-kit-next alapjaira épülő sokoldalú Android segédprogram lehetővé teszi a konvertálást, tömörítést, hangkinyerést, sebességállítást, klipek egyesítését és egyéni FFmpeg parancsok futtatását teljesen offline az eszközén.",
+      "features": [
+        "Konvertálás MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV és más formátumok között",
+        "Videótömörítés, sebességállítás, egyesítés és háttérzene keverése",
+        "Beépített egyéni FFmpeg parancssori mód újrafelhasználható sablonokkal",
+        "100%-ban helyi feldolgozás — a médiafájlok soha nem hagyják el a telefonját",
+        "Feldolgozási előzmények és rugalmas kimeneti mappakezelés"
+      ],
+      "privacyNote": "Minden videó-, hang- és képátalakítás helyben, dinamikus FFmpeg könyvtárakon keresztül történik. Független szoftver; nem áll kapcsolatban a hivatalos FFmpeg projekttel."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Professzionális Android hálózatdiagnosztikai és hibaelhárító eszközkészlet.",
+      "description": "Diagnosztizálja a Wi-Fi és mobilhálózati problémákat másodpercek alatt egyérintéses rétegzett öndiagnosztikával, valós idejű folyamatos Ping grafikonokkal, DNS-összehasonlítással, Traceroute-tal, TCP-portszkenneléssel, HTTP/TLS-ellenőrzéssel és LAN-eszközfelderítéssel.",
+      "features": [
+        "Egyérintéses rétegzett automatikus hálózati hibadiagnosztika",
+        "Valós idejű folyamatos Ping interaktív késleltetési grafikonokkal",
+        "DNS-feloldás összehasonlítása, Traceroute és TCP-portszkenner",
+        "HTTP/TLS-tanúsítványvizsgálat és válaszidő-mérés",
+        "Wi-Fi jelerősség-elemzés és helyi hálózati (LAN) eszközszkenner"
+      ],
+      "privacyNote": "A hálózati teszteket kizárólag Ön indítja, és közvetlenül az eszközéről futnak. A diagnosztikai naplók az eszközén maradnak, hacsak manuálisan nem exportálja vagy osztja meg őket."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privát, 100%-ban eszközön futó PDF-tömörítő és teljes körű PDF-szerkesztő.",
+      "description": "Tömörítsen PDF-eket célméretre vagy kötegelve, egyesítsen, osszon szét, nyerjen ki és rendezzen oldalakat, konvertáljon képet PDF-be vagy PDF-et képpé, védjen jelszóval, oldjon fel, adjon hozzá vízjelet vagy oldalszámot, és távolítsa el a metaadatokat — teljesen offline.",
+      "features": [
+        "Intelligens PDF-tömörítés célfájlmérettel és kötegelt móddal",
+        "PDF-oldalak egyesítése, szétválasztása, kinyerése, átrendezése és törlése",
+        "Kép PDF-be, PDF képpé és beágyazott képek kinyerése",
+        "Jelszavas védelem, feloldás, vízjelezés és oldalszámozás",
+        "Érzékeny PDF-metaadatok eltávolítása 100%-ban helyi feldolgozással"
+      ],
+      "privacyNote": "PDF-fájljai és képei kizárólag az Android eszközén kerülnek feldolgozásra, és soha nem töltődnek fel fejlesztői szerverre."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Fotók tömörítése, átméretezése és konvertálása offline, feltöltés nélkül.",
+      "description": "Csökkentse a fotók fájlméretét a vizuális minőség megőrzése mellett, méretezze át a képeket, vagy konvertáljon JPEG, PNG és WebP formátumok között teljesen offline, így személyes fotói soha nem hagyják el az eszközét.",
+      "features": [
+        "Gyors egyedi és kötegelt fotótömörítés minőségszabályozással",
+        "Fotók átméretezése egyedi méretek vagy százalék alapján",
+        "Képformátumok konvertálása JPEG, PNG és WebP között",
+        "Előtte-utána fájlméret előnézet",
+        "100%-ban offline feldolgozás felhőfeltöltés nélkül"
+      ],
+      "privacyNote": "A kiválasztott fotók helyben, az eszközén kerülnek tömörítésre és átméretezésre. Az eredeti fotók érintetlenek maradnak, hacsak nem törli őket."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Csökkentse a videófájlok méretét helyben, miközben videói privátak maradnak.",
+      "description": "Tömörítsen gyorsan nagy videókat tárhelymegtakarításhoz vagy üzenetküldő alkalmazásokban történő egyszerű megosztáshoz. Állítsa be a felbontást, a bitrátát és a minőségi profilokat gyors eszközön belüli kódolással.",
+      "features": [
+        "Előre beállított és egyéni felbontás- és bitrátatömörítés",
+        "Kimeneti fájlméret becslése tömörítés előtt",
+        "Hardveresen gyorsított helyi videókódolás",
+        "Támogatja az MP4, MOV, MKV és gyakori mobil videóformátumokat",
+        "Minden személyes videóját szigorúan az eszközén tartja"
+      ],
+      "privacyNote": "A videótömörítés teljes egészében az Ön eszközén történik. Egyetlen videófájl vagy bélyegkép sem kerül feltöltésre fejlesztői szerverekre."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Nyerjen ki tiszta MP3 hangot bármely videóból privát módon az eszközén.",
+      "description": "Alakítson át videókat kiváló minőségű MP3 hangfájlokká másodpercek alatt. Válasszon bitrátát, vágjon meg hangszakaszokat, és mentse közvetlenül az eszközére 100%-ban helyi feldolgozással.",
+      "features": [
+        "Gyors videó-MP3 hangkinyerés",
+        "Testreszabható hangbitráta és minőségi opciók",
+        "Támogatja az MP4, MKV, AVI, MOV és más videókonténereket",
+        "Letisztult, könnyű felület azonnali mentéssel",
+        "100%-ban helyi feldolgozás — nincs szükség internetre az átalakításhoz"
+      ],
+      "privacyNote": "A hangkinyerés teljesen offline fut az eszközén. Videó- és hangfájljai soha nem hagyják el a telefonját."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Valós idejű képernyőszöveg-fordítás Offline, Felhő és AI motorokkal.",
+      "description": "Fordítson szöveget közvetlenül a képernyőjén játékokban, képregényekben, alkalmazásokban és weboldalakon egy lebegő buborék segítségével. Váltson rugalmasan a 100%-ban offline eszközön futó OCR/fordítás, a Felhő API-k és az AI fordítómotorok között.",
+      "features": [
+        "Lebegő fedvény az azonnali, valós idejű képernyőfordításhoz",
+        "Rugalmas motorválasztás: Offline eszközön, Cloud API vagy AI",
+        "Pontos, eszközön futó OCR szövegfelismerés több írásrendszerhez",
+        "Területkijelölés és teljes képernyős fordítási módok",
+        "Zökkenőmentesen működik alkalmazásokban, játékokban és böngészőkben"
+      ],
+      "privacyNote": "A képernyőrögzítés csak akkor történik meg, amikor aktívan elindítja a fordítást. Offline módban az OCR és a fordítás 100%-ban az eszközön marad; ha Felhő vagy AI motorokat választ, csak a felismert szöveg kerül elküldésre a kiválasztott fordítási szolgáltatónak."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Alakítsa át angol házi feladatait és szövegeit szókiemeléses, együtt olvasós MP4 videókká.",
+      "description": "Készítsen lebilincselő angol együtt olvasós hanganyagokat és MP4 videókat bármilyen szövegből vagy házi feladatból, szóról szóra történő kiemeléssel és mondatonkénti ismétléssel a hatékony nyelvgyakorláshoz.",
+      "features": [
+        "Angol szövegek és házi feladatok átalakítása együtt olvasós MP4 videókká",
+        "Szinkronizált, karaoke-stílusú szóról szóra kiemelés",
+        "Mondatonkénti ismétlési mód a shadowing gyakorláshoz",
+        "Testreszabható beszédsebesség, szünetek és tiszta feliratstílus",
+        "MP4 videók helyi exportálása az egyszerű megosztáshoz és offline tanuláshoz"
+      ],
+      "privacyNote": "A bevitt szöveg és a létrehozott MP4 videók helyben, az eszközén tárolódnak. A fejlesztői szerverek nem gyűjtenek házi feladat szövegeket vagy exportált videókat."
+    }
+  }
+}

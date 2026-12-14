@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Utiliti Android Utamakan Privasi",
+    "description": "Alat Android pantas, boleh dipercayai dan 100% pada peranti untuk media, PDF, rangkaian, terjemahan dan pembelajaran oleh SamGor."
+  },
+  "nav": {
+    "apps": "Aplikasi",
+    "privacy": "Dasar Privasi",
+    "contact": "Hubungi",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privasi Utama · 100% Pemprosesan Pada Peranti",
+    "title": "Alat Android Terfokus untuk Kelajuan & Privasi",
+    "subtitle": "Daripada transkod video dan pemampatan PDF hinggalah diagnostik rangkaian dan terjemahan skrin — utiliti praktikal yang menghormati data anda dan beroperasi secara setempat pada peranti anda.",
+    "exploreBtn": "Terokai Aplikasi",
+    "privacyBtn": "Dasar Privasi"
+  },
+  "stats": {
+    "apps": "Aplikasi Aktif",
+    "onDevice": "Pemprosesan Setempat",
+    "languages": "Bahasa Global"
+  },
+  "catalog": {
+    "title": "Aplikasi Kami",
+    "subtitle": "Semak imbas semua aplikasi Android mengikut kategori atau cari mengikut nama dan ciri.",
+    "searchPlaceholder": "Cari aplikasi, ciri atau nama pakej...",
+    "emptyTitle": "Tiada aplikasi yang sepadan ditemui",
+    "emptyDesc": "Cuba kata kunci lain atau tukar semula ke Semua Aplikasi.",
+    "viewDetails": "Butiran",
+    "privacyLink": "Privasi",
+    "version": "Versi",
+    "packageId": "ID Pakej",
+    "onDeviceBadge": "Pada Peranti",
+    "languageSearchPlaceholder": "Cari 64 bahasa..."
+  },
+  "categories": {
+    "all": "Semua Aplikasi",
+    "media": "Media & Video",
+    "documents": "Dokumen & PDF",
+    "network": "Alat Rangkaian",
+    "productivity": "Produktiviti",
+    "education": "Pendidikan"
+  },
+  "detail": {
+    "backHome": "← Kembali ke Semua Aplikasi",
+    "featuresTitle": "Ciri Utama",
+    "privacyTitle": "Privasi & Keselamatan Data",
+    "privacyDesc": "Baca dasar privasi penuh untuk aplikasi ini, termasuk kebenaran, butiran pemprosesan setempat dan pendedahan SDK pihak ketiga.",
+    "openPrivacy": "Lihat Dasar Privasi",
+    "googlePlay": "Google Play",
+    "comingSoon": "Akan Datang di Google Play",
+    "copyPrivacyUrl": "Salin URL Privasi",
+    "copied": "Disalin!",
+    "notFoundTitle": "Aplikasi Tidak Ditemui",
+    "notFoundDesc": "Aplikasi yang diminta tidak dapat ditemui dalam katalog kami."
+  },
+  "privacy": {
+    "pageTitle": "Dasar Privasi",
+    "generalTitle": "Haiwaidao Apps — Dasar Privasi Umum",
+    "generalSubtitle": "Pilih aplikasi di bawah untuk melihat dasar privasi khususnya, atau baca prinsip privasi umum kami.",
+    "selectApp": "Pilih Aplikasi:",
+    "generalOption": "Dasar Umum (Semua Aplikasi)",
+    "effectiveDate": "Tarikh Berkuat Kuasa",
+    "lastUpdated": "Kemas Kini Terakhir",
+    "developer": "Pembangun",
+    "packageName": "Nama Pakej",
+    "contactEmail": "E-mel Hubungan",
+    "backToApp": "← Kembali ke Butiran Aplikasi",
+    "backHome": "← Kembali ke Laman Utama",
+    "sections": {
+      "overview": "1. Gambaran Keseluruhan",
+      "localProcessing": "2. Pemprosesan Setempat & Fail Anda",
+      "dataCollection": "3. Pengumpulan Data & Perkhidmatan Pihak Ketiga",
+      "permissions": "4. Kebenaran",
+      "userRights": "5. Pilihan Anda & Pemadaman Data",
+      "children": "6. Privasi Kanak-kanak",
+      "changes": "7. Perubahan pada Dasar Ini",
+      "contact": "8. Hubungi Kami"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (dibangunkan oleh SamGor) membina aplikasi utiliti Android praktikal yang direka dengan privasi sebagai terasnya. Melainkan dinyatakan sebaliknya secara jelas dalam dasar privasi khusus aplikasi, alat kami memproses fail anda secara setempat pada peranti anda.",
+      "localProcessing": "Kami tidak mengendalikan pelayan pembangun untuk memuat naik, menyimpan atau menganalisis media, foto, PDF atau dokumen peribadi anda. Fail yang anda pilih kekal pada peranti anda di bawah kawalan anda.",
+      "dataCollection": "Aplikasi percuma mungkin menyepadukan Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) untuk pengurusan persetujuan, Firebase Analytics atau Firebase Crashlytics bagi menyokong pembangunan dan meningkatkan kestabilan aplikasi. Fail peribadi anda tidak pernah disertakan dalam permintaan iklan atau analitik.",
+      "permissions": "Setiap aplikasi hanya meminta kebenaran Android yang benar-benar diperlukan untuk ciri terasnya, seperti Storage Access Framework / MediaStore untuk fail yang dipilih pengguna.",
+      "userRights": "Anda boleh mengosongkan cache/data aplikasi dalam Tetapan Android, memadamkan fail output pada bila-bila masa, menyahpasang aplikasi atau mengurus pilihan persetujuan iklan melalui Pilihan Privasi dalam aplikasi jika berkenaan.",
+      "children": "Aplikasi kami tidak ditujukan kepada kanak-kanak di bawah umur 13 tahun. Kami tidak mengumpul maklumat peribadi daripada kanak-kanak secara sengaja.",
+      "changes": "Kami mungkin mengemas kini dasar privasi dari semasa ke semasa apabila aplikasi berkembang. Kemas kini akan disiarkan di halaman ini dengan tarikh 'Kemas Kini Terakhir' yang disemak.",
+      "contact": "Jika anda mempunyai sebarang soalan tentang privasi atau pengendalian data, sila hubungi SamGor di anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Utiliti Android bebas yang dihasilkan dengan teliti oleh SamGor.",
+    "quickLinks": "Pautan Pantas",
+    "legal": "Perundangan & Sokongan",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Hak cipta terpelihara."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Transkoder Media (FFmpeg)",
+      "tagline": "Transkoder audio & video setempat serba lengkap dengan CLI FFmpeg tersuai.",
+      "description": "Dikuasakan oleh ffmpeg-kit-next, utiliti Android serba boleh ini membolehkan anda menukar, memampatkan, mengekstrak audio, melaras kelajuan, menggabungkan klip dan menjalankan arahan FFmpeg tersuai sepenuhnya luar talian pada peranti anda.",
+      "features": [
+        "Tukar antara MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV dan banyak lagi",
+        "Pemampatan video, pelarasan kelajuan, penggabungan dan adunan muzik latar",
+        "Mod baris arahan FFmpeg tersuai terbina dalam dengan templat boleh guna semula",
+        "100% pemprosesan setempat pada peranti — fail media tidak pernah meninggalkan telefon anda",
+        "Sejarah pemprosesan dan pengurusan folder output yang fleksibel"
+      ],
+      "privacyNote": "Semua transkod video, audio dan imej dijalankan secara setempat melalui pustaka dinamik FFmpeg. Perisian bebas; tidak bergabung dengan projek rasmi FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Kit diagnostik & penyelesaian masalah rangkaian Android profesional.",
+      "description": "Diagnosis masalah Wi-Fi dan rangkaian mudah alih dalam beberapa saat dengan autodiagnosis berlapis satu ketikan, carta Ping berterusan masa nyata, perbandingan DNS, Traceroute, imbasan port TCP, semakan HTTP/TLS dan penemuan peranti LAN.",
+      "features": [
+        "Diagnosis kerosakan rangkaian automatik berlapis satu ketikan",
+        "Ping berterusan masa nyata dengan carta kependaman interaktif",
+        "Perbandingan resolusi DNS, Traceroute dan pengimbas port TCP",
+        "Pemeriksaan sijil HTTP/TLS dan masa tindak balas",
+        "Analisis isyarat Wi-Fi dan pengimbas peranti rangkaian setempat (LAN)"
+      ],
+      "privacyNote": "Ujian rangkaian hanya dimulakan oleh anda dan dijalankan terus dari peranti anda. Log diagnostik kekal pada peranti anda melainkan anda mengeksport atau berkongsinya secara manual."
+    },
+    "pdfcompressor": {
+      "name": "Pemampat & Kit PDF",
+      "tagline": "Pemampat PDF peribadi 100% pada peranti dan editor PDF lengkap.",
+      "description": "Mampatkan PDF ke saiz sasaran atau secara berkelompok, gabung, pisah, ekstrak & susun halaman, tukar Imej ke PDF atau PDF ke Imej, lindungi, buka kunci, tambah tera air atau nombor halaman, serta buang metadata — semuanya luar talian.",
+      "features": [
+        "Pemampatan PDF pintar dengan saiz fail sasaran dan mod kelompok",
+        "Gabung, pisah, ekstrak, susun semula dan padam halaman PDF",
+        "Imej ke PDF, PDF ke Imej dan pengekstrakan imej terbenam",
+        "Perlindungan kata laluan, buka kunci, tera air dan penomboran halaman",
+        "Buang metadata PDF sensitif dengan 100% pemprosesan setempat"
+      ],
+      "privacyNote": "PDF dan imej anda diproses secara eksklusif pada peranti Android anda dan tidak pernah dimuat naik ke mana-mana pelayan pembangun."
+    },
+    "photocompressor": {
+      "name": "Pemampat Foto",
+      "tagline": "Mampat, ubah saiz dan tukar foto secara luar talian tanpa muat naik.",
+      "description": "Kurangkan saiz fail foto sambil mengekalkan kualiti visual, ubah dimensi atau tukar antara format JPEG, PNG dan WebP sepenuhnya luar talian supaya foto peribadi anda tidak pernah meninggalkan peranti.",
+      "features": [
+        "Pemampatan foto tunggal dan kelompok pantas dengan kawalan kualiti",
+        "Ubah saiz foto mengikut dimensi tersuai atau peratusan",
+        "Tukar format imej antara JPEG, PNG dan WebP",
+        "Pratonton saiz fail sebelum dan selepas",
+        "100% pemprosesan luar talian tanpa muat naik awan"
+      ],
+      "privacyNote": "Foto yang dipilih dimampatkan dan diubah saiz secara setempat pada peranti anda. Foto asal kekal tidak disentuh melainkan anda memilih untuk memadamkannya."
+    },
+    "videocompressor": {
+      "name": "Pemampat Video",
+      "tagline": "Kecilkan saiz fail video secara setempat sambil mengekalkan privasi video anda.",
+      "description": "Mampatkan video besar dengan pantas untuk menjimatkan ruang storan atau berkongsi dengan mudah pada aplikasi pemesejan. Laraskan resolusi, kadar bit dan pratetap kualiti dengan pengekodan pantas pada peranti.",
+      "features": [
+        "Pemampatan pratetap serta resolusi & kadar bit tersuai",
+        "Anggarkan saiz fail output sebelum memampatkan",
+        "Pengekodan video setempat berpecutan perkakasan",
+        "Menyokong MP4, MOV, MKV dan format video mudah alih biasa",
+        "Menyimpan semua video peribadi anda secara ketat pada peranti anda"
+      ],
+      "privacyNote": "Pemampatan video dilakukan sepenuhnya pada peranti anda. Tiada fail video atau lakaran kecil dimuat naik ke pelayan pembangun."
+    },
+    "video2mp3": {
+      "name": "Video ke MP3",
+      "tagline": "Ekstrak audio MP3 yang jelas daripada sebarang video secara peribadi pada peranti.",
+      "description": "Tukar video menjadi fail audio MP3 berkualiti tinggi dalam beberapa saat. Pilih kadar bit, potong segmen audio dan simpan terus ke peranti anda dengan 100% pemprosesan setempat.",
+      "features": [
+        "Pengekstrakan audio video ke MP3 yang pantas",
+        "Pilihan kadar bit dan kualiti audio boleh disesuaikan",
+        "Menyokong MP4, MKV, AVI, MOV dan lebih banyak bekas video",
+        "Antara muka bersih dan ringan dengan simpanan segera",
+        "100% pemprosesan setempat — tiada internet diperlukan"
+      ],
+      "privacyNote": "Pengekstrakan audio berjalan sepenuhnya luar talian pada peranti anda. Fail video dan audio anda tidak pernah meninggalkan telefon anda."
+    },
+    "screentranslator": {
+      "name": "Penterjemah Skrin",
+      "tagline": "Terjemahan teks skrin masa nyata dengan enjin Luar Talian, Awan dan AI.",
+      "description": "Terjemah teks terus pada skrin anda dalam permainan, komik, aplikasi dan halaman web dengan gelembung terapung. Tukar secara fleksibel antara OCR/terjemahan 100% luar talian pada peranti, API Awan dan enjin terjemahan AI.",
+      "features": [
+        "Tindanan terapung untuk terjemahan skrin masa nyata segera",
+        "Pilihan enjin fleksibel: Luar Talian pada peranti, API Awan atau AI",
+        "Pengecaman teks OCR setempat yang tepat merentas pelbagai skrip",
+        "Mod pilihan kawasan dan terjemahan skrin penuh",
+        "Berfungsi lancar merentas aplikasi, permainan dan pelayar"
+      ],
+      "privacyNote": "Tangkapan skrin hanya berlaku apabila anda mencetuskan terjemahan secara aktif. Dalam mod Luar Talian, OCR dan terjemahan kekal 100% pada peranti; jika anda memilih enjin Awan atau AI, hanya teks yang dikenal pasti dihantar kepada penyedia pilihan anda."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Tukarkan kerja rumah & teks bahasa Inggeris kepada video MP4 baca-bersama.",
+      "description": "Cipta audio dan video MP4 baca-bersama bahasa Inggeris yang menarik daripada sebarang teks atau tugasan, lengkap dengan sorotan perkataan demi perkataan dan ulangan ayat demi ayat untuk latihan bahasa yang berkesan.",
+      "features": [
+        "Tukar petikan dan kerja rumah bahasa Inggeris kepada video MP4 baca-bersama",
+        "Sorotan perkataan demi perkataan disegerakkan ala karaoke",
+        "Mod ulangan ayat demi ayat untuk latihan shadowing",
+        "Kelajuan pertuturan, jeda dan gaya sari kata boleh disesuaikan",
+        "Eksport video MP4 secara setempat untuk perkongsian dan pembelajaran luar talian"
+      ],
+      "privacyNote": "Input teks dan video MP4 yang dijana disimpan secara setempat pada peranti anda. Tiada teks kerja rumah atau video yang dieksport dikumpulkan oleh pelayan pembangun."
+    }
+  }
+}

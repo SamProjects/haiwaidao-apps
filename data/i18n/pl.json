@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Narzędzia na Androida z priorytetem prywatności",
+    "description": "Szybkie, niezawodne narzędzia na Androida działające lokalnie na urządzeniu: do multimediów, plików PDF, sieci, tłumaczeń i nauki od SamGor."
+  },
+  "nav": {
+    "apps": "Aplikacje",
+    "privacy": "Polityka prywatności",
+    "contact": "Kontakt",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Prywatność przede wszystkim · 100% przetwarzania na urządzeniu",
+    "title": "Specjalistyczne narzędzia na Androida stworzone dla szybkości i prywatności",
+    "subtitle": "Od transkodowania wideo i kompresji PDF po diagnostykę sieci i tłumaczenie ekranu — praktyczne narzędzia, które szanują Twoje dane i działają lokalnie na urządzeniu.",
+    "exploreBtn": "Przeglądaj aplikacje",
+    "privacyBtn": "Polityki prywatności"
+  },
+  "stats": {
+    "apps": "Aktywne aplikacje",
+    "onDevice": "Przetwarzanie lokalne",
+    "languages": "Języki świata"
+  },
+  "catalog": {
+    "title": "Nasze aplikacje",
+    "subtitle": "Przeglądaj wszystkie aplikacje na Androida według kategorii lub szukaj po nazwie i funkcjach.",
+    "searchPlaceholder": "Szukaj aplikacji, funkcji lub nazwy pakietu...",
+    "emptyTitle": "Nie znaleziono pasujących aplikacji",
+    "emptyDesc": "Spróbuj innego słowa kluczowego lub wróć do widoku Wszystkie aplikacje.",
+    "viewDetails": "Szczegóły",
+    "privacyLink": "Prywatność",
+    "version": "Wersja",
+    "packageId": "ID pakietu",
+    "onDeviceBadge": "Na urządzeniu",
+    "languageSearchPlaceholder": "Szukaj wśród 64 języków..."
+  },
+  "categories": {
+    "all": "Wszystkie aplikacje",
+    "media": "Multimedia i wideo",
+    "documents": "Dokumenty i PDF",
+    "network": "Narzędzia sieciowe",
+    "productivity": "Produktywność",
+    "education": "Edukacja"
+  },
+  "detail": {
+    "backHome": "← Wróć do wszystkich aplikacji",
+    "featuresTitle": "Kluczowe funkcje",
+    "privacyTitle": "Prywatność i bezpieczeństwo danych",
+    "privacyDesc": "Przeczytaj pełną politykę prywatności tej aplikacji, w tym informacje o uprawnieniach, przetwarzaniu lokalnym oraz SDK firm trzecich.",
+    "openPrivacy": "Zobacz politykę prywatności",
+    "googlePlay": "Google Play",
+    "comingSoon": "Wkrótce w Google Play",
+    "copyPrivacyUrl": "Kopiuj adres URL polityki",
+    "copied": "Skopiowano!",
+    "notFoundTitle": "Nie znaleziono aplikacji",
+    "notFoundDesc": "Żądana aplikacja nie została znaleziona w naszym katalogu."
+  },
+  "privacy": {
+    "pageTitle": "Polityka prywatności",
+    "generalTitle": "Haiwaidao Apps — Ogólna polityka prywatności",
+    "generalSubtitle": "Wybierz aplikację poniżej, aby zobaczyć jej dedykowaną politykę prywatności, lub zapoznaj się z naszymi ogólnymi zasadami prywatności.",
+    "selectApp": "Wybierz aplikację:",
+    "generalOption": "Polityka ogólna (Wszystkie aplikacje)",
+    "effectiveDate": "Data wejścia w życie",
+    "lastUpdated": "Ostatnia aktualizacja",
+    "developer": "Deweloper",
+    "packageName": "Nazwa pakietu",
+    "contactEmail": "E-mail kontaktowy",
+    "backToApp": "← Wróć do szczegółów aplikacji",
+    "backHome": "← Wróć na stronę główną",
+    "sections": {
+      "overview": "1. Przegląd",
+      "localProcessing": "2. Przetwarzanie lokalne i Twoje pliki",
+      "dataCollection": "3. Zbieranie danych i usługi firm trzecich",
+      "permissions": "4. Uprawnienia",
+      "userRights": "5. Twoje wybory i usuwanie danych",
+      "children": "6. Prywatność dzieci",
+      "changes": "7. Zmiany w niniejszej polityce",
+      "contact": "8. Kontakt z nami"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (stworzone przez SamGor) tworzy praktyczne aplikacje użytkowe na Androida zaprojektowane z myślą o prywatności. O ile szczegółowa polityka prywatności danej aplikacji nie stanowi inaczej, nasze narzędzia przetwarzają Twoje pliki lokalnie na urządzeniu.",
+      "localProcessing": "Nie prowadzimy serwerów deweloperskich do przesyłania, przechowywania ani analizowania Twoich osobistych multimediów, zdjęć, plików PDF czy dokumentów. Wybrane przez Ciebie pliki pozostają na urządzeniu pod Twoją kontrolą.",
+      "dataCollection": "Darmowe aplikacje mogą integrować Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) do zarządzania zgodami, Firebase Analytics lub Firebase Crashlytics w celu wspierania rozwoju i poprawy stabilności aplikacji. Twoje osobiste pliki nigdy nie są dołączane do żądań reklamowych ani analitycznych.",
+      "permissions": "Każda aplikacja prosi wyłącznie o uprawnienia Androida niezbędne do jej podstawowych funkcji, takie jak Storage Access Framework / MediaStore dla plików wybranych przez użytkownika.",
+      "userRights": "Możesz wyczyścić pamięć podręczną/dane aplikacji w Ustawieniach Androida, w dowolnym momencie usunąć pliki wynikowe, odinstalować aplikację lub zarządzać preferencjami zgód reklamowych w opcjach prywatności w aplikacji, jeśli są dostępne.",
+      "children": "Nasze aplikacje nie są skierowane do dzieci poniżej 13 roku życia. Nie zbieramy świadomie danych osobowych dzieci.",
+      "changes": "Od czasu do czasu możemy aktualizować nasze polityki prywatności wraz z rozwojem aplikacji. Aktualizacje będą publikowane na tej stronie ze zmienioną datą „Ostatnia aktualizacja”.",
+      "contact": "Jeśli masz pytania dotyczące prywatności lub przetwarzania danych, skontaktuj się z SamGor pod adresem anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Niezależne narzędzia na Androida tworzone z pasją przez SamGor.",
+    "quickLinks": "Szybkie linki",
+    "legal": "Informacje prawne i wsparcie",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Wszelkie prawa zastrzeżone."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Wszechstronny lokalny transkoder audio i wideo z własnym wierszem poleceń FFmpeg.",
+      "description": "Oparte na ffmpeg-kit-next, to wszechstronne narzędzie na Androida pozwala konwertować, kompresować, wyodrębniać dźwięk, regulować prędkość, łączyć klipy i uruchamiać własne polecenia FFmpeg całkowicie offline na Twoim urządzeniu.",
+      "features": [
+        "Konwersja między MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV i innymi",
+        "Kompresja wideo, regulacja prędkości, łączenie i miksowanie muzyki w tle",
+        "Wbudowany tryb własnego wiersza poleceń FFmpeg z szablonami wielokrotnego użytku",
+        "100% lokalnego przetwarzania na urządzeniu — pliki multimedialne nigdy nie opuszczają telefonu",
+        "Historia przetwarzania i elastyczne zarządzanie folderem wyjściowym"
+      ],
+      "privacyNote": "Całe transkodowanie wideo, audio i obrazów odbywa się lokalnie za pomocą bibliotek dynamicznych FFmpeg. Niezależne oprogramowanie; niepowiązane z oficjalnym projektem FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesjonalny zestaw narzędzi do diagnostyki i rozwiązywania problemów sieciowych na Androida.",
+      "description": "Diagnozuj problemy z Wi-Fi i siecią komórkową w kilka sekund dzięki warstwowej autodiagnostyce jednym dotknięciem, ciągłym wykresom Ping w czasie rzeczywistym, porównywaniu zapytań DNS, Traceroute, skanowaniu portów TCP, sprawdzaniu HTTP/TLS oraz wykrywaniu urządzeń w sieci LAN.",
+      "features": [
+        "Warstwowa automatyczna diagnostyka usterek sieci jednym dotknięciem",
+        "Ciągły Ping w czasie rzeczywistym z interaktywnymi wykresami opóźnień",
+        "Porównanie rozwiązywania nazw DNS, Traceroute i skaner portów TCP",
+        "Inspekcja certyfikatów HTTP/TLS i pomiar czasu odpowiedzi",
+        "Analiza sygnału Wi-Fi oraz skaner urządzeń w sieci lokalnej (LAN)"
+      ],
+      "privacyNote": "Testy sieciowe są inicjowane wyłącznie przez Ciebie i uruchamiane bezpośrednio z urządzenia. Dzienniki diagnostyczne pozostają na urządzeniu, dopóki ręcznie ich nie wyeksportujesz lub nie udostępnisz."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Prywatny, działający w 100% na urządzeniu kompresor PDF i kompletny edytor PDF.",
+      "description": "Kompresuj pliki PDF do docelowego rozmiaru lub wsadowo, łącz, dziel, wyodrębniaj i porządkuj strony, konwertuj obrazy do PDF lub PDF do obrazów, zabezpieczaj hasłem, odblokowuj, dodawaj znaki wodne lub numery stron i usuwaj metadane — wszystko offline.",
+      "features": [
+        "Inteligentna kompresja PDF z docelowym rozmiarem pliku i trybem wsadowym",
+        "Łączenie, dzielenie, wyodrębnianie, zmiana kolejności i usuwanie stron PDF",
+        "Konwersja obrazów do PDF, PDF do obrazów oraz wyodrębnianie osadzonych obrazów",
+        "Zabezpieczanie hasłem, odblokowywanie, znaki wodne i numeracja stron",
+        "Usuwanie wrażliwych metadanych PDF przy 100% przetwarzania lokalnego"
+      ],
+      "privacyNote": "Twoje pliki PDF i obrazy są przetwarzane wyłącznie na urządzeniu z Androidem i nigdy nie są przesyłane na żaden serwer deweloperski."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Kompresuj, zmieniaj rozmiar i konwertuj zdjęcia offline bez żadnego przesyłania.",
+      "description": "Zmniejszaj rozmiar plików zdjęć przy zachowaniu jakości wizualnej, zmieniaj wymiary lub konwertuj między formatami JPEG, PNG i WebP całkowicie offline, aby Twoje osobiste zdjęcia nigdy nie opuściły urządzenia.",
+      "features": [
+        "Szybka pojedyncza i wsadowa kompresja zdjęć z kontrolą jakości",
+        "Zmiana rozmiaru zdjęć według własnych wymiarów lub procentowo",
+        "Konwersja formatów obrazów między JPEG, PNG i WebP",
+        "Podgląd rozmiaru pliku przed i po kompresji",
+        "100% przetwarzania offline bez przesyłania do chmury"
+      ],
+      "privacyNote": "Wybrane zdjęcia są kompresowane i skalowane lokalnie na urządzeniu. Oryginalne zdjęcia pozostają nietknięte, chyba że zdecydujesz się je usunąć."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Zmniejszaj rozmiar plików wideo lokalnie, zachowując pełną prywatność nagrań.",
+      "description": "Szybko kompresuj duże filmy, aby zaoszczędzić miejsce lub łatwo udostępniać je w komunikatorach. Dostosuj rozdzielczość, przepływność i profile jakości dzięki szybkiemu kodowaniu na urządzeniu.",
+      "features": [
+        "Kompresja z gotowymi profilami oraz własną rozdzielczością i przepływnością",
+        "Szacowanie rozmiaru pliku wyjściowego przed kompresją",
+        "Lokalne kodowanie wideo ze wspomaganiem sprzętowym",
+        "Obsługa MP4, MOV, MKV i popularnych mobilnych formatów wideo",
+        "Wszystkie Twoje osobiste filmy pozostają wyłącznie na urządzeniu"
+      ],
+      "privacyNote": "Kompresja wideo odbywa się w całości na Twoim urządzeniu. Żadne pliki wideo ani miniatury nie są przesyłane na serwery deweloperskie."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Wyodrębniaj czysty dźwięk MP3 z dowolnego wideo prywatnie na swoim urządzeniu.",
+      "description": "Zamieniaj filmy w wysokiej jakości pliki audio MP3 w kilka sekund. Wybierz przepływność, przycinaj fragmenty dźwięku i zapisuj bezpośrednio na urządzeniu przy 100% przetwarzania lokalnego.",
+      "features": [
+        "Szybkie wyodrębnianie dźwięku z wideo do MP3",
+        "Konfigurowalna przepływność dźwięku i opcje jakości",
+        "Obsługa kontenerów wideo MP4, MKV, AVI, MOV i innych",
+        "Przejrzysty, lekki interfejs z natychmiastowym zapisem",
+        "100% przetwarzania lokalnego — do konwersji nie jest wymagany internet"
+      ],
+      "privacyNote": "Wyodrębnianie dźwięku działa całkowicie offline na Twoim urządzeniu. Pliki wideo i audio nigdy nie opuszczają telefonu."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Tłumaczenie tekstu na ekranie w czasie rzeczywistym z silnikami Offline, Chmura i AI.",
+      "description": "Tłumacz tekst bezpośrednio na ekranie w grach, komiksach, aplikacjach i na stronach internetowych za pomocą pływającej ikony. Przełączaj się swobodnie między w 100% offline OCR/tłumaczeniem na urządzeniu, interfejsami API w chmurze oraz silnikami tłumaczenia AI.",
+      "features": [
+        "Pływająca nakładka do natychmiastowego tłumaczenia ekranu w czasie rzeczywistym",
+        "Elastyczny wybór silnika: Offline na urządzeniu, Cloud API lub AI",
+        "Dokładne rozpoznawanie tekstu OCR na urządzeniu w wielu alfabetach",
+        "Tryby tłumaczenia wybranego obszaru oraz całego ekranu",
+        "Płynne działanie w aplikacjach, grach i przeglądarkach"
+      ],
+      "privacyNote": "Przechwytywanie ekranu następuje tylko wtedy, gdy aktywnie uruchomisz tłumaczenie. W trybie Offline OCR i tłumaczenie pozostają w 100% na urządzeniu; jeśli wybierzesz silniki Chmura lub AI, do wybranego dostawcy tłumaczeń wysyłany jest wyłącznie rozpoznany tekst."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Zamień angielskie prace domowe i teksty w filmy MP4 do wspólnego czytania z podświetlaniem słów.",
+      "description": "Twórz angażujące nagrania audio i filmy MP4 do czytania po angielsku z dowolnego tekstu lub zadania domowego, z podświetlaniem słowo po słowie i powtarzaniem zdanie po zdaniu dla skutecznej nauki języka.",
+      "features": [
+        "Konwersja angielskich tekstów i zadań domowych na filmy MP4 do wspólnego czytania",
+        "Zsynchronizowane podświetlanie słowo po słowie w stylu karaoke",
+        "Tryb powtarzania zdanie po zdaniu do ćwiczenia techniki shadowing",
+        "Regulowane tempo mowy, pauzy i czytelny styl napisów",
+        "Lokalny eksport filmów MP4 do łatwego udostępniania i nauki offline"
+      ],
+      "privacyNote": "Wprowadzany tekst i wygenerowane filmy MP4 są przechowywane lokalnie na Twoim urządzeniu. Żadne teksty zadań domowych ani eksportowane filmy nie są zbierane przez serwery deweloperskie."
+    }
+  }
+}

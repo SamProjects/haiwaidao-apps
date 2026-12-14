@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Privātumam draudzīgi Android rīki",
+    "description": "Ātri, uzticami, ierīcē darbojošies Android rīki medijiem, PDF failiem, tīklam, tulkošanai un mācībām no SamGor."
+  },
+  "nav": {
+    "apps": "Lietotnes",
+    "privacy": "Privātuma politika",
+    "contact": "Kontakti",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Privātums pirmajā vietā · 100 % apstrāde ierīcē",
+    "title": "Mērķtiecīgi Android rīki, radīti ātrumam un privātumam",
+    "subtitle": "No video pārkodēšanas un PDF saspiešanas līdz tīkla diagnostikai un ekrāna tulkošanai — praktiski rīki, kas ciena jūsu datus un darbojas lokāli jūsu ierīcē.",
+    "exploreBtn": "Izpētīt lietotnes",
+    "privacyBtn": "Privātuma politikas"
+  },
+  "stats": {
+    "apps": "Aktīvās lietotnes",
+    "onDevice": "Lokāla apstrāde",
+    "languages": "Pasaules valodas"
+  },
+  "catalog": {
+    "title": "Mūsu lietotnes",
+    "subtitle": "Pārlūkojiet visas Android lietotnes pēc kategorijas vai meklējiet pēc nosaukuma un funkcijām.",
+    "searchPlaceholder": "Meklēt lietotnes, funkcijas vai pakotnes nosaukumu...",
+    "emptyTitle": "Atbilstošas lietotnes nav atrastas",
+    "emptyDesc": "Izmēģiniet citu atslēgvārdu vai pārslēdzieties atpakaļ uz Visas lietotnes.",
+    "viewDetails": "Detaļas",
+    "privacyLink": "Privātums",
+    "version": "Versija",
+    "packageId": "Pakotnes ID",
+    "onDeviceBadge": "Ierīcē",
+    "languageSearchPlaceholder": "Meklēt starp 64 valodām..."
+  },
+  "categories": {
+    "all": "Visas lietotnes",
+    "media": "Mediji un video",
+    "documents": "Dokumenti un PDF",
+    "network": "Tīkla rīki",
+    "productivity": "Produktivitāte",
+    "education": "Izglītība"
+  },
+  "detail": {
+    "backHome": "← Atpakaļ uz visām lietotnēm",
+    "featuresTitle": "Galvenās funkcijas",
+    "privacyTitle": "Privātums un datu drošība",
+    "privacyDesc": "Izlasiet pilnu šīs lietotnes privātuma politiku, tostarp atļaujas, lokālās apstrādes detaļas un trešo pušu SDK informāciju.",
+    "openPrivacy": "Skatīt privātuma politiku",
+    "googlePlay": "Google Play",
+    "comingSoon": "Drīzumā Google Play",
+    "copyPrivacyUrl": "Kopēt privātuma URL",
+    "copied": "Nokopēts!",
+    "notFoundTitle": "Lietotne nav atrasta",
+    "notFoundDesc": "Pieprasīto lietotni neizdevās atrast mūsu katalogā."
+  },
+  "privacy": {
+    "pageTitle": "Privātuma politika",
+    "generalTitle": "Haiwaidao Apps — Vispārīgā privātuma politika",
+    "generalSubtitle": "Zemāk izvēlieties lietotni, lai skatītu tās privātuma politiku, vai izlasiet mūsu vispārīgos privātuma principus.",
+    "selectApp": "Izvēlieties lietotni:",
+    "generalOption": "Vispārīgā politika (visas lietotnes)",
+    "effectiveDate": "Spēkā stāšanās datums",
+    "lastUpdated": "Pēdējo reizi atjaunināts",
+    "developer": "Izstrādātājs",
+    "packageName": "Pakotnes nosaukums",
+    "contactEmail": "Kontakta e-pasts",
+    "backToApp": "← Atpakaļ uz lietotnes detaļām",
+    "backHome": "← Atpakaļ uz sākumu",
+    "sections": {
+      "overview": "1. Pārskats",
+      "localProcessing": "2. Lokālā apstrāde un jūsu faili",
+      "dataCollection": "3. Datu vākšana un trešo pušu pakalpojumi",
+      "permissions": "4. Atļaujas",
+      "userRights": "5. Jūsu izvēles un datu dzēšana",
+      "children": "6. Bērnu privātums",
+      "changes": "7. Izmaiņas šajā politikā",
+      "contact": "8. Sazinieties ar mums"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (izstrādājis SamGor) veido praktiskas Android utilītas ar privātumu pamatā. Ja vien konkrētas lietotnes privātuma politikā nav skaidri noteikts citādi, mūsu rīki apstrādā jūsu failus lokāli jūsu ierīcē.",
+      "localProcessing": "Mēs neuzturam izstrādātāja serverus jūsu personīgo mediju, fotoattēlu, PDF vai dokumentu augšupielādei, glabāšanai vai analīzei. Jūsu izvēlētie faili paliek jūsu ierīcē jūsu kontrolē.",
+      "dataCollection": "Bezmaksas lietotnēs var būt integrēti Google Mobile Ads (AdMob), Google UMP piekrišanas pārvaldībai, Firebase Analytics vai Firebase Crashlytics, lai atbalstītu izstrādi un uzlabotu lietotņu stabilitāti. Jūsu personīgie faili nekad netiek iekļauti reklāmu vai analītikas pieprasījumos.",
+      "permissions": "Katra lietotne pieprasa tikai tās Android atļaujas, kas ir strikti nepieciešamas tās pamatfunkcijām, piemēram, Storage Access Framework / MediaStore lietotāja izvēlētiem failiem.",
+      "userRights": "Jūs varat notīrīt lietotnes kešatmiņu/datus Android iestatījumos, jebkurā laikā izdzēst izvades failus, atinstalēt lietotni vai pārvaldīt reklāmu piekrišanas preferences lietotnes privātuma opcijās, kur tas ir pieejams.",
+      "children": "Mūsu lietotnes nav paredzētas bērniem līdz 13 gadu vecumam. Mēs apzināti nevācam personisko informāciju no bērniem.",
+      "changes": "Mēs laiku pa laikam varam atjaunināt savas privātuma politikas, lietotnēm attīstoties. Atjauninājumi tiks publicēti šajā lapā ar pārskatītu pēdējās atjaunināšanas datumu.",
+      "contact": "Ja jums ir jautājumi par privātumu vai datu apstrādi, lūdzu, sazinieties ar SamGor pa e-pastu anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Neatkarīgi Android rīki, rūpīgi izstrādāti SamGor.",
+    "quickLinks": "Ātrās saites",
+    "legal": "Juridiskā informācija un atbalsts",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Visas tiesības aizsargātas."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Viss vienā lokāls audio un video pārkodētājs ar pielāgotu FFmpeg CLI.",
+      "description": "Darbojas ar ffmpeg-kit-next — šī daudzpusīgā Android utilīta ļauj konvertēt, saspiest, izvilkt audio, pielāgot ātrumu, apvienot klipus un palaist pielāgotas FFmpeg komandas pilnībā bezsaistē jūsu ierīcē.",
+      "features": [
+        "Konvertēšana starp MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV un citiem formātiem",
+        "Video saspiešana, ātruma regulēšana, apvienošana un fona mūzikas miksēšana",
+        "Iebūvēts pielāgots FFmpeg komandrindas režīms ar atkārtoti lietojamām veidnēm",
+        "100 % lokāla apstrāde ierīcē — mediju faili nekad nepamet jūsu tālruni",
+        "Apstrādes vēsture un elastīga izvades mapju pārvaldība"
+      ],
+      "privacyNote": "Visa video, audio un attēlu pārkodēšana notiek lokāli, izmantojot FFmpeg dinamiskās bibliotēkas. Neatkarīga programmatūra; nav saistīta ar oficiālo FFmpeg projektu."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesionāls Android tīkla diagnostikas un problēmu novēršanas rīku komplekts.",
+      "description": "Diagnosticējiet Wi-Fi un mobilā tīkla problēmas dažu sekunžu laikā ar viena pieskāriena slāņveida automātisko diagnostiku, nepārtrauktiem reāllaika Ping grafikiem, DNS salīdzinājumu, Traceroute, TCP portu skenēšanu, HTTP/TLS pārbaudēm un LAN ierīču atklāšanu.",
+      "features": [
+        "Viena pieskāriena slāņveida automātiskā tīkla kļūdu diagnostika",
+        "Nepārtraukts reāllaika Ping ar interaktīviem aiztures grafikiem",
+        "DNS izšķiršanas salīdzinājums, Traceroute un TCP portu skeneris",
+        "HTTP/TLS sertifikātu pārbaude un atbildes laika mērīšana",
+        "Wi-Fi signāla analīze un lokālā tīkla (LAN) ierīču skeneris"
+      ],
+      "privacyNote": "Tīkla testus uzsākat tikai jūs, un tie darbojas tieši no jūsu ierīces. Diagnostikas žurnāli paliek jūsu ierīcē, ja vien jūs tos manuāli neeksportējat vai nekopīgojat."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privāts, 100 % ierīcē darbojošs PDF saspiešanas rīks un pilnvērtīgs PDF redaktors.",
+      "description": "Saspiediet PDF failus līdz mērķa izmēram vai paketēs, apvienojiet, sadaliet, izvelciet un kārtojiet lapas, konvertējiet attēlus uz PDF vai PDF uz attēliem, aizsargājiet, atbloķējiet, pievienojiet ūdenszīmes vai lapu numurus un noņemiet metadatus — viss bezsaistē.",
+      "features": [
+        "Vieda PDF saspiešana ar mērķa faila izmēru un pakešu režīmu",
+        "PDF lapu apvienošana, sadalīšana, izvilkšana, pārkārtošana un dzēšana",
+        "Attēls uz PDF, PDF uz attēlu un iegulto attēlu izvilkšana",
+        "Paroles aizsardzība, atbloķēšana, ūdenszīmes un lapu numerācija",
+        "Jutīgu PDF metadatu noņemšana ar 100 % lokālu apstrādi"
+      ],
+      "privacyNote": "Jūsu PDF faili un attēli tiek apstrādāti tikai jūsu Android ierīcē un nekad netiek augšupielādēti nevienā izstrādātāja serverī."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Saspiediet, mainiet izmēru un konvertējiet fotoattēlus bezsaistē bez augšupielādēm.",
+      "description": "Samaziniet fotoattēlu failu izmēru, saglabājot vizuālo kvalitāti, mainiet izmērus vai konvertējiet starp JPEG, PNG un WebP formātiem pilnībā bezsaistē, lai jūsu personīgie fotoattēli nekad nepamestu ierīci.",
+      "features": [
+        "Ātra atsevišķu un pakešu fotoattēlu saspiešana ar kvalitātes kontroli",
+        "Fotoattēlu izmēra maiņa pēc pielāgotiem izmēriem vai procentiem",
+        "Attēlu formātu konvertēšana starp JPEG, PNG un WebP",
+        "Faila izmēra priekšskatījums pirms un pēc",
+        "100 % apstrāde bezsaistē bez augšupielādes mākonī"
+      ],
+      "privacyNote": "Izvēlētie fotoattēli tiek saspiesti un to izmērs mainīts lokāli jūsu ierīcē. Oriģinālie fotoattēli paliek neskarti, ja vien neizvēlaties tos dzēst."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Samaziniet video failu izmēru lokāli, saglabājot savu video privātumu.",
+      "description": "Ātri saspiediet lielus videoklipus, lai ietaupītu krātuves vietu vai ērti kopīgotu ziņapmaiņas lietotnēs. Pielāgojiet izšķirtspēju, bitu pārraides ātrumu un kvalitātes priekšiestatījumus ar ātru lokālo kodēšanu.",
+      "features": [
+        "Priekšiestatīta un pielāgota izšķirtspējas un bitu ātruma saspiešana",
+        "Izvades faila izmēra prognoze pirms saspiešanas",
+        "Aparatūras paātrināta lokālā video kodēšana",
+        "Atbalsta MP4, MOV, MKV un izplatītākos mobilo video formātus",
+        "Visi jūsu personīgie videoklipi paliek stingri jūsu ierīcē"
+      ],
+      "privacyNote": "Video saspiešana tiek veikta pilnībā jūsu ierīcē. Nekādi video faili vai sīktēli netiek augšupielādēti izstrādātāja serveros."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Izvelciet dzidru MP3 audio no jebkura video privāti savā ierīcē.",
+      "description": "Dažu sekunžu laikā pārvērtiet videoklipus augstas kvalitātes MP3 audio failos. Izvēlieties bitu pārraides ātrumu, apgrieziet audio segmentus un saglabājiet tieši ierīcē ar 100 % lokālu apstrādi.",
+      "features": [
+        "Ātra audio izvilkšana no video uz MP3",
+        "Pielāgojams audio bitu pārraides ātrums un kvalitātes opcijas",
+        "Atbalsta MP4, MKV, AVI, MOV un citus video konteinerus",
+        "Tīra, viegla saskarne ar tūlītēju saglabāšanu",
+        "100 % lokāla apstrāde — konvertēšanai nav nepieciešams internets"
+      ],
+      "privacyNote": "Audio izvilkšana darbojas pilnībā bezsaistē jūsu ierīcē. Jūsu video un audio faili nekad nepamet jūsu tālruni."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Reāllaika ekrāna teksta tulkošana ar bezsaistes, mākoņa un AI dzinējiem.",
+      "description": "Tulkojiet tekstu tieši ekrānā spēlēs, komiksos, lietotnēs un tīmekļa lapās ar peldošu burbuli. Elastīgi pārslēdzieties starp 100 % bezsaistes OCR/tulkošanu ierīcē, mākoņa API un AI tulkošanas dzinējiem.",
+      "features": [
+        "Peldošs pārklājums tūlītējai reāllaika ekrāna tulkošanai",
+        "Elastīga dzinēja izvēle: bezsaistē ierīcē, mākoņa API vai AI",
+        "Precīza OCR teksta atpazīšana ierīcē vairākās rakstībās",
+        "Apgabala izvēles un pilnekrāna tulkošanas režīmi",
+        "Nevainojami darbojas lietotnēs, spēlēs un pārlūkprogrammās"
+      ],
+      "privacyNote": "Ekrāna uzņemšana notiek tikai tad, kad aktīvi iedarbināt tulkošanu. Bezsaistes režīmā OCR un tulkošana paliek 100 % ierīcē; ja izvēlaties mākoņa vai AI dzinējus, jūsu izvēlētajam tulkošanas pakalpojumu sniedzējam tiek nosūtīts tikai atpazītais teksts."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Pārvērtiet angļu valodas mājasdarbus un tekstus MP4 video ar vārdu izcelšanu.",
+      "description": "Izveidojiet aizraujošus angļu valodas lasīšanas audio un MP4 video no jebkura teksta vai mājasdarba, ar vārdu pa vārdam izcelšanu un atkārtošanu teikums pa teikumam efektīvai valodas praksei.",
+      "features": [
+        "Pārvērtiet angļu valodas tekstus un mājasdarbus lasīšanas MP4 video",
+        "Sinhronizēta vārdu pa vārdam karaokes stila izcelšana",
+        "Atkārtošanas teikums pa teikumam režīms izrunas praksei",
+        "Pielāgojams runas ātrums, pauzes un skaidrs subtitru stils",
+        "Eksportējiet MP4 video lokāli ērtai kopīgošanai un mācībām bezsaistē"
+      ],
+      "privacyNote": "Ievadītais teksts un ģenerētie MP4 video tiek glabāti lokāli jūsu ierīcē. Izstrādātāja serveri nevāc mājasdarbu tekstus vai eksportētos video."
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Utilitare Android axate pe confidențialitate",
+    "description": "Instrumente Android rapide și fiabile, cu procesare pe dispozitiv, pentru media, PDF, rețea, traducere și învățare, create de SamGor."
+  },
+  "nav": {
+    "apps": "Aplicații",
+    "privacy": "Politica de confidențialitate",
+    "contact": "Contact",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Confidențialitate pe primul loc · 100% procesare pe dispozitiv",
+    "title": "Instrumente Android dedicate, construite pentru viteză și confidențialitate",
+    "subtitle": "De la transcodare video și comprimare PDF până la diagnosticare de rețea și traducere pe ecran — utilitare practice care vă respectă datele și funcționează local pe dispozitiv.",
+    "exploreBtn": "Explorează aplicațiile",
+    "privacyBtn": "Politici de confidențialitate"
+  },
+  "stats": {
+    "apps": "Aplicații active",
+    "onDevice": "Procesare locală",
+    "languages": "Limbi globale"
+  },
+  "catalog": {
+    "title": "Aplicațiile noastre",
+    "subtitle": "Răsfoiți toate aplicațiile Android după categorie sau căutați după nume și funcție.",
+    "searchPlaceholder": "Căutați aplicații, funcții sau nume de pachet...",
+    "emptyTitle": "Nu s-au găsit aplicații potrivite",
+    "emptyDesc": "Încercați un alt cuvânt cheie sau reveniți la Toate aplicațiile.",
+    "viewDetails": "Detalii",
+    "privacyLink": "Confidențialitate",
+    "version": "Versiune",
+    "packageId": "ID pachet",
+    "onDeviceBadge": "Pe dispozitiv",
+    "languageSearchPlaceholder": "Căutați din 64 de limbi..."
+  },
+  "categories": {
+    "all": "Toate aplicațiile",
+    "media": "Media și video",
+    "documents": "Documente și PDF",
+    "network": "Instrumente de rețea",
+    "productivity": "Productivitate",
+    "education": "Educație"
+  },
+  "detail": {
+    "backHome": "← Înapoi la toate aplicațiile",
+    "featuresTitle": "Funcții cheie",
+    "privacyTitle": "Confidențialitate și siguranța datelor",
+    "privacyDesc": "Citiți politica completă de confidențialitate pentru această aplicație, inclusiv permisiunile, detaliile privind procesarea locală și informațiile despre SDK-urile terțe.",
+    "openPrivacy": "Vezi politica de confidențialitate",
+    "googlePlay": "Google Play",
+    "comingSoon": "În curând pe Google Play",
+    "copyPrivacyUrl": "Copiază URL-ul politicii",
+    "copied": "Copiat!",
+    "notFoundTitle": "Aplicația nu a fost găsită",
+    "notFoundDesc": "Aplicația solicitată nu a putut fi găsită în catalogul nostru."
+  },
+  "privacy": {
+    "pageTitle": "Politica de confidențialitate",
+    "generalTitle": "Haiwaidao Apps — Politica generală de confidențialitate",
+    "generalSubtitle": "Selectați o aplicație de mai jos pentru a vizualiza politica sa dedicată de confidențialitate sau citiți principiile noastre generale de confidențialitate.",
+    "selectApp": "Selectați aplicația:",
+    "generalOption": "Politica generală (Toate aplicațiile)",
+    "effectiveDate": "Data intrării în vigoare",
+    "lastUpdated": "Ultima actualizare",
+    "developer": "Dezvoltator",
+    "packageName": "Nume pachet",
+    "contactEmail": "E-mail de contact",
+    "backToApp": "← Înapoi la detaliile aplicației",
+    "backHome": "← Înapoi la pagina principală",
+    "sections": {
+      "overview": "1. Prezentare generală",
+      "localProcessing": "2. Procesarea locală și fișierele dvs.",
+      "dataCollection": "3. Colectarea datelor și servicii terțe",
+      "permissions": "4. Permisiuni",
+      "userRights": "5. Opțiunile dvs. și ștergerea datelor",
+      "children": "6. Confidențialitatea copiilor",
+      "changes": "7. Modificări ale acestei politici",
+      "contact": "8. Contactați-ne"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (dezvoltat de SamGor) creează aplicații utilitare practice pentru Android, concepute cu confidențialitatea ca principiu de bază. Cu excepția cazului în care se specifică altfel în politica de confidențialitate specifică unei aplicații, instrumentele noastre procesează fișierele dvs. local pe dispozitiv.",
+      "localProcessing": "Nu operăm servere ale dezvoltatorului pentru a încărca, stoca sau analiza fișierele dvs. media personale, fotografiile, PDF-urile sau documentele. Fișierele pe care le selectați rămân pe dispozitivul dvs., sub controlul dvs.",
+      "dataCollection": "Aplicațiile gratuite pot integra Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) pentru gestionarea consimțământului, Firebase Analytics sau Firebase Crashlytics pentru a susține dezvoltarea și a îmbunătăți stabilitatea. Fișierele dvs. personale nu sunt niciodată incluse în solicitările de reclame sau analiză.",
+      "permissions": "Fiecare aplicație solicită doar permisiunile Android strict necesare pentru funcțiile sale de bază, cum ar fi Storage Access Framework / MediaStore pentru fișierele selectate de utilizator.",
+      "userRights": "Puteți șterge memoria cache/datele aplicației din Setările Android, puteți șterge fișierele rezultate oricând, puteți dezinstala aplicația sau puteți gestiona preferințele de consimțământ pentru reclame din Opțiunile de confidențialitate din aplicație, acolo unde sunt disponibile.",
+      "children": "Aplicațiile noastre nu se adresează copiilor sub 13 ani. Nu colectăm cu bună știință informații personale de la copii.",
+      "changes": "Putem actualiza politicile noastre de confidențialitate din când în când, pe măsură ce aplicațiile evoluează. Actualizările vor fi publicate pe această pagină cu o dată revizuită la „Ultima actualizare”.",
+      "contact": "Dacă aveți întrebări despre confidențialitate sau gestionarea datelor, vă rugăm să îl contactați pe SamGor la anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Utilitare Android independente create cu grijă de SamGor.",
+    "quickLinks": "Linkuri rapide",
+    "legal": "Legal și suport",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Toate drepturile rezervate."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Transcoder audio și video local, all-in-one, cu FFmpeg CLI personalizat.",
+      "description": "Bazat pe ffmpeg-kit-next, acest utilitar Android versatil vă permite să convertiți, să comprimați, să extrageți audio, să ajustați viteza, să îmbinați clipuri și să rulați comenzi FFmpeg personalizate complet offline pe dispozitiv.",
+      "features": [
+        "Conversie între MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV și altele",
+        "Comprimare video, ajustare viteză, îmbinare și mixare muzică de fundal",
+        "Mod integrat de linie de comandă FFmpeg personalizată cu șabloane reutilizabile",
+        "100% procesare locală pe dispozitiv — fișierele media nu părăsesc niciodată telefonul",
+        "Istoric de procesare și gestionare flexibilă a folderului de ieșire"
+      ],
+      "privacyNote": "Toată transcodarea video, audio și de imagini rulează local prin biblioteci dinamice FFmpeg. Software independent; neafiliat cu proiectul oficial FFmpeg."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Set profesional de instrumente Android pentru diagnosticarea și depanarea rețelei.",
+      "description": "Diagnosticați problemele Wi-Fi și ale rețelei mobile în câteva secunde cu autodiagnosticare stratificată dintr-o atingere, grafice Ping continue în timp real, comparare DNS, Traceroute, scanare porturi TCP, verificări HTTP/TLS și descoperire dispozitive LAN.",
+      "features": [
+        "Diagnosticare automată stratificată a erorilor de rețea dintr-o atingere",
+        "Ping continuu în timp real cu grafice interactive de latență",
+        "Comparare rezoluție DNS, Traceroute și scanner porturi TCP",
+        "Inspecție certificate HTTP/TLS și măsurarea timpului de răspuns",
+        "Analiză semnal Wi-Fi și scanner de dispozitive în rețeaua locală (LAN)"
+      ],
+      "privacyNote": "Testele de rețea sunt inițiate doar de dvs. și rulează direct de pe dispozitiv. Jurnalele de diagnosticare rămân pe dispozitiv, cu excepția cazului în care le exportați sau le partajați manual."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Compresor PDF privat, 100% pe dispozitiv, și editor PDF complet.",
+      "description": "Comprimați PDF-uri la o dimensiune țintă sau în loturi, îmbinați, împărțiți, extrageți și organizați pagini, convertiți imagini în PDF sau PDF în imagini, protejați cu parolă, deblocați, adăugați filigrane sau numere de pagină și eliminați metadatele — totul offline.",
+      "features": [
+        "Comprimare PDF inteligentă cu dimensiune țintă și mod lot",
+        "Îmbinare, împărțire, extragere, reordonare și ștergere pagini PDF",
+        "Imagine în PDF, PDF în imagine și extragere imagini încorporate",
+        "Protecție cu parolă, deblocare, filigran și numerotare pagini",
+        "Eliminare metadate PDF sensibile cu procesare 100% locală"
+      ],
+      "privacyNote": "Fișierele dvs. PDF și imaginile sunt procesate exclusiv pe dispozitivul dvs. Android și nu sunt niciodată încărcate pe niciun server al dezvoltatorului."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Comprimați, redimensionați și convertiți fotografii offline fără încărcări.",
+      "description": "Reduceți dimensiunea fotografiilor păstrând calitatea vizuală, redimensionați sau convertiți între formatele JPEG, PNG și WebP complet offline, astfel încât fotografiile dvs. personale să nu părăsească niciodată dispozitivul.",
+      "features": [
+        "Comprimare rapidă individuală și în lot a fotografiilor cu control al calității",
+        "Redimensionare fotografii după dimensiuni personalizate sau procent",
+        "Conversie formate de imagine între JPEG, PNG și WebP",
+        "Previzualizare dimensiune fișier înainte și după",
+        "Procesare 100% offline fără încărcări în cloud"
+      ],
+      "privacyNote": "Fotografiile selectate sunt comprimate și redimensionate local pe dispozitiv. Fotografiile originale rămân neatinse, cu excepția cazului în care alegeți să le ștergeți."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Reduceți dimensiunea fișierelor video local, păstrându-vă videoclipurile private.",
+      "description": "Comprimați rapid videoclipuri mari pentru a economisi spațiu de stocare sau pentru a le partaja ușor în aplicațiile de mesagerie. Ajustați rezoluția, rata de biți și presetările de calitate cu codare rapidă pe dispozitiv.",
+      "features": [
+        "Comprimare cu presetări și rezoluție/rată de biți personalizată",
+        "Estimare a dimensiunii fișierului rezultat înainte de comprimare",
+        "Codare video locală accelerată hardware",
+        "Suportă MP4, MOV, MKV și formate video mobile uzuale",
+        "Păstrează toate videoclipurile dvs. personale strict pe dispozitiv"
+      ],
+      "privacyNote": "Comprimarea video se efectuează integral pe dispozitivul dvs. Niciun fișier video sau miniatură nu este încărcat pe serverele dezvoltatorului."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Extrageți sunet MP3 clar din orice videoclip, privat pe dispozitivul dvs.",
+      "description": "Transformați videoclipurile în fișiere audio MP3 de înaltă calitate în câteva secunde. Alegeți rata de biți, decupați segmente audio și salvați direct pe dispozitiv cu procesare 100% locală.",
+      "features": [
+        "Extragere rapidă audio din video în MP3",
+        "Rată de biți audio și opțiuni de calitate personalizabile",
+        "Suportă MP4, MKV, AVI, MOV și alte containere video",
+        "Interfață curată, ușoară, cu salvare instantanee",
+        "Procesare 100% locală — nu necesită internet pentru conversie"
+      ],
+      "privacyNote": "Extragerea audio rulează complet offline pe dispozitiv. Fișierele dvs. video și audio nu părăsesc niciodată telefonul."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Traducere text pe ecran în timp real cu motoare Offline, Cloud și AI.",
+      "description": "Traduceți textul direct pe ecran în jocuri, benzi desenate, aplicații și pagini web folosind o bulă plutitoare. Comutați flexibil între OCR/traducere 100% offline pe dispozitiv, API-uri Cloud și motoare de traducere AI.",
+      "features": [
+        "Suprapunere plutitoare pentru traducere instantanee a ecranului în timp real",
+        "Alegere flexibilă a motorului: Offline pe dispozitiv, Cloud API sau AI",
+        "Recunoaștere OCR precisă pe dispozitiv pentru mai multe sisteme de scriere",
+        "Moduri de traducere a unei zone selectate și pe tot ecranul",
+        "Funcționează fără probleme în aplicații, jocuri și browsere"
+      ],
+      "privacyNote": "Captura de ecran are loc doar atunci când declanșați activ traducerea. În modul Offline, OCR-ul și traducerea rămân 100% pe dispozitiv; dacă alegeți motoare Cloud sau AI, doar textul recunoscut este trimis către furnizorul de traducere ales."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Transformați temele și textele în engleză în videoclipuri MP4 de citire sincronizată cu evidențierea cuvintelor.",
+      "description": "Creați materiale audio și videoclipuri MP4 captivante de citire în engleză din orice text sau temă, cu evidențiere cuvânt cu cuvânt și repetare propoziție cu propoziție pentru o practică lingvistică eficientă.",
+      "features": [
+        "Convertiți texte și teme în engleză în videoclipuri MP4 de citire sincronizată",
+        "Evidențiere sincronizată cuvânt cu cuvânt în stil karaoke",
+        "Mod de repetare propoziție cu propoziție pentru exersarea shadowing-ului",
+        "Viteză de vorbire, pauze și stil clar de subtitrare personalizabile",
+        "Exportați videoclipuri MP4 local pentru partajare ușoară și studiu offline"
+      ],
+      "privacyNote": "Textul introdus și videoclipurile MP4 generate sunt stocate local pe dispozitivul dvs. Niciun text de temă și niciun videoclip exportat nu sunt colectate de serverele dezvoltatorului."
+    }
+  }
+}

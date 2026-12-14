@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Personvernfokuserte Android-verktøy",
+    "description": "Raske, pålitelige Android-verktøy direkte på enheten for media, PDF, nettverk, oversettelse og læring av SamGor."
+  },
+  "nav": {
+    "apps": "Apper",
+    "privacy": "Personvernerklæring",
+    "contact": "Kontakt",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Personvern først · 100 % behandling på enheten",
+    "title": "Fokuserte Android-verktøy bygget for fart og personvern",
+    "subtitle": "Fra videokonvertering og PDF-komprimering til nettverksdiagnostikk og skjermoversettelse — praktiske verktøy som respekterer dataene dine og fungerer lokalt på enheten din.",
+    "exploreBtn": "Utforsk apper",
+    "privacyBtn": "Personvernerklæringer"
+  },
+  "stats": {
+    "apps": "Aktive apper",
+    "onDevice": "Lokal behandling",
+    "languages": "Globale språk"
+  },
+  "catalog": {
+    "title": "Våre apper",
+    "subtitle": "Bla gjennom alle Android-apper etter kategori eller søk etter navn og funksjon.",
+    "searchPlaceholder": "Søk etter apper, funksjoner eller pakkenavn...",
+    "emptyTitle": "Ingen samsvarende apper funnet",
+    "emptyDesc": "Prøv et annet søkeord eller bytt tilbake til Alle apper.",
+    "viewDetails": "Detaljer",
+    "privacyLink": "Personvern",
+    "version": "Versjon",
+    "packageId": "Pakke-ID",
+    "onDeviceBadge": "På enheten",
+    "languageSearchPlaceholder": "Søk blant 64 språk..."
+  },
+  "categories": {
+    "all": "Alle apper",
+    "media": "Media og video",
+    "documents": "Dokumenter og PDF",
+    "network": "Nettverksverktøy",
+    "productivity": "Produktivitet",
+    "education": "Utdanning"
+  },
+  "detail": {
+    "backHome": "← Tilbake til alle apper",
+    "featuresTitle": "Nøkkelfunksjoner",
+    "privacyTitle": "Personvern og datasikkerhet",
+    "privacyDesc": "Les hele personvernerklæringen for denne appen, inkludert tillatelser, detaljer om lokal behandling og opplysninger om tredjeparts-SDK-er.",
+    "openPrivacy": "Vis personvernerklæring",
+    "googlePlay": "Google Play",
+    "comingSoon": "Kommer snart på Google Play",
+    "copyPrivacyUrl": "Kopier personvern-URL",
+    "copied": "Kopiert!",
+    "notFoundTitle": "App ikke funnet",
+    "notFoundDesc": "Den forespurte applikasjonen ble ikke funnet i katalogen vår."
+  },
+  "privacy": {
+    "pageTitle": "Personvernerklæring",
+    "generalTitle": "Haiwaidao Apps — Generell personvernerklæring",
+    "generalSubtitle": "Velg en applikasjon nedenfor for å se dens egne personvernerklæring, eller les våre generelle personvernprinsipper.",
+    "selectApp": "Velg applikasjon:",
+    "generalOption": "Generell erklæring (Alle apper)",
+    "effectiveDate": "Ikrafttredelsesdato",
+    "lastUpdated": "Sist oppdatert",
+    "developer": "Utvikler",
+    "packageName": "Pakkenavn",
+    "contactEmail": "Kontakt-e-post",
+    "backToApp": "← Tilbake til appdetaljer",
+    "backHome": "← Tilbake til forsiden",
+    "sections": {
+      "overview": "1. Oversikt",
+      "localProcessing": "2. Lokal behandling og filene dine",
+      "dataCollection": "3. Datainnsamling og tredjepartstjenester",
+      "permissions": "4. Tillatelser",
+      "userRights": "5. Dine valg og sletting av data",
+      "children": "6. Barns personvern",
+      "changes": "7. Endringer i denne erklæringen",
+      "contact": "8. Kontakt oss"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (utviklet av SamGor) lager praktiske Android-verktøy med personvern i sentrum. Med mindre noe annet er uttrykkelig angitt i en apps egen personvernerklæring, behandler verktøyene våre filene dine lokalt på enheten din.",
+      "localProcessing": "Vi driver ikke utviklerservere for å laste opp, lagre eller analysere dine personlige mediefiler, bilder, PDF-er eller dokumenter. Filer du velger forblir på enheten din under din kontroll.",
+      "dataCollection": "Gratisapper kan integrere Google Mobile Ads (AdMob), Google UMP (User Messaging Platform) for samtykkehåndtering, Firebase Analytics eller Firebase Crashlytics for å støtte utvikling og forbedre stabiliteten. Personlige filer inkluderes aldri i annonse- eller analyseforespørsler.",
+      "permissions": "Hver app ber kun om Android-tillatelser som er strengt nødvendige for kjernefunksjonene, slik som Storage Access Framework / MediaStore for brukervalgte filer.",
+      "userRights": "Du kan tømme appens hurtigbuffer/data i Android-innstillingene, slette utdatafiler når som helst, avinstallere appen eller administrere samtykkeinnstillinger for annonser via appens personvernalternativer der det er aktuelt.",
+      "children": "Applikasjonene våre er ikke rettet mot barn under 13 år. Vi samler ikke bevisst inn personopplysninger fra barn.",
+      "changes": "Vi kan oppdatere personvernerklæringene våre fra tid til annen etter hvert som appene utvikler seg. Oppdateringer publiseres på denne siden med en revidert «Sist oppdatert»-dato.",
+      "contact": "Hvis du har spørsmål om personvern eller databehandling, kan du kontakte SamGor på anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Uavhengige Android-verktøy laget med omtanke av SamGor.",
+    "quickLinks": "Hurtiglenker",
+    "legal": "Juridisk og støtte",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Alle rettigheter forbeholdt."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Alt-i-ett lokal lyd- og videokonverterer med tilpasset FFmpeg CLI.",
+      "description": "Drevet av ffmpeg-kit-next lar dette allsidige Android-verktøyet deg konvertere, komprimere, trekke ut lyd, justere hastighet, slå sammen klipp og kjøre egendefinerte FFmpeg-kommandoer helt frakoblet på enheten din.",
+      "features": [
+        "Konverter mellom MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV og mer",
+        "Videokomprimering, hastighetsjustering, sammenslåing og miksing av bakgrunnsmusikk",
+        "Innebygd egendefinert FFmpeg-kommandolinjemodus med gjenbrukbare maler",
+        "100 % lokal behandling på enheten — mediefiler forlater aldri telefonen din",
+        "Behandlingshistorikk og fleksibel administrasjon av utdatamapper"
+      ],
+      "privacyNote": "All video-, lyd- og bildekonvertering kjører lokalt via dynamiske FFmpeg-biblioteker. Uavhengig programvare; ikke tilknyttet det offisielle FFmpeg-prosjektet."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Profesjonelt verktøysett for nettverksdiagnostikk og feilsøking på Android.",
+      "description": "Diagnostiser Wi-Fi- og mobilnettproblemer på sekunder med lagdelt autodiagnose med ett trykk, kontinuerlige Ping-grafer i sanntid, DNS-sammenligning, Traceroute, TCP-portskanning, HTTP/TLS-kontroller og LAN-enhetsoppdagelse.",
+      "features": [
+        "Lagdelt automatisk nettverksfeildiagnose med ett trykk",
+        "Kontinuerlig Ping i sanntid med interaktive forsinkelsesgrafer",
+        "Sammenligning av DNS-oppslag, Traceroute og TCP-portskanner",
+        "HTTP/TLS-sertifikatinspeksjon og responstidsmåling",
+        "Wi-Fi-signalanalyse og skanner for enheter på lokalnettet (LAN)"
+      ],
+      "privacyNote": "Nettverkstester startes kun av deg og kjøres direkte fra enheten din. Diagnostikklogger forblir på enheten med mindre du manuelt eksporterer eller deler dem."
+    },
+    "pdfcompressor": {
+      "name": "PDF Compressor & Toolkit",
+      "tagline": "Privat, 100 % lokal PDF-komprimerer og komplett PDF-redigerer.",
+      "description": "Komprimer PDF-er til en målfilstørrelse eller i grupper, slå sammen, del, trekk ut og organiser sider, konverter bilde til PDF eller PDF til bilde, passordbeskytt, lås opp, legg til vannmerker eller sidetall og fjern metadata — helt frakoblet.",
+      "features": [
+        "Smart PDF-komprimering med målfilstørrelse og gruppemodus",
+        "Slå sammen, del, trekk ut, omorganiser og slett PDF-sider",
+        "Bilde til PDF, PDF til bilde og uthenting av innebygde bilder",
+        "Passordbeskyttelse, opplåsing, vannmerke og sidetall",
+        "Fjern sensitive PDF-metadata med 100 % lokal behandling"
+      ],
+      "privacyNote": "PDF-ene og bildene dine behandles utelukkende på Android-enheten din og lastes aldri opp til noen utviklerserver."
+    },
+    "photocompressor": {
+      "name": "Photo Compressor",
+      "tagline": "Komprimer, endre størrelse og konverter bilder frakoblet uten opplastinger.",
+      "description": "Reduser filstørrelsen på bilder samtidig som visuell kvalitet bevares, endre dimensjoner eller konverter mellom JPEG-, PNG- og WebP-formater helt frakoblet slik at personlige bilder aldri forlater enheten.",
+      "features": [
+        "Rask enkelt- og gruppekomprimering av bilder med kvalitetskontroll",
+        "Endre bildestørrelse etter egendefinerte mål eller prosent",
+        "Konverter bildeformater mellom JPEG, PNG og WebP",
+        "Forhåndsvisning av filstørrelse før og etter",
+        "100 % frakoblet behandling uten skyopplastinger"
+      ],
+      "privacyNote": "Valgte bilder komprimeres og skaleres lokalt på enheten din. Originalbilder forblir urørt med mindre du velger å slette dem."
+    },
+    "videocompressor": {
+      "name": "Video Compressor",
+      "tagline": "Reduser videofilstørrelser lokalt mens videoene dine forblir private.",
+      "description": "Komprimer store videoer raskt for å spare lagringsplass eller enkelt dele i meldingsapper. Juster oppløsning, bitrate og kvalitetsforhåndsinnstillinger med rask koding på enheten.",
+      "features": [
+        "Forhåndsinnstilt og egendefinert oppløsnings- og bitratekomprimering",
+        "Estimer utdatafilstørrelse før komprimering",
+        "Maskinvareakselerert lokal videokoding",
+        "Støtter MP4, MOV, MKV og vanlige mobile videoformater",
+        "Holder alle personlige videoer strengt på enheten din"
+      ],
+      "privacyNote": "Videokomprimering utføres i sin helhet på enheten din. Ingen videofiler eller miniatyrbilder lastes opp til utviklerservere."
+    },
+    "video2mp3": {
+      "name": "Video to MP3",
+      "tagline": "Trekk ut klar MP3-lyd fra enhver video privat på enheten din.",
+      "description": "Gjør videoer om til høykvalitets MP3-lydfiler på sekunder. Velg bitrate, klipp lydsegmenter og lagre direkte på enheten med 100 % lokal behandling.",
+      "features": [
+        "Rask lyduthenting fra video til MP3",
+        "Tilpassbar lydbitrate og kvalitetsalternativer",
+        "Støtter MP4, MKV, AVI, MOV og flere videokontainere",
+        "Rent, lett grensesnitt med umiddelbar lagring",
+        "100 % lokal behandling — ingen internettforbindelse nødvendig"
+      ],
+      "privacyNote": "Lyduthenting kjører helt frakoblet på enheten din. Video- og lydfilene dine forlater aldri telefonen."
+    },
+    "screentranslator": {
+      "name": "Screen Translator",
+      "tagline": "Skjermtekstoversettelse i sanntid med Frakoblet-, Sky- og AI-motorer.",
+      "description": "Oversett tekst direkte på skjermen i spill, tegneserier, apper og nettsider med en flytende boble. Bytt fleksibelt mellom 100 % frakoblet OCR/oversettelse på enheten, sky-API-er og AI-oversettelsesmotorer.",
+      "features": [
+        "Flytende overlegg for umiddelbar skjermoversettelse i sanntid",
+        "Fleksibelt motorvalg: Frakoblet på enheten, Cloud API eller AI",
+        "Nøyaktig OCR-tekstgjenkjenning på enheten på tvers av flere skriftsystemer",
+        "Områdevalg og fullskjerm-oversettelsesmodus",
+        "Fungerer sømløst i apper, spill og nettlesere"
+      ],
+      "privacyNote": "Skjermopptak skjer bare når du aktivt starter oversettelse. I frakoblet modus forblir OCR og oversettelse 100 % på enheten; hvis du velger Sky- eller AI-motorer, sendes kun den gjenkjente teksten til valgt oversettelsesleverandør."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Gjør engelske lekser og tekster om til medlesingsvideoer i MP4 med ordutheving.",
+      "description": "Lag engasjerende engelsk medlesingslyd og MP4-videoer fra enhver tekst eller lekseoppgave, komplett med ord-for-ord-utheving og setning-for-setning-repetisjon for effektiv språktrening.",
+      "features": [
+        "Konverter engelske tekster og lekser til medlesingsvideoer i MP4",
+        "Synkronisert ord-for-ord-utheving i karaokestil",
+        "Setning-for-setning-repetisjonsmodus for shadowing-øvelse",
+        "Tilpassbar talehastighet, pauser og tydelig undertekststil",
+        "Eksporter MP4-videoer lokalt for enkel deling og frakoblet studering"
+      ],
+      "privacyNote": "Tekstinndata og genererte MP4-videoer lagres lokalt på enheten din. Ingen leksetekster eller eksporterte videoer samles inn av utviklerservere."
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Kayan Aikin Android Masu Kula da Sirri",
+    "description": "Kayan aikin Android masu sauri, abin dogaro, da ke aiki kai tsaye akan na'ura don kafofin watsa labarai, PDF, sadarwar yanar gizo, fassara, da koyo daga SamGor."
+  },
+  "nav": {
+    "apps": "Manhajoji",
+    "privacy": "Manufar Sirri",
+    "contact": "Tuntuɓe Mu",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Sirri Da Farko · 100% Aiki Akan Na'ura",
+    "title": "Kayan Aikin Android Masu Sauri Da Tsaron Sirri",
+    "subtitle": "Daga sauya bidiyo da matse PDF zuwa binciken hanyar sadarwa da fassarar allo — kayan aiki masu amfani da ke girmama bayananku kuma suna aiki kai tsaye akan na'urarku.",
+    "exploreBtn": "Bincika Manhajoji",
+    "privacyBtn": "Manufofin Sirri"
+  },
+  "stats": {
+    "apps": "Manhajoji Masu Aiki",
+    "onDevice": "Aiki Akan Na'ura",
+    "languages": "Harsunan Duniya"
+  },
+  "catalog": {
+    "title": "Manhajojinmu",
+    "subtitle": "Bincika duk manhajojin Android ta rukuni ko nemo ta suna da fasali.",
+    "searchPlaceholder": "Nemo manhajoji, fasali, ko sunan kunshi...",
+    "emptyTitle": "Ba a sami manhaja mai dacewa ba",
+    "emptyDesc": "Gwada wata kalmar nema ko koma ga Duk Manhajoji.",
+    "viewDetails": "Cikakkun Bayanai",
+    "privacyLink": "Sirri",
+    "version": "Sigar",
+    "packageId": "Lambar Kunshi",
+    "onDeviceBadge": "Akan Na'ura",
+    "languageSearchPlaceholder": "Nemo harsuna 64..."
+  },
+  "categories": {
+    "all": "Duk Manhajoji",
+    "media": "Kafofin Watsa Labarai & Bidiyo",
+    "documents": "Takardu & PDF",
+    "network": "Kayan Aikin Sadarwa",
+    "productivity": "Aiki & Ƙwazo",
+    "education": "Ilimi"
+  },
+  "detail": {
+    "backHome": "← Koma ga Duk Manhajoji",
+    "featuresTitle": "Manyan Fasaloli",
+    "privacyTitle": "Sirri & Tsaron Bayanai",
+    "privacyDesc": "Karanta cikakkiyar manufar sirri ta wannan manhaja, gami da izini, bayanan aiki akan na'ura, da bayanan SDK na ɓangare na uku.",
+    "openPrivacy": "Duba Manufar Sirri",
+    "googlePlay": "Google Play",
+    "comingSoon": "Yana Zuwa Nan Ba Da Jimawa Ba Akan Google Play",
+    "copyPrivacyUrl": "Kwafi Adireshin Sirri",
+    "copied": "An Kwafi!",
+    "notFoundTitle": "Ba a Sami Manhaja Ba",
+    "notFoundDesc": "Ba a sami manhajar da aka nema a cikin jerinmu ba."
+  },
+  "privacy": {
+    "pageTitle": "Manufar Sirri",
+    "generalTitle": "Haiwaidao Apps — Manufar Sirri Ta Gaba Ɗaya",
+    "generalSubtitle": "Zaɓi manhaja a ƙasa don duba manufar sirrinta ta musamman, ko karanta ƙa'idodin sirrinmu na gaba ɗaya.",
+    "selectApp": "Zaɓi Manhaja:",
+    "generalOption": "Manufar Gaba Ɗaya (Duk Manhajoji)",
+    "effectiveDate": "Ranar Fara Aiki",
+    "lastUpdated": "Sabuntawa Ta Ƙarshe",
+    "developer": "Mai Ƙirƙira",
+    "packageName": "Sunan Kunshi",
+    "contactEmail": "Imel Don Tuntuɓa",
+    "backToApp": "← Koma ga Bayanan Manhaja",
+    "backHome": "← Koma Shafin Farko",
+    "sections": {
+      "overview": "1. Taƙaitaccen Bayani",
+      "localProcessing": "2. Aiki Akan Na'ura & Fayilolinku",
+      "dataCollection": "3. Tattara Bayanai & Ayyukan Ɓangare Na Uku",
+      "permissions": "4. Izini",
+      "userRights": "5. Zaɓuɓɓukanku & Goge Bayanai",
+      "children": "6. Sirrin Yara",
+      "changes": "7. Sauye-sauye Ga Wannan Manufa",
+      "contact": "8. Tuntuɓe Mu"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (wanda SamGor ya ƙirƙira) yana gina manhajojin Android masu amfani da aka tsara tare da sirri a gaba. Sai dai idan an bayyana akasin haka a cikin takamaiman manufar sirri ta wata manhaja, kayan aikinmu suna sarrafa fayilolinku kai tsaye akan na'urarku.",
+      "localProcessing": "Ba ma amfani da sabobin masu ƙirƙira don loda, adana, ko nazarin kafofin watsa labarai na kanku, hotuna, PDF, ko takardu. Fayilolin da kuka zaɓa suna nan akan na'urarku ƙarƙashin ikonku.",
+      "dataCollection": "Manhajoji kyauta na iya haɗa Google Mobile Ads (AdMob), Google UMP don sarrafa amincewa, Firebase Analytics, ko Firebase Crashlytics don tallafawa haɓakawa da inganta kwanciyar hankalin manhaja. Ba a taɓa haɗa fayilolinku na sirri a cikin buƙatun talla ko nazari ba.",
+      "permissions": "Kowace manhaja tana neman izinin Android ne kawai waɗanda suka zama dole don ainihin ayyukanta, kamar Storage Access Framework / MediaStore don fayilolin da mai amfani ya zaɓa.",
+      "userRights": "Kuna iya share cache/bayanai na manhaja a cikin Saitunan Android, goge fayilolin da aka fitar a kowane lokaci, cire manhajar, ko sarrafa zaɓuɓɓukan amincewar talla ta hanyar Zaɓuɓɓukan Sirri na cikin manhaja inda ya dace.",
+      "children": "Manhajojinmu ba na yara 'yan ƙasa da shekaru 13 ba ne. Ba ma tattara bayanan sirri daga yara da gangan.",
+      "changes": "Za mu iya sabunta manufofin sirrinmu lokaci-lokaci yayin da manhajoji ke haɓaka. Za a wallafa sabuntawa a wannan shafin tare da sabon kwanan watan 'Sabuntawa Ta Ƙarshe'.",
+      "contact": "Idan kuna da wata tambaya game da sirri ko sarrafa bayanai, da fatan za a tuntuɓi SamGor ta anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Kayan aikin Android masu zaman kansu waɗanda SamGor ya ƙera da kulawa.",
+    "quickLinks": "Hanyoyin Sauri",
+    "legal": "Shari'a & Tallafi",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Dukkan haƙƙoƙi suna da kariya."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Mai sauya sauti da bidiyo akan na'ura tare da FFmpeg CLI na musamman.",
+      "description": "Wanda ffmpeg-kit-next ke tallafawa, wannan kayan aikin Android yana ba ku damar sauyawa, matsewa, cire sauti, daidaita sauri, haɗa bidiyoyi, da gudanar da umarnin FFmpeg na musamman ba tare da intanet ba akan na'urarku.",
+      "features": [
+        "Sauya tsakanin MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV da sauransu",
+        "Matse bidiyo, daidaita sauri, haɗawa, da haɗa kiɗan bango",
+        "Yanayin umarnin FFmpeg na musamman tare da samfura masu sake amfani",
+        "100% aiki akan na'ura — fayilolin kafofin watsa labarai ba sa barin wayarku",
+        "Tarihin aiki da sarrafa babban fayil na fitarwa mai sauƙi"
+      ],
+      "privacyNote": "Dukkan sauya bidiyo, sauti, da hotuna yana gudana kai tsaye ta ɗakunan karatu na FFmpeg. Manhaja ce mai zaman kanta; ba ta da alaƙa da aikin FFmpeg na hukuma."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Kayan aikin binciken hanyar sadarwa da magance matsaloli na Android.",
+      "description": "Gano matsalolin Wi-Fi da hanyar sadarwar wayar hannu cikin daƙiƙu tare da binciken atomatik na taɓawa ɗaya, jadawalin Ping na lokaci-lokaci, kwatanta DNS, Traceroute, binciken tashar TCP, binciken HTTP/TLS, da gano na'urorin LAN.",
+      "features": [
+        "Binciken matsalar hanyar sadarwa ta atomatik da taɓawa ɗaya",
+        "Ping na lokaci-lokaci mai ci gaba tare da jadawalin jinkiri",
+        "Kwatanta warwarewar DNS, Traceroute, da mai binciken tashar TCP",
+        "Binciken takardar shaidar HTTP/TLS da lokacin amsa",
+        "Nazarin siginar Wi-Fi da mai binciken na'urorin hanyar sadarwa ta gida (LAN)"
+      ],
+      "privacyNote": "Kai ne kawai ke fara gwaje-gwajen hanyar sadarwa kuma suna gudana kai tsaye daga na'urarku. Bayanan bincike suna nan akan na'urarku sai dai idan kun fitar ko raba su da kanku."
+    },
+    "pdfcompressor": {
+      "name": "Mai Matse PDF & Kayan Aiki",
+      "tagline": "Mai matse PDF mai sirri, 100% akan na'ura da cikakken editan PDF.",
+      "description": "Matse PDF zuwa girman fayil da ake so ko a rukuni, haɗa, raba, cire & tsara shafuka, sauya Hoto zuwa PDF ko PDF zuwa Hoto, kare da kalmar sirri, buɗe, ƙara alamar ruwa ko lambobin shafi, da cire metadata — duka ba tare da intanet ba.",
+      "features": [
+        "Matsewar PDF mai wayo tare da girman fayil da aka nufa da yanayin rukuni",
+        "Haɗa, raba, cire, sake tsara, da goge shafukan PDF",
+        "Hoto zuwa PDF, PDF zuwa Hoto, da cire hotunan da ke ciki",
+        "Kariya ta kalmar sirri, buɗewa, alamar ruwa, da ƙara lambobin shafi",
+        "Cire metadata mai mahimmanci na PDF tare da 100% aiki akan na'ura"
+      ],
+      "privacyNote": "Ana sarrafa PDF da hotunanku akan na'urarku ta Android ne kawai kuma ba a taɓa loda su zuwa wani sabar mai ƙirƙira ba."
+    },
+    "photocompressor": {
+      "name": "Mai Matse Hoto",
+      "tagline": "Matse, sauya girma, da sauya nau'in hotuna ba tare da intanet ba.",
+      "description": "Rage girman fayil ɗin hoto yayin kiyaye ingancin gani, sauya girma, ko sauya tsakanin nau'ikan JPEG, PNG, da WebP ba tare da intanet ba.",
+      "features": [
+        "Matse hoto ɗaya ko rukuni cikin sauri tare da sarrafa inganci",
+        "Sauya girman hotuna ta hanyar ma'auni na musamman ko kashi",
+        "Sauya nau'ikan hoto tsakanin JPEG, PNG, da WebP",
+        "Duba girman fayil kafin da bayan matsewa",
+        "100% aiki ba tare da intanet ba tare da rashin loda komai a gajimare"
+      ],
+      "privacyNote": "Ana matsewa da sauya girman hotunan da aka zaɓa kai tsaye akan na'urarku. Hotunan asali ba sa canzawa sai dai idan kun zaɓi goge su."
+    },
+    "videocompressor": {
+      "name": "Mai Matse Bidiyo",
+      "tagline": "Rage girman fayil ɗin bidiyo akan na'ura yayin kiyaye sirrin bidiyonku.",
+      "description": "Matse manyan bidiyoyi cikin sauri don adana sararin ajiya ko rabawa cikin sauƙi akan manhajojin saƙo. Daidaita ƙuduri, bitrate, da saitunan inganci tare da saurin aiki akan na'ura.",
+      "features": [
+        "Matsewar ƙuduri da bitrate na saiti da na musamman",
+        "Ƙiyasta girman fayil ɗin fitarwa kafin matsewa",
+        "Rufaffen bidiyo na gida mai sauri ta hanyar hardware",
+        "Yana goyan bayan MP4, MOV, MKV, da nau'ikan bidiyon waya na yau da kullum",
+        "Yana ajiye duk bidiyonku na sirri akan na'urarku kawai"
+      ],
+      "privacyNote": "Ana yin matsewar bidiyo gaba ɗaya akan na'urarku. Ba a loda kowane fayil ɗin bidiyo ko ƙaramin hoto zuwa sabobin masu ƙirƙira ba."
+    },
+    "video2mp3": {
+      "name": "Bidiyo zuwa MP3",
+      "tagline": "Cire sautin MP3 mai kyau daga kowane bidiyo cikin sirri akan na'urarku.",
+      "description": "Mayar da bidiyoyi zuwa fayilolin sauti na MP3 masu inganci cikin daƙiƙu. Zaɓi bitrate, yanke sassan sauti, kuma adana kai tsaye akan na'urarku tare da 100% aiki akan na'ura.",
+      "features": [
+        "Cire sauti daga bidiyo zuwa MP3 cikin sauri",
+        "Zaɓuɓɓukan bitrate da ingancin sauti masu daidaitawa",
+        "Yana goyan bayan MP4, MKV, AVI, MOV, da ƙarin nau'ikan bidiyo",
+        "Tsabtataccen tsari mai sauƙi tare da adanawa nan take",
+        "100% aiki akan na'ura — ba a buƙatar intanet don sauyawa"
+      ],
+      "privacyNote": "Cire sauti yana aiki gaba ɗaya ba tare da intanet ba akan na'urarku. Fayilolin bidiyo da sautinku ba sa barin wayarku."
+    },
+    "screentranslator": {
+      "name": "Mai Fassara Allo",
+      "tagline": "Fassarar rubutu akan allo na lokaci-lokaci tare da injinan Offline, Cloud, da AI.",
+      "description": "Fassara rubutu kai tsaye akan allonku a cikin wasanni, littattafan ban dariya, manhajoji, da shafukan yanar gizo tare da kumfa mai iyo. Sauya cikin sauƙi tsakanin 100% offline OCR/fassara akan na'ura, Cloud APIs, da injinan fassarar AI.",
+      "features": [
+        "Rufin mai iyo don fassarar allo nan take",
+        "Zaɓin injin mai sassauƙa: Offline akan na'ura, Cloud API, ko AI",
+        "Gano rubutun OCR akan na'ura daidai a cikin rubuce-rubuce da yawa",
+        "Zaɓin yanki da yanayin fassarar cikakken allo",
+        "Yana aiki cikin sauƙi a cikin manhajoji, wasanni, da masu bincike"
+      ],
+      "privacyNote": "Ɗaukar hoto na allo yana faruwa ne kawai lokacin da kuka kunna fassara. A cikin yanayin Offline, OCR da fassara suna nan 100% akan na'ura; idan kun zaɓi injinan Cloud ko AI, rubutun da aka gano ne kawai ake aikawa ga mai ba da fassara da kuka zaɓa."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Mayar da aikin gida na Turanci da rubutu zuwa bidiyon MP4 mai haskaka kalmomi.",
+      "description": "Ƙirƙiri sauti da bidiyon MP4 na karatun Turanci masu jan hankali daga kowane rubutu ko aikin gida, tare da haskaka kalma-da-kalma da maimaita jumla-da-jumla don ingantaccen koyon harshe.",
+      "features": [
+        "Sauya rubutun Turanci da aikin gida zuwa bidiyon MP4 na karatu tare",
+        "Haskaka kalma-da-kalma mai daidaitawa kamar karaoke",
+        "Yanayin maimaita jumla-da-jumla don koyon furuci",
+        "Saurin magana, hutu, da salon rubutun ƙasa masu daidaitawa",
+        "Fitar da bidiyon MP4 akan na'ura don rabawa cikin sauƙi da karatu ba tare da intanet ba"
+      ],
+      "privacyNote": "Ana adana rubutun da aka shigar da bidiyon MP4 da aka ƙirƙira kai tsaye akan na'urarku. Ba a tattara kowane rubutun aikin gida ko bidiyon da aka fitar ta sabobin masu ƙirƙira ba."
+    }
+  }
+}

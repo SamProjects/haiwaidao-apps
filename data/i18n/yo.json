@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Haiwaidao Apps — Awọn Ohun Elo Android Ti O Fi Aṣiri Siwaju",
+    "description": "Awọn ohun elo Android ti o yara, ti o gbẹkẹle, ti n ṣiṣẹ lori ẹrọ fun media, PDF, nẹtiwọọki, itumọ, ati ẹkọ lati ọdọ SamGor."
+  },
+  "nav": {
+    "apps": "Awọn Aapù",
+    "privacy": "Ilana Aṣiri",
+    "contact": "Kan Si Wa",
+    "github": "GitHub"
+  },
+  "hero": {
+    "badge": "Aṣiri Ni Akọkọ · 100% Iṣiṣẹ Lori Ẹrọ",
+    "title": "Awọn Ohun Elo Android Ti A Kọ Fun Iyara Ati Aṣiri",
+    "subtitle": "Lati iyipada fidio ati funmorawon PDF si ayẹwo nẹtiwọọki ati itumọ iboju — awọn ohun elo to wulo ti o bọwọ fun data rẹ ti o si n ṣiṣẹ lori ẹrọ rẹ.",
+    "exploreBtn": "Ṣawari Awọn Aapù",
+    "privacyBtn": "Awọn Ilana Aṣiri"
+  },
+  "stats": {
+    "apps": "Awọn Aapù Ti N Ṣiṣẹ",
+    "onDevice": "Iṣiṣẹ Agbegbe",
+    "languages": "Awọn Ede Agbaye"
+  },
+  "catalog": {
+    "title": "Awọn Aapù Wa",
+    "subtitle": "Ṣawakiri gbogbo awọn ohun elo Android nipasẹ ẹka tabi wa nipasẹ orukọ ati ẹya.",
+    "searchPlaceholder": "Wa awọn aapù, awọn ẹya, tabi orukọ package...",
+    "emptyTitle": "Ko si aapù ti o baamu",
+    "emptyDesc": "Gbiyanju koko-ọrọ miiran tabi pada si Gbogbo Awọn Aapù.",
+    "viewDetails": "Awọn Alaye",
+    "privacyLink": "Aṣiri",
+    "version": "Ẹya",
+    "packageId": "ID Package",
+    "onDeviceBadge": "Lori Ẹrọ",
+    "languageSearchPlaceholder": "Wa awọn ede 64..."
+  },
+  "categories": {
+    "all": "Gbogbo Awọn Aapù",
+    "media": "Media & Fidio",
+    "documents": "Awọn Iwe & PDF",
+    "network": "Awọn Ohun Elo Nẹtiwọọki",
+    "productivity": "Iṣelọpọ",
+    "education": "Ẹkọ"
+  },
+  "detail": {
+    "backHome": "← Pada si Gbogbo Awọn Aapù",
+    "featuresTitle": "Awọn Ẹya Pataki",
+    "privacyTitle": "Aṣiri & Aabo Data",
+    "privacyDesc": "Ka ilana aṣiri ni kikun fun ohun elo yii, pẹlu awọn igbanilaaye, awọn alaye iṣiṣẹ agbegbe, ati awọn ifihan SDK ẹni-kẹta.",
+    "openPrivacy": "Wo Ilana Aṣiri",
+    "googlePlay": "Google Play",
+    "comingSoon": "Nbọ Laipẹ Lori Google Play",
+    "copyPrivacyUrl": "Daakọ URL Aṣiri",
+    "copied": "Ti Daakọ!",
+    "notFoundTitle": "A Ko Ri Aapù Na",
+    "notFoundDesc": "A ko ri ohun elo ti a beere ninu atokọ wa."
+  },
+  "privacy": {
+    "pageTitle": "Ilana Aṣiri",
+    "generalTitle": "Haiwaidao Apps — Ilana Aṣiri Gbogbogbo",
+    "generalSubtitle": "Yan ohun elo kan ni isalẹ lati wo ilana aṣiri rẹ pato, tabi ka awọn ilana aṣiri gbogbogbo wa.",
+    "selectApp": "Yan Ohun Elo:",
+    "generalOption": "Ilana Gbogbogbo (Gbogbo Awọn Aapù)",
+    "effectiveDate": "Ọjọ Ti O Bẹrẹ",
+    "lastUpdated": "Imudojuiwọn Ikẹhin",
+    "developer": "Olùgbéejáde",
+    "packageName": "Orukọ Package",
+    "contactEmail": "Imeeli Ibaraẹnisọrọ",
+    "backToApp": "← Pada si Awọn Alaye Aapù",
+    "backHome": "← Pada si Ile",
+    "sections": {
+      "overview": "1. Akopọ",
+      "localProcessing": "2. Iṣiṣẹ Agbegbe & Awọn Faili Rẹ",
+      "dataCollection": "3. Gbigba Data & Awọn Iṣẹ Ẹni-Kẹta",
+      "permissions": "4. Awọn Igbanilaaye",
+      "userRights": "5. Awọn Aṣayan Rẹ & Piparẹ Data",
+      "children": "6. Aṣiri Awọn Ọmọde",
+      "changes": "7. Awọn Ayipada Si Ilana Yii",
+      "contact": "8. Kan Si Wa"
+    },
+    "generalBody": {
+      "overview": "Haiwaidao Apps (ti SamGor ṣe) n kọ awọn ohun elo Android to wulo ti a ṣe apẹrẹ pẹlu aṣiri ni ipilẹ wọn. Ayafi ti o ba sọ ni gbangba bibẹẹkọ ninu ilana aṣiri kan pato ti aapù kan, awọn ohun elo wa n ṣiṣẹ lori awọn faili rẹ ni agbegbe lori ẹrọ rẹ.",
+      "localProcessing": "A ko lo awọn olupin olùgbéejáde lati gbejade, tọju, tabi ṣe itupalẹ media ti ara ẹni, awọn fọto, PDF, tabi awọn iwe aṣẹ rẹ. Awọn faili ti o yan wa lori ẹrọ rẹ labẹ iṣakoso rẹ.",
+      "dataCollection": "Awọn ohun elo ọfẹ le ṣepọ Google Mobile Ads (AdMob), Google UMP fun iṣakoso igbanilaaye, Firebase Analytics, tabi Firebase Crashlytics lati ṣe atilẹyin idagbasoke ati mu iduroṣinṣin aapù dara. Awọn faili ti ara ẹni rẹ ko si ninu awọn ibeere ipolowo tabi itupalẹ rara.",
+      "permissions": "Aapù kọọkan n beere awọn igbanilaaye Android ti o ṣe pataki nikan fun awọn ẹya akọkọ rẹ, gẹgẹbi Storage Access Framework / MediaStore fun awọn faili ti olumulo yan.",
+      "userRights": "O le nu cache/data aapù kuro ni Eto Android, pa awọn faili ti a ṣejade rẹ nigbakugba, yọ aapù kuro, tabi ṣakoso awọn ayanfẹ igbanilaaye ipolowo nipasẹ Awọn Aṣayan Aṣiri inu aapù nibiti o ba wulo.",
+      "children": "Awọn ohun elo wa ko ṣe fun awọn ọmọde labẹ ọdun 13. A ko mọọmọ gba alaye ti ara ẹni lati ọdọ awọn ọmọde.",
+      "changes": "A le ṣe imudojuiwọn awọn ilana aṣiri wa lati igba de igba bi awọn aapù ṣe n dagba. Awọn imudojuiwọn yoo wa ni oju-iwe yii pẹlu ọjọ 'Imudojuiwọn Ikẹhin' tuntun.",
+      "contact": "Ti o ba ni ibeere eyikeyi nipa aṣiri tabi mimu data, jọwọ kan si SamGor ni anheiyouxia@gmail.com."
+    }
+  },
+  "footer": {
+    "tagline": "Awọn ohun elo Android ominira ti SamGor ṣe pẹlu itọju.",
+    "quickLinks": "Awọn Ọna Asopọ Yara",
+    "legal": "Ofin & Atilẹyin",
+    "copyright": "© 2026 SamGor · Haiwaidao Apps. Gbogbo ẹtọ wa ni ipamọ."
+  },
+  "apps": {
+    "ffmpegconver": {
+      "name": "Media Transcoder (FFmpeg)",
+      "tagline": "Oluyipada ohun ati fidio agbegbe gbogbo-ni-ọkan pẹlu FFmpeg CLI aṣa.",
+      "description": "Ti ffmpeg-kit-next ṣe agbara rẹ, ohun elo Android yii jẹ ki o yipada, funmorawon, fa ohun jade, ṣatunṣe iyara, darapọ awọn agekuru, ati ṣiṣe awọn aṣẹ FFmpeg aṣa patapata lori ẹrọ rẹ laisi intanẹẹti.",
+      "features": [
+        "Yipada laarin MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ati diẹ sii",
+        "Funmorawon fidio, atunṣe iyara, idapọ, ati dapọ orin abẹlẹ",
+        "Ipo laini aṣẹ FFmpeg aṣa ti a ṣe sinu pẹlu awọn awoṣe ti a le tun lo",
+        "100% iṣiṣẹ agbegbe lori ẹrọ — awọn faili media ko fi foonu rẹ silẹ rara",
+        "Itan iṣiṣẹ ati iṣakoso folda abajade ti o rọrun"
+      ],
+      "privacyNote": "Gbogbo iyipada fidio, ohun, ati aworan n ṣiṣẹ ni agbegbe nipasẹ awọn ile-ikawe FFmpeg. Sọfitiwia ominira; ko ni ibatan pẹlu iṣẹ akanṣe FFmpeg osise."
+    },
+    "netdoctor": {
+      "name": "NetDoctor",
+      "tagline": "Ohun elo ayẹwo nẹtiwọọki Android ọjọgbọn & yanju iṣoro.",
+      "description": "Ṣe iwadii Wi-Fi ati awọn iṣoro nẹtiwọọki alagbeka ni iṣẹju-aaya pẹlu ayẹwo aifọwọyi tẹ-kan, awọn shatti Ping akoko gidi, lafiwe DNS, Traceroute, ọlọjẹ ibudo TCP, awọn sọwedowo HTTP/TLS, ati wiwa ẹrọ LAN.",
+      "features": [
+        "Ayẹwo aṣiṣe nẹtiwọọki aifọwọyi pẹlu tẹ-kan",
+        "Ping akoko gidi ti o tẹsiwaju pẹlu awọn shatti idaduro ibaraenisepo",
+        "Lafiwe ipinnu DNS, Traceroute, ati ọlọjẹ ibudo TCP",
+        "Ayẹwo ijẹrisi HTTP/TLS ati akoko idahun",
+        "Itupalẹ ifihan Wi-Fi ati ọlọjẹ ẹrọ nẹtiwọọki agbegbe (LAN)"
+      ],
+      "privacyNote": "Awọn idanwo nẹtiwọọki ni iwọ nikan bẹrẹ ati pe wọn n ṣiṣẹ taara lati ẹrọ rẹ. Awọn igbasilẹ ayẹwo wa lori ẹrọ rẹ ayafi ti o ba gbejade tabi pin wọn pẹlu ọwọ."
+    },
+    "pdfcompressor": {
+      "name": "Olufunmorawon PDF & Ohun Elo",
+      "tagline": "Olufunmorawon PDF aladani, 100% lori ẹrọ ati olootu PDF pipe.",
+      "description": "Funmorawon PDF si iwọn faili ibi-afẹde tabi ni ipele, darapọ, pin, fa jade & ṣeto awọn oju-iwe, yi Aworan pada si PDF tabi PDF si Aworan, daabobo pẹlu ọrọ igbaniwọle, ṣii, ṣafikun aami-omi tabi awọn nọmba oju-iwe, ki o yọ metadata kuro — gbogbo rẹ laisi intanẹẹti.",
+      "features": [
+        "Funmorawon PDF ọlọgbọn pẹlu iwọn faili ibi-afẹde ati ipo ipele",
+        "Darapọ, pin, fa jade, tunto, ati pa awọn oju-iwe PDF rẹ",
+        "Aworan si PDF, PDF si Aworan, ati yiyọ awọn aworan ti a fi sii",
+        "Idaabobo ọrọ igbaniwọle, ṣiṣi, aami-omi, ati fifi awọn nọmba oju-iwe kun",
+        "Yọ metadata PDF kuro pẹlu 100% iṣiṣẹ agbegbe"
+      ],
+      "privacyNote": "Awọn PDF ati awọn aworan rẹ ni a ṣe ilana nikan lori ẹrọ Android rẹ ati pe a ko gbe wọn si olupin olùgbéejáde kankan."
+    },
+    "photocompressor": {
+      "name": "Olufunmorawon Fọto",
+      "tagline": "Funmorawon, yi iwọn pada, ki o yi awọn fọto pada laisi intanẹẹti ati laisi gbigbejade.",
+      "description": "Din iwọn faili fọto ku lakoko titọju didara wiwo, yi awọn iwọn pada, tabi yipada laarin awọn ọna kika JPEG, PNG, ati WebP patapata laisi intanẹẹti.",
+      "features": [
+        "Funmorawon fọto ẹyọkan ati ipele ni iyara pẹlu iṣakoso didara",
+        "Yi iwọn fọto pada nipasẹ awọn iwọn aṣa tabi ogorun",
+        "Yipada awọn ọna kika aworan laarin JPEG, PNG, ati WebP",
+        "Awotẹlẹ iwọn faili ṣaaju ati lẹhin",
+        "100% iṣiṣẹ laisi intanẹẹti pẹlu gbigbejade awọsanma odo"
+      ],
+      "privacyNote": "Awọn fọto ti a yan ni a funmorawon ati yi iwọn pada ni agbegbe lori ẹrọ rẹ. Awọn fọto atilẹba ko ni ifọwọkan ayafi ti o ba yan lati pa wọn rẹ."
+    },
+    "videocompressor": {
+      "name": "Olufunmorawon Fidio",
+      "tagline": "Din iwọn faili fidio ku ni agbegbe lakoko titọju awọn fidio rẹ ni ikọkọ.",
+      "description": "Funmorawon awọn fidio nla ni iyara lati fi aaye ipamọ pamọ tabi pin ni irọrun lori awọn aapù fifiranṣẹ. Ṣatunṣe ipinnu, bitrate, ati awọn tito tẹlẹ didara pẹlu fifi koodu yara lori ẹrọ.",
+      "features": [
+        "Tito tẹlẹ ati ipinnu aṣa & funmorawon bitrate",
+        "Ṣe iṣiro iwọn faili abajade ṣaaju funmorawon",
+        "Fifi koodu fidio agbegbe ti hardware ṣe yara",
+        "Ṣe atilẹyin MP4, MOV, MKV, ati awọn ọna kika fidio alagbeka ti o wọpọ",
+        "Tọju gbogbo awọn fidio ti ara ẹni rẹ lori ẹrọ rẹ nikan"
+      ],
+      "privacyNote": "Funmorawon fidio ni a ṣe patapata lori ẹrọ rẹ. Ko si awọn faili fidio tabi awọn aworan kekere ti a gbejade si awọn olupin olùgbéejáde."
+    },
+    "video2mp3": {
+      "name": "Fidio si MP3",
+      "tagline": "Fa ohun MP3 mimọ jade lati fidio eyikeyi ni ikọkọ lori ẹrọ rẹ.",
+      "description": "Yi awọn fidio pada si awọn faili ohun MP3 didara giga ni iṣẹju-aaya. Yan bitrate, ge awọn apakan ohun, ki o fi pamọ taara si ẹrọ rẹ pẹlu 100% iṣiṣẹ agbegbe.",
+      "features": [
+        "Yiyọ ohun fidio-si-MP3 ni iyara",
+        "Bitrate ohun ti a le ṣatunṣe ati awọn aṣayan didara",
+        "Ṣe atilẹyin MP4, MKV, AVI, MOV, ati awọn apoti fidio diẹ sii",
+        "Ni wiwo mimọ, fẹẹrẹfẹ pẹlu fifipamọ lẹsẹkẹsẹ",
+        "100% iṣiṣẹ agbegbe — ko nilo intanẹẹti fun iyipada"
+      ],
+      "privacyNote": "Yiyọ ohun n ṣiṣẹ patapata laisi intanẹẹti lori ẹrọ rẹ. Awọn faili fidio ati ohun rẹ ko fi foonu rẹ silẹ rara."
+    },
+    "screentranslator": {
+      "name": "Olutumọ Iboju",
+      "tagline": "Itumọ ọrọ lori iboju ni akoko gidi pẹlu awọn ẹrọ Offline, Cloud, ati AI.",
+      "description": "Tumọ ọrọ taara lori iboju rẹ ninu awọn ere, awọn apanilerin, awọn aapù, ati awọn oju-iwe wẹẹbu pẹlu bubble ti n leefofo. Yipada ni irọrun laarin 100% offline OCR/itumọ lori ẹrọ, Cloud APIs, ati awọn ẹrọ itumọ AI.",
+      "features": [
+        "Ibori ti n leefofo fun itumọ iboju akoko gidi lẹsẹkẹsẹ",
+        "Yiyan ẹrọ rọ: Offline lori ẹrọ, Cloud API, tabi AI",
+        "Idanimọ ọrọ OCR lori ẹrọ ti o peye kọja awọn iwe afọwọkọ pupọ",
+        "Yiyan agbegbe ati awọn ipo itumọ iboju kikun",
+        "Ṣiṣẹ lainidi kọja awọn aapù, awọn ere, ati awọn aṣawakiri"
+      ],
+      "privacyNote": "Yiya iboju waye nikan nigbati o ba bẹrẹ itumọ. Ni ipo Offline, OCR ati itumọ duro 100% lori ẹrọ; ti o ba yan awọn ẹrọ Cloud tabi AI, ọrọ ti a mọ nikan ni a firanṣẹ si olupese itumọ ti o yan."
+    },
+    "readalongvideo": {
+      "name": "ReadAlong Video",
+      "tagline": "Yi iṣẹ-ile Gẹẹsi & ọrọ pada si awọn fidio MP4 kika-pẹlu ti o ṣe afihan ọrọ.",
+      "description": "Ṣẹda ohun kika-pẹlu Gẹẹsi ti o wuni ati awọn fidio MP4 lati ọrọ eyikeyi tabi iṣẹ-ile, pẹlu afihan ọrọ-nipasẹ-ọrọ ati atunwi gbolohun-nipasẹ-gbolohun fun adaṣe ede to munadoko.",
+      "features": [
+        "Yi awọn ọrọ Gẹẹsi ati iṣẹ-ile pada si awọn fidio MP4 kika-pẹlu",
+        "Afihan ọrọ-nipasẹ-ọrọ ti a muuṣiṣẹpọ bi karaoke",
+        "Ipo atunwi gbolohun-nipasẹ-gbolohun fun adaṣe sọrọ",
+        "Iyara ọrọ ti a le ṣatunṣe, awọn idaduro, ati aṣa akọle ti o han gbangba",
+        "Gbe awọn fidio MP4 jade ni agbegbe fun pinpin irọrun ati ikẹkọ laisi intanẹẹti"
+      ],
+      "privacyNote": "Ọrọ ti a tẹ sii ati awọn fidio MP4 ti a ṣẹda ni a tọju ni agbegbe lori ẹrọ rẹ. Ko si ọrọ iṣẹ-ile tabi awọn fidio ti a gbejade ti awọn olupin olùgbéejáde n gba."
+    }
+  }
+}
