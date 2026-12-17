@@ -40,7 +40,8 @@
     "documents": "Documents & PDF",
     "network": "Network Tools",
     "productivity": "Productivity",
-    "education": "Education"
+    "education": "Education",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Back to All Apps",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "All-in-one local audio & video transcoder with custom FFmpeg CLI.",
-      "description": "Powered by ffmpeg-kit-next, this versatile Android utility lets you convert, compress, extract audio, adjust speed, merge clips, and run custom FFmpeg commands completely offline on your device.",
+      "name": "Media Transcoder (Uses FFmpeg)",
+      "tagline": "Convert, compress and merge videos, extract audio and run FFmpeg commands.",
+      "description": "Bring everyday video and audio tasks into one toolkit. Choose a file on your device, set its output format, resolution and bitrate, and follow progress and processing history.\n\n• Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video compression: Reduce size while retaining quality\n• Video to audio: MP3, AAC, FLAC, WAV\n• Merge videos: Combine multiple videos into one file\n• Speed adjustment: Change speed from 0.25x to 4.0x\n• Audio to video: Create a video from audio and cover art\n• Replace background music: Replace or mix a video audio track\n\nUse the essential tools for free. Pro Lifetime unlocks advanced workflows and removes ads. Earn points by fully watching rewarded ads. Accumulate 30 points to redeem one hour of command-line access.\n\nPrivacy policy\nThis app processes media files selected by you locally on your device and does not upload media content to the developer’s servers. The app includes Google Mobile Ads; advertising data processing is subject to Google’s policies and your consent choices. See the online policy for the full statement, data practices, and contact details.\n\nTrademark and non-affiliation notice\nThis independently developed app is not an official FFmpeg product and is not endorsed or sponsored by its maintainers. FFmpeg is a trademark of Fabrice Bellard. Other trademarks belong to their respective owners.",
       "features": [
-        "Convert between MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV and more",
-        "Video compression, speed adjustment, merging, and background music mixing",
-        "Built-in custom FFmpeg command-line mode with reusable templates",
-        "100% local on-device processing — media files never leave your phone",
-        "Processing history and flexible output folder management"
+        "Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video compression: Reduce size while retaining quality",
+        "Video to audio: MP3, AAC, FLAC, WAV",
+        "Merge videos: Combine multiple videos into one file",
+        "Speed adjustment: Change speed from 0.25x to 4.0x",
+        "Audio to video: Create a video from audio and cover art",
+        "Replace background music: Replace or mix a video audio track"
       ],
       "privacyNote": "All video, audio, and image transcoding runs locally via FFmpeg dynamic libraries. Independent software; not affiliated with the official FFmpeg project."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Professional Android network diagnostics & troubleshooting toolkit.",
-      "description": "Diagnose Wi-Fi and mobile network issues in seconds with one-tap layered auto-diagnosis, real-time continuous Ping charts, DNS lookup comparison, Traceroute, TCP port scanning, HTTP/TLS checks, and LAN device discovery.",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "One-tap layered automatic network fault diagnosis",
-        "Real-time continuous Ping with interactive latency charts",
-        "DNS resolution comparison, Traceroute, and TCP port scanner",
-        "HTTP/TLS certificate inspection and response timing",
-        "Wi-Fi signal analysis and local area network (LAN) device scanner"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "Network tests are initiated only by you and run directly from your device. Diagnostic logs stay on your device unless you manually export or share them."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Private, 100% on-device PDF compressor and complete PDF editor.",
-      "description": "Compress PDFs to a target file size or in batches, merge, split, extract & organize pages, convert Image to PDF or PDF to Image, protect, unlock, add watermarks or page numbers, and strip metadata — all offline.",
+      "name": "PDF Compressor & PDF Tools",
+      "tagline": "Reduce PDF file size while keeping text sharp",
+      "description": "PDF Compressor & PDF Tools\nReduce PDF file size while keeping text sharp\n\nYour PDF files are processed locally on your device and are never uploaded to our servers.\n\n• Compress PDF — Shrink PDF size smartly\n• Batch Compress — Compress multiple PDFs in sequence\n• Merge PDF — Combine multiple PDFs\n• Split PDF — Split by page ranges\n• Extract Pages — Pick pages into a new PDF\n• Organize — Reorder, rotate, duplicate\n• Image → PDF — Convert photos to PDF\n• PDF → Image — Export pages as JPG or PNG\n• Extract Images — Save embedded photos from PDF\n• Protect — Encrypt PDF with password\n• Unlock — Remove known password\n• Watermark — Add text or image stamp\n• Page Numbers — Number every page neatly\n• Remove Metadata — Inspect & strip PDF tags\n\nYour documents stay on your device. All PDF and image tools work offline.",
       "features": [
-        "Smart PDF compression with target file size and batch mode",
-        "Merge, split, extract, reorder, and delete PDF pages",
-        "Image to PDF, PDF to Image, and embedded image extraction",
-        "Password protect, unlock, watermark, and add page numbers",
-        "Remove sensitive PDF metadata with 100% local processing"
+        "Compress PDF — Shrink PDF size smartly",
+        "Batch Compress — Compress multiple PDFs in sequence",
+        "Merge PDF — Combine multiple PDFs",
+        "Split PDF — Split by page ranges",
+        "Extract Pages — Pick pages into a new PDF",
+        "Organize — Reorder, rotate, duplicate",
+        "Image → PDF — Convert photos to PDF",
+        "PDF → Image — Export pages as JPG or PNG"
       ],
       "privacyNote": "Your PDFs and images are processed exclusively on your Android device and are never uploaded to any developer server."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Compress, resize, and convert photos offline with zero uploads.",
-      "description": "Reduce photo file sizes while preserving visual quality, resize dimensions, or convert between JPEG, PNG, and WebP formats completely offline so your personal photos never leave your device.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "Fast single and batch photo compression with quality control",
-        "Resize photos by custom dimensions or percentage",
-        "Convert image formats between JPEG, PNG, and WebP",
-        "Before-and-after file size preview",
-        "100% offline processing with zero cloud uploads"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "Selected photos are compressed and resized locally on your device. Original photos remain untouched unless you choose to delete them."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Shrink video file sizes locally while keeping your videos private.",
-      "description": "Quickly compress large videos to save storage space or share easily on messaging apps. Adjust resolution, bitrate, and quality presets with fast on-device encoding.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Preset and custom resolution & bitrate compression",
         "Estimate output file size before compressing",
@@ -162,9 +167,9 @@
       "privacyNote": "Video compression is performed entirely on your device. No video files or thumbnails are uploaded to developer servers."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Extract crisp MP3 audio from any video privately on your device.",
-      "description": "Turn videos into high-quality MP3 audio files in seconds. Choose bitrate, trim audio segments, and save directly to your device with 100% local processing.",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "Fast video-to-MP3 audio extraction",
         "Customizable audio bitrate and quality options",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Audio extraction runs completely offline on your device. Your video and audio files never leave your phone."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Real-time on-screen text translation with Offline, Cloud, and AI engines.",
-      "description": "Translate text directly on your screen in games, comics, apps, and web pages with a floating bubble. Switch flexibly between 100% offline on-device OCR/translation, Cloud APIs, and AI translation engines.",
-      "features": [
-        "Floating overlay for instant real-time screen translation",
-        "Flexible engine choice: Offline on-device, Cloud API, or AI",
-        "Accurate on-device OCR text recognition across multiple scripts",
-        "Area selection and full-screen translation modes",
-        "Works seamlessly across apps, games, and browsers"
-      ],
-      "privacyNote": "Screen capture occurs only when you actively trigger translation. In Offline mode, OCR and translation stay 100% on-device; if you choose Cloud or AI engines, only the recognized text is sent to your chosen translation provider."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Turn English homework & text into word-highlighted read-along MP4 videos.",
-      "description": "Create engaging English read-along audio and MP4 videos from any text or homework assignment, complete with word-by-word highlighting and sentence-by-sentence repetition for effective language practice.",
-      "features": [
-        "Convert English passages and homework into read-along MP4 videos",
-        "Synchronized word-by-word karaoke-style highlighting",
-        "Sentence-by-sentence repeat mode for shadowing practice",
-        "Customizable speech rate, pauses, and clear subtitle styling",
-        "Export MP4 videos locally for easy sharing and offline study"
-      ],
-      "privacyNote": "Text input and generated MP4 videos are stored locally on your device. No homework text or exported videos are collected by developer servers."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

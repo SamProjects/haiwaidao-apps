@@ -40,7 +40,8 @@
     "documents": "Tài liệu & PDF",
     "network": "Công cụ Mạng",
     "productivity": "Năng suất",
-    "education": "Giáo dục"
+    "education": "Giáo dục",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Quay lại Tất cả Ứng dụng",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Trình chuyển mã Media (FFmpeg)",
-      "tagline": "Trình chuyển mã âm thanh & video cục bộ tất cả trong một kèm FFmpeg CLI tùy chỉnh.",
-      "description": "Được vận hành bởi ffmpeg-kit-next, tiện ích Android đa năng này cho phép bạn chuyển đổi, nén, trích xuất âm thanh, điều chỉnh tốc độ, ghép clip và chạy lệnh FFmpeg tùy chỉnh hoàn toàn ngoại tuyến trên thiết bị.",
+      "name": "Đổi video & âm thanh FFmpeg",
+      "tagline": "Đổi định dạng, nén, ghép video, trích xuất âm thanh và dùng lệnh FFmpeg.",
+      "description": "Gộp các tác vụ video và âm thanh hằng ngày vào một công cụ. Chọn tệp, đặt định dạng, độ phân giải và tốc độ bit, rồi xem tiến trình và lịch sử.\n\n• Chuyển đổi video: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Nén video: Giảm dung lượng mà vẫn giữ chất lượng\n• Video sang âm thanh: MP3, AAC, FLAC, WAV\n• Ghép video: Kết hợp nhiều video thành một tệp\n• Điều chỉnh tốc độ: Thay đổi tốc độ từ 0,25x đến 4,0x\n• Âm thanh sang video: Tạo video từ âm thanh và ảnh bìa\n• Thay nhạc nền: Thay thế hoặc trộn bản âm thanh của video\n\nSử dụng miễn phí các công cụ thiết yếu. Pro vĩnh viễn mở khóa quy trình nâng cao và loại bỏ quảng cáo. Xem hết quảng cáo có thưởng để nhận điểm. Tích lũy 30 điểm để đổi lấy 1 giờ sử dụng chế độ dòng lệnh.\n\nChính sách quyền riêng tư\nỨng dụng này xử lý cục bộ trên thiết bị các tệp phương tiện do bạn chọn và không tải nội dung phương tiện lên máy chủ của nhà phát triển. Ứng dụng có tích hợp Google Mobile Ads; việc xử lý dữ liệu quảng cáo tuân theo chính sách của Google và lựa chọn đồng ý của bạn. Vui lòng xem chính sách quyền riêng tư trực tuyến để biết đầy đủ chi tiết.\n\nThông báo về nhãn hiệu và việc không liên kết\nỨng dụng được phát triển độc lập này không phải là sản phẩm chính thức của FFmpeg và không được những người duy trì FFmpeg xác nhận hoặc tài trợ. FFmpeg là nhãn hiệu của Fabrice Bellard. Các nhãn hiệu khác thuộc về chủ sở hữu tương ứng.",
       "features": [
-        "Chuyển đổi giữa MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV và nhiều định dạng khác",
-        "Nén video, điều chỉnh tốc độ, ghép nối và trộn nhạc nền",
-        "Chế độ dòng lệnh FFmpeg tùy chỉnh tích hợp sẵn các mẫu tái sử dụng",
-        "Xử lý 100% cục bộ trên thiết bị — tệp phương tiện không bao giờ rời khỏi điện thoại",
-        "Lịch sử xử lý và quản lý thư mục đầu ra linh hoạt"
+        "Chuyển đổi video: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Nén video: Giảm dung lượng mà vẫn giữ chất lượng",
+        "Video sang âm thanh: MP3, AAC, FLAC, WAV",
+        "Ghép video: Kết hợp nhiều video thành một tệp",
+        "Điều chỉnh tốc độ: Thay đổi tốc độ từ 0,25x đến 4,0x",
+        "Âm thanh sang video: Tạo video từ âm thanh và ảnh bìa",
+        "Thay nhạc nền: Thay thế hoặc trộn bản âm thanh của video"
       ],
       "privacyNote": "Mọi thao tác chuyển mã video, âm thanh và hình ảnh đều chạy cục bộ thông qua thư viện động FFmpeg. Phần mềm độc lập; không liên kết với dự án FFmpeg chính thức."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Bộ công cụ chẩn đoán & khắc phục sự cố mạng Android chuyên nghiệp.",
-      "description": "Chẩn đoán sự cố Wi-Fi và mạng di động chỉ trong vài giây với tự chẩn đoán phân tầng một chạm, biểu đồ Ping liên tục theo thời gian thực, so sánh DNS, Traceroute, quét cổng TCP, kiểm tra HTTP/TLS và phát hiện thiết bị LAN.",
+      "tagline": "Chẩn đoán một chạm · Bộ công cụ mạng",
+      "description": "Chẩn đoán một chạm\nTự động kiểm tra liên kết vật lý, chất lượng Wi‑Fi, cổng mạng, DNS, IPv4/IPv6, bắt tay TCP và kết nối HTTPS.\n\nBộ công cụ mạng\n• Kiểm tra Ping · DNS Tra cứu · Traceroute · Giám sát tuyến liên tục (MTR)\n• Cổng Quét · HTTPS / TLS · DNS mã hóa: DoH / DoT · Đường truyền MTU Khám phá\n• Bộ phân tích kênh Wi‑Fi · LAN Khám phá · Kiểm tra tốc độ\n\nKiểm tra các điểm truy cập lân cận và mức sử dụng kênh. Kết quả quét phụ thuộc quyền và giới hạn quét của Android.\n\nLịch sử và nhật ký · Preset mục tiêu chẩn đoán · Che giấu thông tin riêng tư",
       "features": [
-        "Tự động chẩn đoán lỗi mạng phân tầng chỉ với một chạm",
-        "Ping liên tục theo thời gian thực kèm biểu đồ độ trễ tương tác",
-        "So sánh phân giải DNS, Traceroute và trình quét cổng TCP",
-        "Kiểm tra chứng chỉ HTTP/TLS và thời gian phản hồi",
-        "Phân tích tín hiệu Wi-Fi và quét thiết bị mạng cục bộ (LAN)"
+        "Kiểm tra Ping · DNS Tra cứu · Traceroute · Giám sát tuyến liên tục (MTR)",
+        "Cổng Quét · HTTPS / TLS · DNS mã hóa: DoH / DoT · Đường truyền MTU Khám phá",
+        "Bộ phân tích kênh Wi‑Fi · LAN Khám phá · Kiểm tra tốc độ"
       ],
       "privacyNote": "Các bài kiểm tra mạng chỉ do bạn chủ động khởi chạy và thực thi trực tiếp từ thiết bị. Nhật ký chẩn đoán luôn nằm trên thiết bị trừ khi bạn tự xuất hoặc chia sẻ."
     },
     "pdfcompressor": {
-      "name": "Trình nén & Bộ công cụ PDF",
-      "tagline": "Trình nén PDF riêng tư 100% trên thiết bị và trình chỉnh sửa PDF toàn diện.",
-      "description": "Nén PDF theo dung lượng mục tiêu hoặc hàng loạt, ghép, tách, trích xuất & sắp xếp trang, chuyển Ảnh sang PDF hoặc PDF sang Ảnh, đặt mật khẩu, mở khóa, thêm hình mờ hoặc số trang và xóa siêu dữ liệu — tất cả đều ngoại tuyến.",
+      "name": "Nén PDF & Công cụ PDF",
+      "tagline": "Giảm dung lượng tệp PDF mà vẫn giữ chữ sắc nét",
+      "description": "Nén PDF & Công cụ PDF\nGiảm dung lượng tệp PDF mà vẫn giữ chữ sắc nét\n\nTệp PDF của bạn được xử lý hoàn toàn cục bộ trên thiết bị và không bao giờ được tải lên máy chủ của chúng tôi.\n\n• Nén PDF — Giảm dung lượng PDF thông minh\n• Nén hàng loạt — Nén nhiều tệp PDF lần lượt\n• Gộp PDF — Kết hợp nhiều PDF thành một\n• Tách PDF — Tách theo khoảng trang\n• Trích xuất trang — Chọn trang tạo tệp PDF mới\n• Sắp xếp trang — Đổi thứ tự, xoay, nhân bản\n• Ảnh → PDF — Chuyển ảnh thành tài liệu PDF\n• PDF → Ảnh — Xuất trang thành JPG hoặc PNG\n• Trích xuất ảnh — Lưu ảnh nhúng bên trong PDF\n• Bảo vệ PDF — Mã hóa PDF bằng mật khẩu\n• Mở khóa PDF — Gỡ mật khẩu đã biết\n• Đóng dấu — Thêm dấu chìm chữ hoặc ảnh\n• Đánh số trang — Đánh số gọn gàng từng trang\n• Xóa siêu dữ liệu — Xem và xóa thẻ thông tin PDF\n\nTài liệu luôn ở lại trên thiết bị của bạn. Mọi công cụ PDF và ảnh đều hoạt động ngoại tuyến.",
       "features": [
-        "Nén PDF thông minh theo dung lượng mục tiêu và chế độ hàng loạt",
-        "Ghép, tách, trích xuất, sắp xếp lại và xóa trang PDF",
-        "Ảnh sang PDF, PDF sang Ảnh và trích xuất ảnh nhúng",
-        "Bảo vệ bằng mật khẩu, mở khóa, hình mờ và đánh số trang",
-        "Xóa siêu dữ liệu PDF nhạy cảm với 100% xử lý cục bộ"
+        "Nén PDF — Giảm dung lượng PDF thông minh",
+        "Nén hàng loạt — Nén nhiều tệp PDF lần lượt",
+        "Gộp PDF — Kết hợp nhiều PDF thành một",
+        "Tách PDF — Tách theo khoảng trang",
+        "Trích xuất trang — Chọn trang tạo tệp PDF mới",
+        "Sắp xếp trang — Đổi thứ tự, xoay, nhân bản",
+        "Ảnh → PDF — Chuyển ảnh thành tài liệu PDF",
+        "PDF → Ảnh — Xuất trang thành JPG hoặc PNG"
       ],
       "privacyNote": "Tệp PDF và hình ảnh của bạn được xử lý độc quyền trên thiết bị Android và không bao giờ được tải lên bất kỳ máy chủ nhà phát triển nào."
     },
     "photocompressor": {
-      "name": "Trình nén Ảnh",
-      "tagline": "Nén, đổi kích thước và chuyển đổi ảnh ngoại tuyến, không tải lên.",
-      "description": "Giảm dung lượng tệp ảnh mà vẫn giữ chất lượng hình ảnh, thay đổi kích thước hoặc chuyển đổi giữa định dạng JPEG, PNG và WebP hoàn toàn ngoại tuyến để ảnh cá nhân của bạn không bao giờ rời khỏi thiết bị.",
+      "name": "Nén ảnh & Giảm kích thước",
+      "tagline": "Nén, đổi kích thước và chuyển định dạng ảnh để tiết kiệm dung lượng.",
+      "description": "Lưu và chia sẻ ảnh dễ dàng hơn với Nén ảnh & Giảm kích thước.\n\n• Điều chỉnh chất lượng nén.\n• Chọn kích thước tệp mục tiêu theo KB hoặc MB.\n• Đổi kích thước theo số đo hoặc tỷ lệ phần trăm.\n• Xử lý nhiều ảnh đã chọn.\n• Chuyển sang JPEG, PNG, WebP và các định dạng khả dụng khác.\n• Xem trước kết quả và lịch sử nén.\n\nẢnh được xử lý trên thiết bị. Dành cho ảnh tĩnh; định dạng nâng cao tùy thuộc phiên bản Android và thiết bị. Kích thước mục tiêu có thể làm giảm độ phân giải. Kết quả tùy ảnh và cài đặt.\n\nCó quảng cáo, phân tích sử dụng và báo cáo sự cố. Không cần tài khoản.\n\nLiên hệ: anheiyouxia@gmail.com",
       "features": [
-        "Nén ảnh đơn lẻ và hàng loạt nhanh chóng với tùy chỉnh chất lượng",
-        "Thay đổi kích thước ảnh theo kích thước tùy chỉnh hoặc phần trăm",
-        "Chuyển đổi định dạng ảnh giữa JPEG, PNG và WebP",
-        "Xem trước dung lượng tệp trước và sau khi nén",
-        "Xử lý 100% ngoại tuyến, không tải lên đám mây"
+        "Điều chỉnh chất lượng nén.",
+        "Chọn kích thước tệp mục tiêu theo KB hoặc MB.",
+        "Đổi kích thước theo số đo hoặc tỷ lệ phần trăm.",
+        "Xử lý nhiều ảnh đã chọn.",
+        "Chuyển sang JPEG, PNG, WebP và các định dạng khả dụng khác.",
+        "Xem trước kết quả và lịch sử nén."
       ],
       "privacyNote": "Ảnh đã chọn được nén và thay đổi kích thước cục bộ trên thiết bị. Ảnh gốc vẫn nguyên vẹn trừ khi bạn chọn xóa chúng."
     },
     "videocompressor": {
-      "name": "Trình nén Video",
-      "tagline": "Giảm dung lượng tệp video cục bộ mà vẫn giữ trọn quyền riêng tư.",
-      "description": "Nén nhanh các video dung lượng lớn để tiết kiệm bộ nhớ hoặc dễ dàng chia sẻ qua ứng dụng nhắn tin. Điều chỉnh độ phân giải, tốc độ bit và cấu hình chất lượng với mã hóa nhanh ngay trên thiết bị.",
+      "name": "Trình nén video",
+      "tagline": "Nén video trên thiết bị, chỉnh dung lượng và độ phân giải rồi chia sẻ dễ dàng.",
+      "description": "Trình nén video giúp bạn giảm dung lượng tệp video ngay trên thiết bị Android. Việc phân tích và chuyển đổi được thực hiện trên thiết bị, vì vậy video bạn chọn không được tải lên máy chủ của nhà phát triển. Ở chế độ Nhanh, bạn có thể chọn Chất lượng cao, Cân bằng hoặc Dung lượng nhỏ với độ phân giải Gốc, 1080P, 720P hoặc 480P. Đặt dung lượng mục tiêu để xem kích thước đầu ra ước tính, mức giảm dự kiến và gợi ý về chất lượng. Sử dụng thiết lập sẵn cho WhatsApp, Discord, Gmail hoặc Outlook, Instagram, TikTok, X và WeChat. Cắt phần đầu hoặc cuối video, thay đổi tốc độ phát hoặc trích xuất âm thanh AAC thành tệp M4A. Bạn có thể giữ âm thanh gốc, mã hóa lại thành AAC hoặc xóa âm thanh. Tính năng nén hàng loạt cho phép chọn nhiều video và áp dụng cùng một thiết lập. Cài đặt nâng cao cho phép điều chỉnh tốc độ khung hình, bitrate video và âm thanh, cũng như chọn H.264 hoặc H.265/HEVC khi thiết bị hỗ trợ. Tác vụ có thể tiếp tục chạy nền với tiến trình, hủy, dọn dẹp an toàn, phát, chia sẻ và lịch sử lưu trên thiết bị. Bản miễn phí vẫn có các chức năng nén chính và có thể hiển thị quảng cáo. Video Compressor Pro là gói mua một lần, không đăng ký định kỳ, giúp tắt quảng cáo và mở khóa các điều khiển nâng cao. Bản thân việc xử lý video không cần kết nối internet. Xem chính sách quyền riêng tư để biết thêm về quảng cáo, phân tích, báo cáo lỗi và thanh toán Google Play.",
       "features": [
         "Nén theo cấu hình sẵn hoặc tùy chỉnh độ phân giải & tốc độ bit",
         "Ước tính dung lượng tệp đầu ra trước khi nén",
@@ -162,43 +167,21 @@
       "privacyNote": "Quá trình nén video được thực hiện hoàn toàn trên thiết bị. Không có tệp video hay ảnh thu nhỏ nào được tải lên máy chủ nhà phát triển."
     },
     "video2mp3": {
-      "name": "Video sang MP3",
-      "tagline": "Trích xuất âm thanh MP3 sắc nét từ mọi video một cách riêng tư trên thiết bị.",
-      "description": "Chuyển video thành tệp âm thanh MP3 chất lượng cao chỉ trong vài giây. Chọn tốc độ bit, cắt đoạn âm thanh và lưu trực tiếp vào thiết bị với 100% xử lý cục bộ.",
+      "name": "Video sang MP3 · Tách âm thanh",
+      "tagline": "Tách âm thanh video, cắt gọn, chỉnh âm lượng rồi lưu hoặc chia sẻ.",
+      "description": "Trích nhạc, lời nói hoặc âm thanh khác từ video trên thiết bị và lưu thành tệp riêng. Chọn video rồi xuất thành MP3, M4A, WAV, FLAC, OGG, OPUS hoặc MKA. Quá trình chuyển đổi diễn ra trên thiết bị; bạn không cần tải video lên để chuyển đổi.\n\n• Giữ âm thanh gốc: khi được hỗ trợ, ứng dụng sao chép trực tiếp track âm thanh, không mã hóa lại. Dữ liệu của track được giữ nguyên và định dạng tệp đầu ra được chọn theo kiểu mã hóa của nguồn.\n• Tùy chỉnh khi mã hóa lại: chọn bitrate, chẳng hạn 32, 48, 64 hoặc 96 kbps, tần số lấy mẫu và âm thanh mono hoặc stereo.\n• Đặt thời điểm bắt đầu và kết thúc để lấy đoạn cần dùng. Việc chỉnh âm lượng và thêm hiệu ứng tăng dần ở đầu/giảm dần ở cuối được áp dụng khi mã hóa lại.\n• Lưu tệp trên thiết bị, chia sẻ khi cần và xem lịch sử chuyển đổi.\n\nCách dùng: chọn video → thiết lập tùy chọn → lưu hoặc chia sẻ. Giao diện ứng dụng hỗ trợ nhiều ngôn ngữ, giúp bạn thao tác thuận tiện hơn.",
       "features": [
-        "Trích xuất âm thanh từ video sang MP3 cực nhanh",
-        "Tùy chỉnh tốc độ bit và chất lượng âm thanh",
-        "Hỗ trợ MP4, MKV, AVI, MOV và nhiều định dạng video khác",
-        "Giao diện gọn nhẹ, lưu tệp tức thì",
-        "100% xử lý cục bộ — không cần kết nối Internet"
+        "Tùy chỉnh khi mã hóa lại: chọn bitrate, chẳng hạn 32, 48, 64 hoặc 96 kbps, tần số lấy mẫu và âm thanh mono hoặc stereo.",
+        "Lưu tệp trên thiết bị, chia sẻ khi cần và xem lịch sử chuyển đổi."
       ],
       "privacyNote": "Quá trình trích xuất âm thanh chạy hoàn toàn ngoại tuyến trên thiết bị. Tệp video và âm thanh của bạn không bao giờ rời khỏi điện thoại."
     },
-    "screentranslator": {
-      "name": "Dịch Màn hình",
-      "tagline": "Dịch văn bản trên màn hình theo thời gian thực với công cụ Ngoại tuyến, Đám mây và AI.",
-      "description": "Dịch trực tiếp văn bản trên màn hình trong trò chơi, truyện tranh, ứng dụng và trang web bằng bong bóng nổi. Chuyển đổi linh hoạt giữa OCR/dịch 100% ngoại tuyến trên thiết bị, Cloud API và công cụ dịch AI.",
-      "features": [
-        "Lớp phủ nổi giúp dịch màn hình tức thì theo thời gian thực",
-        "Lựa chọn công cụ linh hoạt: Ngoại tuyến trên thiết bị, Cloud API hoặc AI",
-        "Nhận dạng văn bản OCR cục bộ chính xác cho nhiều hệ chữ viết",
-        "Chế độ chọn vùng và dịch toàn màn hình",
-        "Hoạt động mượt mà trên ứng dụng, trò chơi và trình duyệt"
-      ],
-      "privacyNote": "Ảnh chụp màn hình chỉ được thực hiện khi bạn chủ động kích hoạt dịch. Ở chế độ Ngoại tuyến, OCR và dịch 100% nằm trên thiết bị; nếu bạn chọn công cụ Đám mây hoặc AI, chỉ văn bản nhận dạng được mới gửi tới nhà cung cấp bạn chọn."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Biến bài tập & đoạn văn tiếng Anh thành video MP4 đọc theo có tô sáng từng từ.",
-      "description": "Tạo âm thanh và video MP4 luyện đọc tiếng Anh sinh động từ bất kỳ văn bản hoặc bài tập nào, kèm tô sáng từng từ và lặp lại từng câu giúp luyện ngoại ngữ hiệu quả.",
-      "features": [
-        "Chuyển đoạn văn và bài tập tiếng Anh thành video MP4 đọc theo",
-        "Tô sáng từng từ đồng bộ theo phong cách karaoke",
-        "Chế độ lặp lại từng câu cho bài tập shadowing",
-        "Tùy chỉnh tốc độ đọc, khoảng nghỉ và kiểu phụ đề rõ nét",
-        "Xuất video MP4 cục bộ để dễ dàng chia sẻ và học ngoại tuyến"
-      ],
-      "privacyNote": "Văn bản nhập vào và video MP4 tạo ra được lưu cục bộ trên thiết bị của bạn. Máy chủ nhà phát triển không thu thập bất kỳ văn bản hay video xuất nào."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

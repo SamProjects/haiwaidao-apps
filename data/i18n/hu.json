@@ -40,7 +40,8 @@
     "documents": "Dokumentumok és PDF",
     "network": "Hálózati eszközök",
     "productivity": "Hatékonyság",
-    "education": "Oktatás"
+    "education": "Oktatás",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Vissza az összes alkalmazáshoz",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Minden az egyben helyi hang- és videókonvertáló egyéni FFmpeg CLI-vel.",
-      "description": "Az ffmpeg-kit-next alapjaira épülő sokoldalú Android segédprogram lehetővé teszi a konvertálást, tömörítést, hangkinyerést, sebességállítást, klipek egyesítését és egyéni FFmpeg parancsok futtatását teljesen offline az eszközén.",
+      "name": "Médiakonvertáló FFmpeg",
+      "tagline": "Videók átalakítása, tömörítése és egyesítése, hang kinyerése, FFmpeg-parancsok.",
+      "description": "A mindennapi videó- és hangfeladatok egyetlen eszközben. Válassz fájlt, állítsd be a formátumot, felbontást és bitrátát, majd kövesd a folyamatot és az előzményeket.\n\n• Videokonvertálás: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Videotömörítés: Méretcsökkentés a minőség megőrzésével\n• Videóból hang: MP3, AAC, FLAC, WAV\n• Videók egyesítése: Több videó egyesítése egyetlen fájlba\n• Sebesség módosítása: Sebesség módosítása 0,25x és 4,0x között\n• Hangból videó: Videó készítése hangból és borítóképből\n• Háttérzene cseréje: A videó hangsávjának cseréje vagy keverése\n\nHasználd ingyen az alapvető eszközöket. Az örökös Pro speciális munkafolyamatokat nyit meg, és eltávolítja a hirdetéseket. Nézz végig egy jutalmazott hirdetést, és szerezz pontokat. Gyűjts össze 30 pontot, és váltsd be 1 óra parancssori módra.\n\nAdatvédelmi szabályzat\nEz az alkalmazás az Ön által kiválasztott médiafájlokat helyben, az eszközén dolgozza fel, és a médiatartalmat nem tölti fel a fejlesztő szervereire. Az alkalmazás Google Mobile Ads szolgáltatást tartalmaz; a hirdetési adatok kezelése a Google irányelvei és az Ön hozzájárulási beállításai szerint történik. A részletekért tekintse meg az online adatvédelmi szabályzatot.\n\nVédjegy- és függetlenségi nyilatkozat\nEz a függetlenül fejlesztett alkalmazás nem hivatalos FFmpeg-termék, és annak karbantartói nem támogatják vagy szponzorálják. Az FFmpeg Fabrice Bellard védjegye. A többi védjegy a megfelelő tulajdonosoké.",
       "features": [
-        "Konvertálás MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV és más formátumok között",
-        "Videótömörítés, sebességállítás, egyesítés és háttérzene keverése",
-        "Beépített egyéni FFmpeg parancssori mód újrafelhasználható sablonokkal",
-        "100%-ban helyi feldolgozás — a médiafájlok soha nem hagyják el a telefonját",
-        "Feldolgozási előzmények és rugalmas kimeneti mappakezelés"
+        "Videokonvertálás: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Videotömörítés: Méretcsökkentés a minőség megőrzésével",
+        "Videóból hang: MP3, AAC, FLAC, WAV",
+        "Videók egyesítése: Több videó egyesítése egyetlen fájlba",
+        "Sebesség módosítása: Sebesség módosítása 0,25x és 4,0x között",
+        "Hangból videó: Videó készítése hangból és borítóképből",
+        "Háttérzene cseréje: A videó hangsávjának cseréje vagy keverése"
       ],
       "privacyNote": "Minden videó-, hang- és képátalakítás helyben, dinamikus FFmpeg könyvtárakon keresztül történik. Független szoftver; nem áll kapcsolatban a hivatalos FFmpeg projekttel."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Professzionális Android hálózatdiagnosztikai és hibaelhárító eszközkészlet.",
-      "description": "Diagnosztizálja a Wi-Fi és mobilhálózati problémákat másodpercek alatt egyérintéses rétegzett öndiagnosztikával, valós idejű folyamatos Ping grafikonokkal, DNS-összehasonlítással, Traceroute-tal, TCP-portszkenneléssel, HTTP/TLS-ellenőrzéssel és LAN-eszközfelderítéssel.",
+      "tagline": "Egykattintásos diagnosztika · Hálózati eszköztár",
+      "description": "Egykattintásos diagnosztika\nAutomatikusan ellenőrzi a fizikai kapcsolatot, a Wi-Fi minőségét, az átjárót, a DNS-t, az IPv4/IPv6-kapcsolatot, a TCP-kézfogást és a HTTPS-kapcsolatot.\n\nHálózati eszköztár\n• Pingteszt · DNS-lekérdezés · Útvonalkövetés · Folyamatos útvonalfigyelés (MTR)\n• Portvizsgálat · HTTPS / TLS · Titkosított DNS: DoH / DoT · Útvonal MTU-jának felderítése\n• Wi-Fi-csatornaelemző · LAN-felderítés · Sebességteszt\n\nA közeli hozzáférési pontok és a csatornahasználat vizsgálata. Az eredmények az engedélyektől és az Android vizsgálati korlátaitól függenek.\n\nElőzmények és naplók · Előre beállított diagnosztikai célpontok · Adatok maszkolása",
       "features": [
-        "Egyérintéses rétegzett automatikus hálózati hibadiagnosztika",
-        "Valós idejű folyamatos Ping interaktív késleltetési grafikonokkal",
-        "DNS-feloldás összehasonlítása, Traceroute és TCP-portszkenner",
-        "HTTP/TLS-tanúsítványvizsgálat és válaszidő-mérés",
-        "Wi-Fi jelerősség-elemzés és helyi hálózati (LAN) eszközszkenner"
+        "Pingteszt · DNS-lekérdezés · Útvonalkövetés · Folyamatos útvonalfigyelés (MTR)",
+        "Portvizsgálat · HTTPS / TLS · Titkosított DNS: DoH / DoT · Útvonal MTU-jának felderítése",
+        "Wi-Fi-csatornaelemző · LAN-felderítés · Sebességteszt"
       ],
       "privacyNote": "A hálózati teszteket kizárólag Ön indítja, és közvetlenül az eszközéről futnak. A diagnosztikai naplók az eszközén maradnak, hacsak manuálisan nem exportálja vagy osztja meg őket."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privát, 100%-ban eszközön futó PDF-tömörítő és teljes körű PDF-szerkesztő.",
-      "description": "Tömörítsen PDF-eket célméretre vagy kötegelve, egyesítsen, osszon szét, nyerjen ki és rendezzen oldalakat, konvertáljon képet PDF-be vagy PDF-et képpé, védjen jelszóval, oldjon fel, adjon hozzá vízjelet vagy oldalszámot, és távolítsa el a metaadatokat — teljesen offline.",
+      "name": "PDF Tömörítő és PDF Eszközök",
+      "tagline": "Csökkentse a PDF fájlméretét a szöveg élességének megőrzésével",
+      "description": "PDF Tömörítő és PDF Eszközök\nCsökkentse a PDF fájlméretét a szöveg élességének megőrzésével\n\nA PDF-fájlok feldolgozása kizárólag helyben, az Ön eszközén történik, és soha nem töltődnek fel szerverekre.\n\n• PDF tömörítése — Intelligens méretcsökkentés\n• Kötegelt tömörítés — Több PDF egymás utáni tömörítése\n• PDF egyesítése — Több PDF összefűzése egybe\n• PDF felosztása — Felosztás oldaltartomány szerint\n• Oldalak kiemelése — Új PDF a kiválasztott oldalakból\n• Rendezés — Átrendezés, forgatás, másolás\n• Kép → PDF — Fotók átalakítása PDF-fé\n• PDF → Kép — Oldalak exportálása JPG vagy PNG-be\n• Képek kinyerése — Beágyazott képek mentése PDF-ből\n• Védelem — PDF titkosítása jelszóval\n• Feloldás — Ismert jelszó eltávolítása\n• Vízjel — Szöveges vagy képes vízjel\n• Oldalszámok — Minden oldal pontos számozása\n• Metaadatok törlése — PDF-címkék megtekintése és törlése\n\nDokumentumai az eszközön maradnak. Minden PDF- és képeszköz offline működik.",
       "features": [
-        "Intelligens PDF-tömörítés célfájlmérettel és kötegelt móddal",
-        "PDF-oldalak egyesítése, szétválasztása, kinyerése, átrendezése és törlése",
-        "Kép PDF-be, PDF képpé és beágyazott képek kinyerése",
-        "Jelszavas védelem, feloldás, vízjelezés és oldalszámozás",
-        "Érzékeny PDF-metaadatok eltávolítása 100%-ban helyi feldolgozással"
+        "PDF tömörítése — Intelligens méretcsökkentés",
+        "Kötegelt tömörítés — Több PDF egymás utáni tömörítése",
+        "PDF egyesítése — Több PDF összefűzése egybe",
+        "PDF felosztása — Felosztás oldaltartomány szerint",
+        "Oldalak kiemelése — Új PDF a kiválasztott oldalakból",
+        "Rendezés — Átrendezés, forgatás, másolás",
+        "Kép → PDF — Fotók átalakítása PDF-fé",
+        "PDF → Kép — Oldalak exportálása JPG vagy PNG-be"
       ],
       "privacyNote": "PDF-fájljai és képei kizárólag az Android eszközén kerülnek feldolgozásra, és soha nem töltődnek fel fejlesztői szerverre."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Fotók tömörítése, átméretezése és konvertálása offline, feltöltés nélkül.",
-      "description": "Csökkentse a fotók fájlméretét a vizuális minőség megőrzése mellett, méretezze át a képeket, vagy konvertáljon JPEG, PNG és WebP formátumok között teljesen offline, így személyes fotói soha nem hagyják el az eszközét.",
+      "name": "Fotók tömörítése és méretezése",
+      "tagline": "Tömörítsd, méretezd át és alakítsd át fotóidat, hogy helyet takaríts meg.",
+      "description": "Mentsd és oszd meg egyszerűbben a fotóidat a Fotók tömörítése és méretezése alkalmazással.\n\n• Állítsd be a tömörítés minőségét.\n• Válassz célméretet KB-ban vagy MB-ban.\n• Méretezz át méretek vagy százalék alapján.\n• Dolgozz fel több kijelölt fotót.\n• Alakíts át JPEG, PNG, WebP és más elérhető formátumokba.\n• Nézd meg az előnézetet és a tömörítési előzményeket.\n\nA fotók feldolgozása az eszközödön történik. Állóképekhez; a fejlett formátumok támogatása az Android-verziótól és az eszköztől függ. A célméret csökkentheti a felbontást. Az eredmény a képtől és a beállításoktól függ.\n\nHirdetéseket, használati elemzést és hibajelentést tartalmaz. Nem szükséges fiók.\n\nKapcsolat: anheiyouxia@gmail.com",
       "features": [
-        "Gyors egyedi és kötegelt fotótömörítés minőségszabályozással",
-        "Fotók átméretezése egyedi méretek vagy százalék alapján",
-        "Képformátumok konvertálása JPEG, PNG és WebP között",
-        "Előtte-utána fájlméret előnézet",
-        "100%-ban offline feldolgozás felhőfeltöltés nélkül"
+        "Állítsd be a tömörítés minőségét.",
+        "Válassz célméretet KB-ban vagy MB-ban.",
+        "Méretezz át méretek vagy százalék alapján.",
+        "Dolgozz fel több kijelölt fotót.",
+        "Alakíts át JPEG, PNG, WebP és más elérhető formátumokba.",
+        "Nézd meg az előnézetet és a tömörítési előzményeket."
       ],
       "privacyNote": "A kiválasztott fotók helyben, az eszközén kerülnek tömörítésre és átméretezésre. Az eredeti fotók érintetlenek maradnak, hacsak nem törli őket."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Csökkentse a videófájlok méretét helyben, miközben videói privátak maradnak.",
-      "description": "Tömörítsen gyorsan nagy videókat tárhelymegtakarításhoz vagy üzenetküldő alkalmazásokban történő egyszerű megosztáshoz. Állítsa be a felbontást, a bitrátát és a minőségi profilokat gyors eszközön belüli kódolással.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Előre beállított és egyéni felbontás- és bitrátatömörítés",
         "Kimeneti fájlméret becslése tömörítés előtt",
@@ -162,43 +167,21 @@
       "privacyNote": "A videótömörítés teljes egészében az Ön eszközén történik. Egyetlen videófájl vagy bélyegkép sem kerül feltöltésre fejlesztői szerverekre."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Nyerjen ki tiszta MP3 hangot bármely videóból privát módon az eszközén.",
-      "description": "Alakítson át videókat kiváló minőségű MP3 hangfájlokká másodpercek alatt. Válasszon bitrátát, vágjon meg hangszakaszokat, és mentse közvetlenül az eszközére 100%-ban helyi feldolgozással.",
+      "name": "Videó MP3-ba: hangkinyerés",
+      "tagline": "Videók hangjának kinyerése, vágása és konvertálása az eszközön.",
+      "description": "Nyerje ki az eszközén lévő videók hangját, és mentse el az Önnek megfelelő formátumban. Válasszon ki egy videót, állítsa be a lehetőségeket, és néhány lépésben készítsen hangfájlt.\n\n• Kimeneti formátumok: MP3, M4A, WAV, FLAC, OGG, OPUS és MKA. Az eredeti hangsáv közvetlenül is átmásolható újrakódolás nélkül. A hangsáv adatai megmaradnak, a kimeneti tárolóformátum pedig az eredeti kódolástól függ.\n\n• Újrakódolásos konvertálásnál válasszon bitrátát (például 32, 48, 64 vagy 96 kb/s értéket), mintavételezési frekvenciát, valamint mono vagy sztereó hangot.\n\n• Válassza ki és vágja ki a kívánt részt. Újrakódoláskor beállíthatja a hangerőt, és fokozatos be- vagy lekeverést adhat hozzá.\n\n• Tekintse meg a konverziós előzményeket, majd mentse vagy ossza meg az elkészült fájlokat.\n\nA videó konvertálása az eszközén történik, ezért nem kell feltöltenie a videót. A kezelőfelület több nyelven érhető el.\n\nKezdésként válasszon ki egy videót, adja meg a formátumot és a beállításokat, majd a konvertálás befejezése után mentse el a hangfájlt.",
       "features": [
-        "Gyors videó-MP3 hangkinyerés",
-        "Testreszabható hangbitráta és minőségi opciók",
-        "Támogatja az MP4, MKV, AVI, MOV és más videókonténereket",
-        "Letisztult, könnyű felület azonnali mentéssel",
-        "100%-ban helyi feldolgozás — nincs szükség internetre az átalakításhoz"
+        "Válassza ki és vágja ki a kívánt részt. Újrakódoláskor beállíthatja a hangerőt, és fokozatos be- vagy lekeverést adhat hozzá.",
+        "Tekintse meg a konverziós előzményeket, majd mentse vagy ossza meg az elkészült fájlokat."
       ],
       "privacyNote": "A hangkinyerés teljesen offline fut az eszközén. Videó- és hangfájljai soha nem hagyják el a telefonját."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Valós idejű képernyőszöveg-fordítás Offline, Felhő és AI motorokkal.",
-      "description": "Fordítson szöveget közvetlenül a képernyőjén játékokban, képregényekben, alkalmazásokban és weboldalakon egy lebegő buborék segítségével. Váltson rugalmasan a 100%-ban offline eszközön futó OCR/fordítás, a Felhő API-k és az AI fordítómotorok között.",
-      "features": [
-        "Lebegő fedvény az azonnali, valós idejű képernyőfordításhoz",
-        "Rugalmas motorválasztás: Offline eszközön, Cloud API vagy AI",
-        "Pontos, eszközön futó OCR szövegfelismerés több írásrendszerhez",
-        "Területkijelölés és teljes képernyős fordítási módok",
-        "Zökkenőmentesen működik alkalmazásokban, játékokban és böngészőkben"
-      ],
-      "privacyNote": "A képernyőrögzítés csak akkor történik meg, amikor aktívan elindítja a fordítást. Offline módban az OCR és a fordítás 100%-ban az eszközön marad; ha Felhő vagy AI motorokat választ, csak a felismert szöveg kerül elküldésre a kiválasztott fordítási szolgáltatónak."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Alakítsa át angol házi feladatait és szövegeit szókiemeléses, együtt olvasós MP4 videókká.",
-      "description": "Készítsen lebilincselő angol együtt olvasós hanganyagokat és MP4 videókat bármilyen szövegből vagy házi feladatból, szóról szóra történő kiemeléssel és mondatonkénti ismétléssel a hatékony nyelvgyakorláshoz.",
-      "features": [
-        "Angol szövegek és házi feladatok átalakítása együtt olvasós MP4 videókká",
-        "Szinkronizált, karaoke-stílusú szóról szóra kiemelés",
-        "Mondatonkénti ismétlési mód a shadowing gyakorláshoz",
-        "Testreszabható beszédsebesség, szünetek és tiszta feliratstílus",
-        "MP4 videók helyi exportálása az egyszerű megosztáshoz és offline tanuláshoz"
-      ],
-      "privacyNote": "A bevitt szöveg és a létrehozott MP4 videók helyben, az eszközén tárolódnak. A fejlesztői szerverek nem gyűjtenek házi feladat szövegeket vagy exportált videókat."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

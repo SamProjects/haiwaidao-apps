@@ -40,7 +40,8 @@
     "documents": "ሰነዶች እና PDF",
     "network": "የአውታረ መረብ መሳሪያዎች",
     "productivity": "ምርታማነት",
-    "education": "ትምህርት"
+    "education": "ትምህርት",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← ወደ ሁሉም መተግበሪያዎች ተመለስ",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "ብጁ FFmpeg CLI ያለው ሁሉን-አቀፍ የአካባቢ ኦዲዮ እና ቪዲዮ መቀየሪያ።",
-      "description": "በffmpeg-kit-next የተጎላበተው ይህ ሁለገብ የAndroid መገልገያ ሙሉ በሙሉ ከመስመር ውጭ በመሳሪያዎ ላይ እንዲቀይሩ፣ እንዲጨምቁ፣ ኦዲዮ እንዲያወጡ፣ ፍጥነት እንዲያስተካክሉ፣ ክሊፖችን እንዲያዋህዱ እና ብጁ FFmpeg ትዕዛዞችን እንዲያሄዱ ያስችልዎታል።",
+      "name": "FFmpeg የሚዲያ መሣሪያዎች",
+      "tagline": "ቪዲዮ ቀይር፣ ጨምቅ እና ድምጽ አውጣ።",
+      "description": "ቪዲዮዎችን በመቀየር፣ በመጭመቅ እና ድምጽን በማውጣት ሚዲያዎን በአንድ ቦታ ያስተዳድሩ።\n\n• ቪዲዮ ቀይር: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• ቪዲዮ ጨመቅ: ጥራቱን እየጠበቅክ የፋይሉን መጠን ቀንስ\n• ቪዲዮን ወደ ድምጽ: MP3, AAC, FLAC, WAV\n• ቪዲዮዎችን አዋህድ: ብዙ ቪዲዮዎችን ወደ አንድ ፋይል አዋህድ\n• ፍጥነት አስተካክል: ፍጥነትን ከ0.25x እስከ 4.0x ቀይር\n• ድምጽን ወደ ቪዲዮ: ድምጽን እና የሽፋን ምስልን በመጠቀም ቪዲዮ ፍጠር\n• የጀርባ ሙዚቃ ቀይር: የቪዲዮ ድምጽ ትራክን ቀይር ወይም ከአዲስ ድምጽ ጋር ቀላቅል\n\nአስፈላጊ መሣሪያዎችን በነፃ ይጠቀሙ። Pro Lifetime የላቁ የሥራ ሂደቶችን ይከፍታል እና ማስታወቂያዎችን ያስወግዳል። የሽልማት ማስታወቂያን ሙሉ በሙሉ በማየት ነጥብ ያግኙ። 30 ነጥብ ሰብስበው ለ1 ሰዓት የትእዛዝ መስመር መጠቀሚያ ይለውጡ።\n\nየግላዊነት መመሪያ\nይህ መተግበሪያ እርስዎ የመረጧቸውን የሚዲያ ፋይሎች በመሣሪያዎ ላይ ያስኬዳል፤ የሚዲያ ይዘትን ወደ ገንቢው አገልጋዮች አይሰቅልም። መተግበሪያው Google Mobile Adsን ይዟል፤ የማስታወቂያ ውሂብ አሠራር በGoogle መመሪያዎች እና በፈቃድ ምርጫዎ ይመራል። ሙሉ መግለጫውን፣ የውሂብ አሠራሮችን እና የእውቂያ ዝርዝሮችን ለማየት የመስመር ላይ መመሪያውን ይመልከቱ።\n\nየንግድ ምልክት እና ተያያዥነት የለም ማስታወቂያ\nይህ መተግበሪያ በግል የተሠራ ነው፤ ይፋዊ የFFmpeg ምርት አይደለም፣ እንዲሁም በጠባቂዎቹ አልተደገፈም ወይም አልተደገፈም። FFmpeg የFabrice Bellard የንግድ ምልክት ነው። ሌሎች የንግድ ምልክቶች የየራሳቸው ባለቤቶች ናቸው።",
       "features": [
-        "በMP4፣ MKV፣ MOV፣ WebM፣ MP3፣ AAC፣ FLAC፣ WAV እና ሌሎች መካከል ይቀይሩ",
-        "የቪዲዮ መጭመቅ፣ የፍጥነት ማስተካከያ፣ ማዋሃድ እና የጀርባ ሙዚቃ ማደባለቅ",
-        "እንደገና ጥቅም ላይ ሊውሉ የሚችሉ አብነቶች ያሉት አብሮገነብ ብጁ FFmpeg ትዕዛዝ-መስመር ሁነታ",
-        "100% በመሳሪያ ላይ የአካባቢ ሂደት — የሚዲያ ፋይሎች ከስልክዎ በፍጹም አይወጡም",
-        "የሂደት ታሪክ እና ተለዋዋጭ የውጤት አቃፊ አስተዳደር"
+        "ቪዲዮ ቀይር: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "ቪዲዮ ጨመቅ: ጥራቱን እየጠበቅክ የፋይሉን መጠን ቀንስ",
+        "ቪዲዮን ወደ ድምጽ: MP3, AAC, FLAC, WAV",
+        "ቪዲዮዎችን አዋህድ: ብዙ ቪዲዮዎችን ወደ አንድ ፋይል አዋህድ",
+        "ፍጥነት አስተካክል: ፍጥነትን ከ0.25x እስከ 4.0x ቀይር",
+        "ድምጽን ወደ ቪዲዮ: ድምጽን እና የሽፋን ምስልን በመጠቀም ቪዲዮ ፍጠር",
+        "የጀርባ ሙዚቃ ቀይር: የቪዲዮ ድምጽ ትራክን ቀይር ወይም ከአዲስ ድምጽ ጋር ቀላቅል"
       ],
       "privacyNote": "ሁሉም የቪዲዮ፣ የኦዲዮ እና የምስል መቀየር በFFmpeg ተለዋዋጭ ቤተ-መጻሕፍት በኩል በአካባቢው ይሰራል። ገለልተኛ ሶፍትዌር፤ ከኦፊሴላዊው የFFmpeg ፕሮጀክት ጋር ግንኙነት የለውም።"
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "ሙያዊ የAndroid አውታረ መረብ ምርመራ እና መላ መፈለጊያ መሳሪያ።",
-      "description": "በአንድ-መታ ራስ-ሰር ምርመራ፣ በቅጽበታዊ ቀጣይ Ping ገበታዎች፣ የDNS ፍለጋ ንጽጽር፣ Traceroute፣ የTCP ወደብ ቅኝት፣ የHTTP/TLS ፍተሻዎች እና የLAN መሳሪያ ፍለጋ የWi-Fi እና የሞባይል አውታረ መረብ ችግሮችን በሰከንዶች ውስጥ ይመርምሩ።",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "በአንድ-መታ ራስ-ሰር የአውታረ መረብ ብልሽት ምርመራ",
-        "በይነተገናኝ የመዘግየት ገበታዎች ያለው ቅጽበታዊ ቀጣይ Ping",
-        "የDNS አፈታት ንጽጽር፣ Traceroute እና የTCP ወደብ ስካነር",
-        "የHTTP/TLS የምስክር ወረቀት ፍተሻ እና የምላሽ ጊዜ",
-        "የWi-Fi ሲግናል ትንተና እና የአካባቢ አውታረ መረብ (LAN) መሳሪያ ስካነር"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "የአውታረ መረብ ሙከራዎች የሚጀመሩት በእርስዎ ብቻ ሲሆን በቀጥታ ከመሳሪያዎ ይሰራሉ። እርስዎ በእጅ ካልላኩ ወይም ካላጋሩ በስተቀር የምርመራ መዝገቦች በመሳሪያዎ ላይ ይቆያሉ።"
     },
     "pdfcompressor": {
-      "name": "PDF መጭመቂያ እና መሳሪያ",
-      "tagline": "ግላዊ፣ 100% በመሳሪያ ላይ የሚሰራ PDF መጭመቂያ እና ሙሉ PDF አርታዒ።",
-      "description": "PDFዎችን ወደ ዒላማ ፋይል መጠን ወይም በቡድን ይጨምቁ፣ ገጾችን ያዋህዱ፣ ይከፋፍሉ፣ ያውጡ እና ያደራጁ፣ ምስልን ወደ PDF ወይም PDFን ወደ ምስል ይቀይሩ፣ በይለፍ ቃል ይጠብቁ፣ ይክፈቱ፣ የውሃ ምልክት ወይም የገጽ ቁጥር ያክሉ እና ሜታዳታን ያስወግዱ — ሁሉም ከመስመር ውጭ።",
+      "name": "PDF Compressor & PDF Tools",
+      "tagline": "Reduce PDF file size while keeping text sharp",
+      "description": "PDF Compressor & PDF Tools\nReduce PDF file size while keeping text sharp\n\nYour PDF files are processed locally on your device and are never uploaded to our servers.\n\n• Compress PDF — Shrink PDF size smartly\n• Batch Compress — Compress multiple PDFs in sequence\n• Merge PDF — Combine multiple PDFs\n• Split PDF — Split by page ranges\n• Extract Pages — Pick pages into a new PDF\n• Organize — Reorder, rotate, duplicate\n• Image → PDF — Convert photos to PDF\n• PDF → Image — Export pages as JPG or PNG\n• Extract Images — Save embedded photos from PDF\n• Protect — Encrypt PDF with password\n• Unlock — Remove known password\n• Watermark — Add text or image stamp\n• Page Numbers — Number every page neatly\n• Remove Metadata — Inspect & strip PDF tags\n\nYour documents stay on your device. All PDF and image tools work offline.",
       "features": [
-        "በዒላማ ፋይል መጠን እና በቡድን ሁነታ ብልህ PDF መጭመቅ",
-        "የPDF ገጾችን ያዋህዱ፣ ይከፋፍሉ፣ ያውጡ፣ እንደገና ይደርድሩ እና ይሰርዙ",
-        "ምስል ወደ PDF፣ PDF ወደ ምስል እና የተካተቱ ምስሎችን ማውጣት",
-        "የይለፍ ቃል ጥበቃ፣ መክፈት፣ የውሃ ምልክት እና የገጽ ቁጥሮችን ማከል",
-        "በ100% የአካባቢ ሂደት ስሱ የPDF ሜታዳታን ያስወግዱ"
+        "Compress PDF — Shrink PDF size smartly",
+        "Batch Compress — Compress multiple PDFs in sequence",
+        "Merge PDF — Combine multiple PDFs",
+        "Split PDF — Split by page ranges",
+        "Extract Pages — Pick pages into a new PDF",
+        "Organize — Reorder, rotate, duplicate",
+        "Image → PDF — Convert photos to PDF",
+        "PDF → Image — Export pages as JPG or PNG"
       ],
       "privacyNote": "PDFዎችዎ እና ምስሎችዎ በAndroid መሳሪያዎ ላይ ብቻ ይሰራሉ እና ወደ የትኛውም የገንቢ አገልጋይ በፍጹም አይጫኑም።"
     },
     "photocompressor": {
-      "name": "ፎቶ መጭመቂያ",
-      "tagline": "ያለ ምንም መጫን ከመስመር ውጭ ፎቶዎችን ይጨምቁ፣ መጠን ይቀይሩ እና ይቀይሩ።",
-      "description": "የእይታ ጥራትን እየጠበቁ የፎቶ ፋይል መጠንን ይቀንሱ፣ ልኬቶችን ይቀይሩ ወይም በJPEG፣ PNG እና WebP ቅርጸቶች መካከል ሙሉ በሙሉ ከመስመር ውጭ ይቀይሩ።",
+      "name": "ፎቶ መጭመቂያ እና መጠን መቀየሪያ",
+      "tagline": "ፎቶዎችን ያሳንሱ፣ መጠናቸውንና ቅርጸታቸውን ይቀይሩ፤ የማከማቻ ቦታ ይቆጥቡ።",
+      "description": "በፎቶ መጭመቂያ እና መጠን መቀየሪያ ፎቶዎችን በቀላሉ ያስቀምጡ እና ያጋሩ።\n\n• የመጭመቂያ ጥራትን ያስተካክሉ።\n• የፋይል ዒላማ መጠንን በKB ወይም MB ይምረጡ።\n• በልኬት ወይም በመቶኛ መጠን ይቀይሩ።\n• ብዙ የተመረጡ ፎቶዎችን በአንድ ጊዜ ያቀናብሩ።\n• ወደ JPEG፣ PNG፣ WebP እና ሌሎች ያሉ ቅርጸቶች ይቀይሩ።\n• ውጤቶችንና የመጭመቂያ ታሪክን ይመልከቱ።\n\nፎቶዎች በመሣሪያዎ ላይ ይቀናበራሉ። ለማይንቀሳቀሱ ምስሎች፤ የላቁ ቅርጸቶች ድጋፍ በAndroid ስሪትና መሣሪያ ይወሰናል። የዒላማ መጠን ጥራትን ሊቀንስ ይችላል። ውጤቶች በምስሉና ቅንብሮች ይለያያሉ።\n\nማስታወቂያ፣ የአጠቃቀም ትንተና እና የብልሽት ሪፖርት አሉት። መለያ አያስፈልግም።\n\nእውቂያ፦ anheiyouxia@gmail.com",
       "features": [
-        "በጥራት ቁጥጥር ፈጣን ነጠላ እና የቡድን ፎቶ መጭመቅ",
-        "ፎቶዎችን በብጁ ልኬቶች ወይም በመቶኛ መጠን ይቀይሩ",
-        "የምስል ቅርጸቶችን በJPEG፣ PNG እና WebP መካከል ይቀይሩ",
-        "ከመጭመቅ በፊት እና በኋላ የፋይል መጠን ቅድመ-እይታ",
-        "ያለ ደመና መጫን 100% ከመስመር ውጭ ሂደት"
+        "የመጭመቂያ ጥራትን ያስተካክሉ።",
+        "የፋይል ዒላማ መጠንን በKB ወይም MB ይምረጡ።",
+        "በልኬት ወይም በመቶኛ መጠን ይቀይሩ።",
+        "ብዙ የተመረጡ ፎቶዎችን በአንድ ጊዜ ያቀናብሩ።",
+        "ወደ JPEG፣ PNG፣ WebP እና ሌሎች ያሉ ቅርጸቶች ይቀይሩ።",
+        "ውጤቶችንና የመጭመቂያ ታሪክን ይመልከቱ።"
       ],
       "privacyNote": "የተመረጡ ፎቶዎች በመሳሪያዎ ላይ በአካባቢው ይጨመቃሉ እና መጠናቸው ይቀየራል። እርስዎ ለመሰረዝ ካልመረጡ በስተቀር ዋናዎቹ ፎቶዎች አይነኩም።"
     },
     "videocompressor": {
-      "name": "ቪዲዮ መጭመቂያ",
-      "tagline": "ቪዲዮዎችዎን በግል እየጠበቁ የቪዲዮ ፋይል መጠንን በአካባቢው ይቀንሱ።",
-      "description": "የማከማቻ ቦታን ለመቆጠብ ወይም በመልዕክት መተግበሪያዎች ላይ በቀላሉ ለማጋራት ትላልቅ ቪዲዮዎችን በፍጥነት ይጨምቁ። በፈጣን የመሳሪያ ላይ ኢንኮዲንግ ጥራትን፣ ቢትሬትን እና የጥራት ቅድመ-ቅምጦችን ያስተካክሉ።",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "ቅድመ-ቅምጥ እና ብጁ ጥራት እና ቢትሬት መጭመቅ",
         "ከመጭመቅዎ በፊት የውጤት ፋይል መጠንን ይገምቱ",
@@ -162,9 +167,9 @@
       "privacyNote": "የቪዲዮ መጭመቅ ሙሉ በሙሉ በመሳሪያዎ ላይ ይከናወናል። ምንም የቪዲዮ ፋይሎች ወይም ድንክዬዎች ወደ ገንቢ አገልጋዮች አይጫኑም።"
     },
     "video2mp3": {
-      "name": "ቪዲዮ ወደ MP3",
-      "tagline": "በመሳሪያዎ ላይ በግል ከማንኛውም ቪዲዮ ጥርት ያለ MP3 ኦዲዮ ያውጡ።",
-      "description": "ቪዲዮዎችን በሰከንዶች ውስጥ ወደ ከፍተኛ ጥራት MP3 ኦዲዮ ፋይሎች ይቀይሩ። ቢትሬት ይምረጡ፣ የኦዲዮ ክፍሎችን ይቁረጡ እና በ100% የአካባቢ ሂደት በቀጥታ በመሳሪያዎ ላይ ያስቀምጡ።",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "ፈጣን ቪዲዮ-ወደ-MP3 ኦዲዮ ማውጣት",
         "ሊበጁ የሚችሉ የኦዲዮ ቢትሬት እና የጥራት አማራጮች",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "ኦዲዮ ማውጣት በመሳሪያዎ ላይ ሙሉ በሙሉ ከመስመር ውጭ ይሰራል። የቪዲዮ እና የኦዲዮ ፋይሎችዎ ከስልክዎ በፍጹም አይወጡም።"
     },
-    "screentranslator": {
-      "name": "የስክሪን ተርጓሚ",
-      "tagline": "ከመስመር ውጭ፣ ደመና እና AI ሞተሮች ጋር ቅጽበታዊ የስክሪን ላይ ጽሑፍ ትርጉም።",
-      "description": "በሚንሳፈፍ አረፋ በጨዋታዎች፣ ኮሚክስ፣ መተግበሪያዎች እና ድረ-ገጾች ላይ ያለውን ጽሑፍ በቀጥታ በስክሪንዎ ላይ ይተርጉሙ። በ100% ከመስመር ውጭ በመሳሪያ ላይ OCR/ትርጉም፣ በደመና APIዎች እና በAI ትርጉም ሞተሮች መካከል በቀላሉ ይቀያይሩ።",
-      "features": [
-        "ለቅጽበታዊ የስክሪን ትርጉም የሚንሳፈፍ ተደራቢ",
-        "ተለዋዋጭ የሞተር ምርጫ: ከመስመር ውጭ በመሳሪያ ላይ፣ ደመና API ወይም AI",
-        "በብዙ ፊደላት ላይ ትክክለኛ በመሳሪያ ላይ OCR ጽሑፍ ማወቂያ",
-        "የአካባቢ ምርጫ እና የሙሉ ስክሪን ትርጉም ሁነታዎች",
-        "በመተግበሪያዎች፣ ጨዋታዎች እና አሳሾች ላይ ያለችግር ይሰራል"
-      ],
-      "privacyNote": "የስክሪን ቀረጻ የሚከሰተው እርስዎ ትርጉምን በንቃት ሲጀምሩ ብቻ ነው። ከመስመር ውጭ ሁነታ፣ OCR እና ትርጉም 100% በመሳሪያ ላይ ይቆያሉ፤ የደመና ወይም AI ሞተሮችን ከመረጡ የተለየው ጽሑፍ ብቻ ወደ መረጡት የትርጉም አቅራቢ ይላካል።"
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "የእንግሊዝኛ የቤት ስራ እና ጽሑፍን ቃል-በቃል ወደሚያደምቁ የMP4 ቪዲዮዎች ይቀይሩ።",
-      "description": "ለውጤታማ የቋንቋ ልምምድ ከማንኛውም ጽሑፍ ወይም የቤት ስራ ቃል-በቃል ማድመቅ እና ዓረፍተ ነገር-በዓረፍተ ነገር መድገም ያላቸው ማራኪ የእንግሊዝኛ አብሮ-ማንበቢያ ኦዲዮ እና MP4 ቪዲዮዎችን ይፍጠሩ።",
-      "features": [
-        "የእንግሊዝኛ ምንባቦችን እና የቤት ስራን ወደ አብሮ-ማንበቢያ MP4 ቪዲዮዎች ይቀይሩ",
-        "የተመሳሰለ ቃል-በቃል ካራኦኬ-አይነት ማድመቅ",
-        "ለንግግር ልምምድ ዓረፍተ ነገር-በዓረፍተ ነገር የመድገም ሁነታ",
-        "ሊበጅ የሚችል የንግግር ፍጥነት፣ ቆምታ እና ግልጽ የንዑስ ርዕስ ዘይቤ",
-        "ለቀላል ማጋራት እና ከመስመር ውጭ ጥናት MP4 ቪዲዮዎችን በአካባቢው ይላኩ"
-      ],
-      "privacyNote": "የጽሑፍ ግቤት እና የተፈጠሩ MP4 ቪዲዮዎች በመሳሪያዎ ላይ በአካባቢው ይቀመጣሉ። ምንም የቤት ስራ ጽሑፍ ወይም የተላኩ ቪዲዮዎች በገንቢ አገልጋዮች አይሰበሰቡም።"
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

@@ -40,7 +40,8 @@
     "documents": "নথি ও PDF",
     "network": "নেটওয়ার্ক টুল",
     "productivity": "উৎপাদনশীলতা",
-    "education": "শিক্ষা"
+    "education": "শিক্ষা",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← সমস্ত অ্যাপে ফিরে যান",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "কাস্টম FFmpeg CLI সহ অল-ইন-ওয়ান স্থানীয় অডিও ও ভিডিও ট্রান্সকোডার।",
-      "description": "ffmpeg-kit-next দ্বারা চালিত, এই বহুমুখী Android ইউটিলিটি আপনাকে সম্পূর্ণ অফলাইনে আপনার ডিভাইসে রূপান্তর, সংকোচন, অডিও নিষ্কাশন, গতি সামঞ্জস্য, ক্লিপ একত্রিত করা এবং কাস্টম FFmpeg কমান্ড চালানোর সুবিধা দেয়।",
+      "name": "ভিডিও ও অডিও কনভার্টার FFmpeg",
+      "tagline": "ভিডিও রূপান্তর, সংকোচন ও একত্র করুন, অডিও বের করুন এবং FFmpeg ব্যবহার করুন।",
+      "description": "দৈনন্দিন ভিডিও ও অডিও কাজ একটি টুলেই করুন। ফাইল বেছে আউটপুট ফরম্যাট, রেজল্যুশন ও বিটরেট ঠিক করুন এবং অগ্রগতি ও ইতিহাস দেখুন।\n\n• ভিডিও রূপান্তর: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• ভিডিও সংকোচন: মান বজায় রেখে আকার কমান\n• ভিডিও থেকে অডিও: MP3, AAC, FLAC, WAV\n• ভিডিও একত্র করুন: একাধিক ভিডিও একটি ফাইলে একত্র করুন\n• গতি সমন্বয়: গতি 0.25x থেকে 4.0x পর্যন্ত পরিবর্তন করুন\n• অডিও থেকে ভিডিও: অডিও ও কভার ছবি দিয়ে ভিডিও তৈরি করুন\n• পটভূমির সংগীত বদলান: ভিডিওর অডিও ট্র্যাক বদলান বা মিশ্রিত করুন\n\nপ্রয়োজনীয় টুল বিনামূল্যে ব্যবহার করুন। Pro স্থায়ী উন্নত কাজের ধারা আনলক করে এবং বিজ্ঞাপন সরিয়ে দেয়। পুরস্কার বিজ্ঞাপন সম্পূর্ণ দেখলে পয়েন্ট পাওয়া যায়। ৩০ পয়েন্ট জমিয়ে ১ ঘণ্টার জন্য কমান্ড লাইন মোড ব্যবহার করুন।\n\nগোপনীয়তা নীতি\nএই অ্যাপটি আপনার নির্বাচিত মিডিয়া আপনার ডিভাইসেই স্থানীয়ভাবে প্রক্রিয়া করে এবং মিডিয়ার বিষয়বস্তু ডেভেলপারের সার্ভারে আপলোড করে না। অ্যাপটিতে Google Mobile Ads রয়েছে; বিজ্ঞাপন-সংক্রান্ত তথ্য প্রক্রিয়াকরণ Google-এর নীতি এবং আপনার সম্মতির পছন্দ অনুযায়ী পরিচালিত হয়। সম্পূর্ণ বিবরণের জন্য অনলাইন গোপনীয়তা নীতি দেখুন।\n\nট্রেডমার্ক ও অসম্পৃক্ততার বিজ্ঞপ্তি\nস্বাধীনভাবে তৈরি এই অ্যাপটি FFmpeg-এর আনুষ্ঠানিক পণ্য নয় এবং এর রক্ষণাবেক্ষণকারীরা এটি অনুমোদন বা পৃষ্ঠপোষকতা করেন না। FFmpeg হলো Fabrice Bellard-এর ট্রেডমার্ক। অন্যান্য ট্রেডমার্ক নিজ নিজ মালিকের।",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV এবং আরও অনেক ফরম্যাটে রূপান্তর করুন",
-        "ভিডিও সংকোচন, গতি সামঞ্জস্য, একত্রীকরণ এবং ব্যাকগ্রাউন্ড মিউজিক মিক্সিং",
-        "পুনর্ব্যবহারযোগ্য টেমপ্লেট সহ বিল্ট-ইন কাস্টম FFmpeg কমান্ড-লাইন মোড",
-        "১০০% স্থানীয় অন-ডিভাইস প্রসেসিং — মিডিয়া ফাইল কখনো আপনার ফোন ছেড়ে যায় না",
-        "প্রসেসিং ইতিহাস এবং নমনীয় আউটপুট ফোল্ডার ব্যবস্থাপনা"
+        "ভিডিও রূপান্তর: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "ভিডিও সংকোচন: মান বজায় রেখে আকার কমান",
+        "ভিডিও থেকে অডিও: MP3, AAC, FLAC, WAV",
+        "ভিডিও একত্র করুন: একাধিক ভিডিও একটি ফাইলে একত্র করুন",
+        "গতি সমন্বয়: গতি 0.25x থেকে 4.0x পর্যন্ত পরিবর্তন করুন",
+        "অডিও থেকে ভিডিও: অডিও ও কভার ছবি দিয়ে ভিডিও তৈরি করুন",
+        "পটভূমির সংগীত বদলান: ভিডিওর অডিও ট্র্যাক বদলান বা মিশ্রিত করুন"
       ],
       "privacyNote": "সমস্ত ভিডিও, অডিও এবং ছবির ট্রান্সকোডিং FFmpeg ডাইনামিক লাইব্রেরির মাধ্যমে স্থানীয়ভাবে চলে। স্বাধীন সফটওয়্যার; অফিসিয়াল FFmpeg প্রকল্পের সাথে সম্পর্কিত নয়।"
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "পেশাদার Android নেটওয়ার্ক ডায়াগনস্টিক্স ও সমস্যা সমাধান টুলকিট।",
-      "description": "ওয়ান-ট্যাপ লেয়ার্ড অটো-ডায়াগনোসিস, রিয়েল-টাইম নিরবচ্ছিন্ন Ping চার্ট, DNS লুকআপ তুলনা, Traceroute, TCP পোর্ট স্ক্যানিং, HTTP/TLS পরীক্ষা এবং LAN ডিভাইস অনুসন্ধানের মাধ্যমে কয়েক সেকেন্ডে Wi-Fi ও মোবাইল নেটওয়ার্ক সমস্যা নির্ণয় করুন।",
+      "tagline": "এক ট্যাপে নেটওয়ার্ক পরীক্ষা · নেটওয়ার্ক সরঞ্জাম",
+      "description": "এক ট্যাপে নেটওয়ার্ক পরীক্ষা\nএটি ভৌত সংযোগ, Wi-Fi-এর মান, গেটওয়ে, DNS, IPv4/IPv6, TCP হ্যান্ডশেক ও HTTPS সংযোগ স্বয়ংক্রিয়ভাবে পরীক্ষা করে।\n\nনেটওয়ার্ক সরঞ্জাম\n• পিং পরীক্ষা · DNS অনুসন্ধান · ট্রেসরুট · রুটের অবিরাম পর্যবেক্ষণ (MTR)\n• পোর্ট স্ক্যান · HTTPS/TLS · এনক্রিপ্টেড DNS: DoH / DoT · পাথ MTU আবিষ্কার\n• Wi-Fi চ্যানেল বিশ্লেষক · স্থানীয় নেটওয়ার্ক স্ক্যান · গতি পরীক্ষা\n\nআশপাশের অ্যাক্সেস পয়েন্ট ও চ্যানেলের ব্যবহার দেখুন। স্ক্যানের ফল অনুমতি এবং Android-এর স্ক্যান সীমার ওপর নির্ভর করে।\n\nইতিহাস ও লগ · পরীক্ষার লক্ষ্যসমূহের পূর্বনির্ধারিত তালিকা · ব্যক্তিগত তথ্য আড়াল",
       "features": [
-        "ওয়ান-ট্যাপ লেয়ার্ড স্বয়ংক্রিয় নেটওয়ার্ক ত্রুটি নির্ণয়",
-        "ইন্টারঅ্যাক্টিভ ল্যাটেন্সি চার্ট সহ রিয়েল-টাইম নিরবচ্ছিন্ন Ping",
-        "DNS রেজোলিউশন তুলনা, Traceroute এবং TCP পোর্ট স্ক্যানার",
-        "HTTP/TLS সার্টিফিকেট পরিদর্শন এবং রেসপন্স টাইমিং",
-        "Wi-Fi সিগন্যাল বিশ্লেষণ এবং লোকাল এরিয়া নেটওয়ার্ক (LAN) ডিভাইস স্ক্যানার"
+        "পিং পরীক্ষা · DNS অনুসন্ধান · ট্রেসরুট · রুটের অবিরাম পর্যবেক্ষণ (MTR)",
+        "পোর্ট স্ক্যান · HTTPS/TLS · এনক্রিপ্টেড DNS: DoH / DoT · পাথ MTU আবিষ্কার",
+        "Wi-Fi চ্যানেল বিশ্লেষক · স্থানীয় নেটওয়ার্ক স্ক্যান · গতি পরীক্ষা"
       ],
       "privacyNote": "নেটওয়ার্ক পরীক্ষা কেবল আপনার দ্বারা শুরু হয় এবং সরাসরি আপনার ডিভাইস থেকে চলে। আপনি ম্যানুয়ালি এক্সপোর্ট বা শেয়ার না করা পর্যন্ত ডায়াগনস্টিক লগ আপনার ডিভাইসেই থাকে।"
     },
     "pdfcompressor": {
-      "name": "PDF কম্প্রেসার ও টুলকিট",
-      "tagline": "ব্যক্তিগত, ১০০% অন-ডিভাইস PDF কম্প্রেসার এবং সম্পূর্ণ PDF এডিটর।",
-      "description": "লক্ষ্য ফাইলের আকারে বা ব্যাচে PDF সংকুচিত করুন, পৃষ্ঠা একত্রিত, বিভক্ত, নিষ্কাশন ও সাজান, ছবি থেকে PDF বা PDF থেকে ছবি রূপান্তর করুন, পাসওয়ার্ড সুরক্ষা, আনলক, ওয়াটারমার্ক বা পৃষ্ঠা নম্বর যোগ করুন এবং মেটাডেটা মুছুন — সবই অফলাইনে।",
+      "name": "PDF কম্প্রেসর & PDF টুলস",
+      "tagline": "লেখার মান অটুট রেখে PDF ফাইলের সাইজ কমান",
+      "description": "PDF কম্প্রেসর & PDF টুলস\nলেখার মান অটুট রেখে PDF ফাইলের সাইজ কমান\n\nআপনার PDF ফাইলগুলো শুধুমাত্র আপনার ডিভাইসেই প্রসেস হয় এবং কখনোই আমাদের সার্ভারে আপলোড করা হয় না।\n\n• PDF কম্প্রেস করুন — স্মার্টভাবে PDF সাইজ কমান\n• ব্যাচ কম্প্রেস — একাধিক PDF একের পর এক কম্প্রেস করুন\n• PDF মার্জ করুন — একাধিক PDF একত্রিত করুন\n• PDF স্প্লিট করুন — পৃষ্ঠার পরিসর অনুযায়ী ভাগ করুন\n• পৃষ্ঠা এক্সট্র্যাক্ট করুন — বেছে নেওয়া পৃষ্ঠা দিয়ে নতুন PDF\n• সাজান — পুনর্বিন্যাস, ঘোরানো, ডুপ্লিকেট\n• ছবি → PDF — ছবি থেকে PDF তৈরি করুন\n• PDF → ছবি — পৃষ্ঠা JPG বা PNG হিসেবে সেভ করুন\n• ছবি এক্সট্র্যাক্ট করুন — PDF-এর ভেতরের ছবি সংরক্ষণ করুন\n• সুরক্ষা দিন — পাসওয়ার্ড দিয়ে PDF এনক্রিপ্ট করুন\n• আনলক করুন — জানা পাসওয়ার্ড সরান\n• ওয়াটারমার্ক — টেক্সট বা ছবির স্ট্যাম্প যোগ করুন\n• পৃষ্ঠা নম্বর — প্রতিটি পৃষ্ঠায় সুন্দরভাবে নম্বর দিন\n• মেটাডেটা সরান — PDF ট্যাগ দেখুন & মুছে ফেলুন\n\nআপনার ডকুমেন্ট ডিভাইসেই থাকে। সব PDF এবং ছবির টুল অফলাইনে কাজ করে।",
       "features": [
-        "লক্ষ্য ফাইলের আকার এবং ব্যাচ মোড সহ স্মার্ট PDF সংকোচন",
-        "PDF পৃষ্ঠা একত্রিত, বিভক্ত, নিষ্কাশন, পুনর্বিন্যাস এবং মুছে ফেলুন",
-        "ছবি থেকে PDF, PDF থেকে ছবি এবং এমবেডেড ছবি নিষ্কাশন",
-        "পাসওয়ার্ড সুরক্ষা, আনলক, ওয়াটারমার্ক এবং পৃষ্ঠা নম্বর যোগ করা",
-        "১০০% স্থানীয় প্রসেসিং সহ সংবেদনশীল PDF মেটাডেটা অপসারণ"
+        "PDF কম্প্রেস করুন — স্মার্টভাবে PDF সাইজ কমান",
+        "ব্যাচ কম্প্রেস — একাধিক PDF একের পর এক কম্প্রেস করুন",
+        "PDF মার্জ করুন — একাধিক PDF একত্রিত করুন",
+        "PDF স্প্লিট করুন — পৃষ্ঠার পরিসর অনুযায়ী ভাগ করুন",
+        "পৃষ্ঠা এক্সট্র্যাক্ট করুন — বেছে নেওয়া পৃষ্ঠা দিয়ে নতুন PDF",
+        "সাজান — পুনর্বিন্যাস, ঘোরানো, ডুপ্লিকেট",
+        "ছবি → PDF — ছবি থেকে PDF তৈরি করুন",
+        "PDF → ছবি — পৃষ্ঠা JPG বা PNG হিসেবে সেভ করুন"
       ],
       "privacyNote": "আপনার PDF এবং ছবিগুলো একচেটিয়াভাবে আপনার Android ডিভাইসে প্রসেস করা হয় এবং কখনোই কোনো ডেভেলপার সার্ভারে আপলোড করা হয় না।"
     },
     "photocompressor": {
-      "name": "ফটো কম্প্রেসার",
-      "tagline": "কোনো আপলোড ছাড়াই অফলাইনে ছবি সংকুচিত, রিসাইজ এবং রূপান্তর করুন।",
-      "description": "দৃশ্যমান গুণমান বজায় রেখে ছবির ফাইলের আকার কমান, মাত্রা পরিবর্তন করুন, অথবা সম্পূর্ণ অফলাইনে JPEG, PNG এবং WebP ফরম্যাটের মধ্যে রূপান্তর করুন যাতে আপনার ব্যক্তিগত ছবি কখনো আপনার ডিভাইস ছেড়ে না যায়।",
+      "name": "ছবি কম্প্রেস ও রিসাইজ",
+      "tagline": "ছবি কমপ্রেস করুন, আকার ও ফরম্যাট বদলে স্টোরেজ বাঁচান।",
+      "description": "ছবি কম্প্রেস ও রিসাইজ দিয়ে ছবি সংরক্ষণ ও শেয়ার করা সহজ করুন।\n\n• কমপ্রেশনের মান ঠিক করুন।\n• KB বা MB-তে কাঙ্ক্ষিত ফাইলের আকার বেছে নিন।\n• মাপ বা শতাংশ অনুযায়ী আকার বদলান।\n• একসঙ্গে একাধিক নির্বাচিত ছবি প্রসেস করুন।\n• JPEG, PNG, WebP ও অন্যান্য উপলব্ধ ফরম্যাটে রূপান্তর করুন।\n• ফলাফলের প্রিভিউ ও কমপ্রেশনের ইতিহাস দেখুন।\n\nছবি আপনার ডিভাইসেই প্রসেস হয়। স্থির ছবির জন্য; উন্নত ফরম্যাটের সমর্থন Android সংস্করণ ও ডিভাইসের ওপর নির্ভর করে। কাঙ্ক্ষিত আকার পেতে রেজোলিউশন কমতে পারে। ছবি ও সেটিং অনুযায়ী ফলাফল বদলায়।\n\nবিজ্ঞাপন, ব্যবহার বিশ্লেষণ ও ক্র্যাশ রিপোর্টিং রয়েছে। অ্যাকাউন্ট লাগে না।\n\nযোগাযোগ: anheiyouxia@gmail.com",
       "features": [
-        "গুণমান নিয়ন্ত্রণ সহ দ্রুত একক এবং ব্যাচ ফটো সংকোচন",
-        "কাস্টম মাত্রা বা শতাংশ অনুযায়ী ছবি রিসাইজ করুন",
-        "JPEG, PNG এবং WebP-এর মধ্যে ছবির ফরম্যাট রূপান্তর করুন",
-        "আগে ও পরের ফাইলের আকারের প্রিভিউ",
-        "শূন্য ক্লাউড আপলোড সহ ১০০% অফলাইন প্রসেসিং"
+        "কমপ্রেশনের মান ঠিক করুন।",
+        "KB বা MB-তে কাঙ্ক্ষিত ফাইলের আকার বেছে নিন।",
+        "মাপ বা শতাংশ অনুযায়ী আকার বদলান।",
+        "একসঙ্গে একাধিক নির্বাচিত ছবি প্রসেস করুন।",
+        "JPEG, PNG, WebP ও অন্যান্য উপলব্ধ ফরম্যাটে রূপান্তর করুন।",
+        "ফলাফলের প্রিভিউ ও কমপ্রেশনের ইতিহাস দেখুন।"
       ],
       "privacyNote": "নির্বাচিত ছবিগুলো আপনার ডিভাইসে স্থানীয়ভাবে সংকুচিত ও রিসাইজ করা হয়। আপনি মুছে ফেলতে না চাইলে মূল ছবিগুলো অক্ষত থাকে।"
     },
     "videocompressor": {
-      "name": "ভিডিও কম্প্রেসার",
-      "tagline": "আপনার ভিডিও ব্যক্তিগত রেখে স্থানীয়ভাবে ভিডিও ফাইলের আকার ছোট করুন।",
-      "description": "স্টোরেজ স্পেস বাঁচাতে বা মেসেজিং অ্যাপে সহজে শেয়ার করতে বড় ভিডিও দ্রুত সংকুচিত করুন। দ্রুত অন-ডিভাইস এনকোডিং সহ রেজোলিউশন, বিটরেট এবং গুণমানের প্রিসেট সামঞ্জস্য করুন।",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "প্রিসেট এবং কাস্টম রেজোলিউশন ও বিটরেট সংকোচন",
         "সংকুচিত করার আগেই আউটপুট ফাইলের আকার অনুমান করুন",
@@ -162,43 +167,22 @@
       "privacyNote": "ভিডিও সংকোচন সম্পূর্ণরূপে আপনার ডিভাইসে সম্পন্ন হয়। কোনো ভিডিও ফাইল বা থাম্বনেইল ডেভেলপার সার্ভারে আপলোড করা হয় না।"
     },
     "video2mp3": {
-      "name": "ভিডিও থেকে MP3",
-      "tagline": "আপনার ডিভাইসে ব্যক্তিগতভাবে যেকোনো ভিডিও থেকে স্পষ্ট MP3 অডিও নিষ্কাশন করুন।",
-      "description": "কয়েক সেকেন্ডে ভিডিওকে উচ্চ-মানের MP3 অডিও ফাইলে পরিণত করুন। বিটরেট নির্বাচন করুন, অডিও অংশ ট্রিম করুন এবং ১০০% স্থানীয় প্রসেসিং সহ সরাসরি আপনার ডিভাইসে সংরক্ষণ করুন।",
+      "name": "ভিডিও থেকে MP3 অডিও নিন",
+      "tagline": "ভিডিও থেকে অডিও বের করুন, কাটুন, ভলিউম ঠিক করে সেভ বা শেয়ার করুন।",
+      "description": "ফোনে থাকা ভিডিওর গান, কথা বা অন্য অডিও আলাদা ফাইলে রাখুন। ভিডিও বেছে নিয়ে MP3, M4A, WAV, FLAC, OGG, OPUS বা MKA ফরম্যাটে রূপান্তর করুন। রূপান্তর ডিভাইসেই হয়—ভিডিও রূপান্তরের জন্য আপলোড করতে হয় না。\n\n• মূল অডিও: সমর্থিত হলে অডিও ট্র্যাকটি নতুন করে এনকোড না করে সরাসরি কপি হয়। ট্র্যাকের ডেটা অক্ষত থাকে এবং সোর্সের এনকোডিং অনুযায়ী আউটপুট ফাইলের ধরন বেছে নেওয়া হয়।\n• রূপান্তরের সেটিংস: নতুন করে এনকোড করার সময় বিটরেট (যেমন 32, 48, 64 বা 96 kbps), স্যাম্পল রেট এবং মোনো বা স্টিরিও বেছে নিন।\n• দরকারি অংশ রাখুন: শুরুর ও শেষের সময় ঠিক করে অংশটি কাটুন। ভলিউম ও ফেড-ইন/ফেড-আউট প্রভাব নতুন করে এনকোড করার সময় প্রয়োগ হয়।\n• ফাইল ডিভাইসে সেভ বা শেয়ার করুন, আর রূপান্তরের ইতিহাসও দেখুন।\n\nব্যবহার সহজ: ভিডিও বেছে নিন → সেটিংস ঠিক করুন → অডিও সেভ বা শেয়ার করুন। অ্যাপের ইন্টারফেস একাধিক ভাষায় পাওয়া যায়।",
       "features": [
-        "দ্রুত ভিডিও-থেকে-MP3 অডিও নিষ্কাশন",
-        "কাস্টমাইজযোগ্য অডিও বিটরেট এবং গুণমানের বিকল্প",
-        "MP4, MKV, AVI, MOV এবং আরও অনেক ভিডিও কন্টেইনার সমর্থন করে",
-        "তাৎক্ষণিক সংরক্ষণ সহ পরিষ্কার, হালকা ইন্টারফেস",
-        "১০০% স্থানীয় প্রসেসিং — রূপান্তরের জন্য ইন্টারনেটের প্রয়োজন নেই"
+        "রূপান্তরের সেটিংস: নতুন করে এনকোড করার সময় বিটরেট (যেমন 32, 48, 64 বা 96 kbps), স্যাম্পল রেট এবং মোনো বা স্টিরিও বেছে নিন।",
+        "দরকারি অংশ রাখুন: শুরুর ও শেষের সময় ঠিক করে অংশটি কাটুন। ভলিউম ও ফেড-ইন/ফেড-আউট প্রভাব নতুন করে এনকোড করার সময় প্রয়োগ হয়।",
+        "ফাইল ডিভাইসে সেভ বা শেয়ার করুন, আর রূপান্তরের ইতিহাসও দেখুন।"
       ],
       "privacyNote": "অডিও নিষ্কাশন আপনার ডিভাইসে সম্পূর্ণ অফলাইনে চলে। আপনার ভিডিও এবং অডিও ফাইল কখনো আপনার ফোন ছেড়ে যায় না।"
     },
-    "screentranslator": {
-      "name": "স্ক্রিন অনুবাদক",
-      "tagline": "অফলাইন, ক্লাউড এবং AI ইঞ্জিন সহ রিয়েল-টাইম অন-স্ক্রিন টেক্সট অনুবাদ।",
-      "description": "ফ্লোটিং বাবলের মাধ্যমে গেম, কমিক্স, অ্যাপ এবং ওয়েব পেজে সরাসরি আপনার স্ক্রিনে টেক্সট অনুবাদ করুন। ১০০% অফলাইন অন-ডিভাইস OCR/অনুবাদ, ক্লাউড API এবং AI অনুবাদ ইঞ্জিনের মধ্যে নমনীয়ভাবে পরিবর্তন করুন।",
-      "features": [
-        "তাৎক্ষণিক রিয়েল-টাইম স্ক্রিন অনুবাদের জন্য ফ্লোটিং ওভারলে",
-        "নমনীয় ইঞ্জিন পছন্দ: অফলাইন অন-ডিভাইস, ক্লাউড API বা AI",
-        "একাধিক লিপিতে সঠিক অন-ডিভাইস OCR টেক্সট শনাক্তকরণ",
-        "এলাকা নির্বাচন এবং ফুল-স্ক্রিন অনুবাদ মোড",
-        "অ্যাপ, গেম এবং ব্রাউজারে নির্বিঘ্নে কাজ করে"
-      ],
-      "privacyNote": "স্ক্রিন ক্যাপচার কেবল তখনই ঘটে যখন আপনি সক্রিয়ভাবে অনুবাদ শুরু করেন। অফলাইন মোডে, OCR এবং অনুবাদ ১০০% অন-ডিভাইস থাকে; আপনি যদি ক্লাউড বা AI ইঞ্জিন বেছে নেন, তবে কেবল শনাক্তকৃত টেক্সট আপনার নির্বাচিত অনুবাদ প্রদানকারীর কাছে পাঠানো হয়।"
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "ইংরেজি হোমওয়ার্ক ও টেক্সটকে শব্দ-হাইলাইট করা রিড-অ্যালং MP4 ভিডিওতে পরিণত করুন।",
-      "description": "কার্যকর ভাষা অনুশীলনের জন্য যেকোনো টেক্সট বা হোমওয়ার্ক অ্যাসাইনমেন্ট থেকে শব্দে-শব্দে হাইলাইটিং এবং বাক্যে-বাক্যে পুনরাবৃত্তি সহ আকর্ষণীয় ইংরেজি রিড-অ্যালং অডিও ও MP4 ভিডিও তৈরি করুন।",
-      "features": [
-        "ইংরেজি অনুচ্ছেদ এবং হোমওয়ার্ককে রিড-অ্যালং MP4 ভিডিওতে রূপান্তর করুন",
-        "সিঙ্ক্রোনাইজড শব্দে-শব্দে কারাওকে-স্টাইল হাইলাইটিং",
-        "শ্যাডোয়িং অনুশীলনের জন্য বাক্যে-বাক্যে পুনরাবৃত্তি মোড",
-        "কাস্টমাইজযোগ্য বলার গতি, বিরতি এবং স্পষ্ট সাবটাইটেল স্টাইলিং",
-        "সহজে শেয়ারিং ও অফলাইন অধ্যয়নের জন্য স্থানীয়ভাবে MP4 ভিডিও এক্সপোর্ট করুন"
-      ],
-      "privacyNote": "টেক্সট ইনপুট এবং তৈরি হওয়া MP4 ভিডিও আপনার ডিভাইসে স্থানীয়ভাবে সংরক্ষিত থাকে। কোনো হোমওয়ার্ক টেক্সট বা এক্সপোর্ট করা ভিডিও ডেভেলপার সার্ভার দ্বারা সংগ্রহ করা হয় না।"
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

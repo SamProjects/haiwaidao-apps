@@ -40,7 +40,8 @@
     "documents": "Documentos e PDF",
     "network": "Ferramentas de rede",
     "productivity": "Produtividade",
-    "education": "Educação"
+    "education": "Educação",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Voltar para todos os apps",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Transcodificador de Mídia (FFmpeg)",
-      "tagline": "Transcodificador local completo de áudio e vídeo com CLI FFmpeg personalizado.",
-      "description": "Com tecnologia ffmpeg-kit-next, este utilitário Android versátil permite converter, comprimir, extrair áudio, ajustar velocidade, unir clipes e executar comandos FFmpeg personalizados totalmente offline no seu dispositivo.",
+      "name": "Conversor de mídia FFmpeg",
+      "tagline": "Converta, comprima e junte vídeos, extraia áudio e use comandos FFmpeg.",
+      "description": "Reúna tarefas de vídeo e áudio em uma só ferramenta. Escolha um arquivo, ajuste o formato, a resolução e a taxa de bits e acompanhe o progresso e o histórico.\n\n• Conversão de vídeo: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Compressão de vídeo: Reduza o tamanho mantendo a qualidade\n• Vídeo para áudio: MP3, AAC, FLAC, WAV\n• Unir vídeos: Combine vários vídeos em um só arquivo\n• Ajuste de velocidade: Altere a velocidade de 0,25x a 4,0x\n• Áudio para vídeo: Crie um vídeo usando áudio e uma imagem de capa\n• Substituir música de fundo: Substitua ou misture a faixa de áudio de um vídeo\n\nUse as ferramentas essenciais gratuitamente. O Pro permanente libera recursos avançados e remove anúncios. Assista a um anúncio premiado até o fim para ganhar pontos. Acumule 30 pontos e troque-os por 1 hora de uso do modo de linha de comando.\n\nPolítica de privacidade\nEste app processa localmente no seu dispositivo as mídias selecionadas por você e não envia o conteúdo para os servidores do desenvolvedor. O app contém Google Mobile Ads; o tratamento de dados de publicidade segue as políticas do Google e as suas escolhas de consentimento. Consulte a política de privacidade on-line para ver todos os detalhes.\n\nAviso de marca registrada e ausência de vínculo\nEste aplicativo desenvolvido de forma independente não é um produto oficial do FFmpeg e não é endossado nem patrocinado por seus mantenedores. FFmpeg é uma marca registrada de Fabrice Bellard. As demais marcas pertencem aos respectivos proprietários.",
       "features": [
-        "Converta entre MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV e mais",
-        "Compressão de vídeo, ajuste de velocidade, mesclagem e mixagem de música de fundo",
-        "Modo de linha de comando FFmpeg integrado com modelos reutilizáveis",
-        "Processamento 100% local no dispositivo — arquivos de mídia nunca saem do celular",
-        "Histórico de processamento e gerenciamento flexível de pastas de saída"
+        "Conversão de vídeo: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Compressão de vídeo: Reduza o tamanho mantendo a qualidade",
+        "Vídeo para áudio: MP3, AAC, FLAC, WAV",
+        "Unir vídeos: Combine vários vídeos em um só arquivo",
+        "Ajuste de velocidade: Altere a velocidade de 0,25x a 4,0x",
+        "Áudio para vídeo: Crie um vídeo usando áudio e uma imagem de capa",
+        "Substituir música de fundo: Substitua ou misture a faixa de áudio de um vídeo"
       ],
       "privacyNote": "Toda a transcodificação de vídeo, áudio e imagem ocorre localmente via bibliotecas dinâmicas do FFmpeg. Software independente; não afiliado ao projeto oficial FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Kit profissional de diagnóstico e solução de problemas de rede para Android.",
-      "description": "Diagnostique problemas de Wi-Fi e rede móvel em segundos com autodiagnóstico em camadas com um toque, gráficos de Ping contínuo em tempo real, comparação de DNS, Traceroute, escaneamento de portas TCP, verificações HTTP/TLS e descoberta de dispositivos na LAN.",
+      "tagline": "Diagnóstico com um toque · Ferramentas de rede",
+      "description": "Diagnóstico com um toque\nTesta automaticamente a conexão física, a qualidade do Wi-Fi, o gateway, o DNS, o IPv4/IPv6, o handshake TCP e a conectividade HTTPS.\n\nFerramentas de rede\n• Ping · DNS · Rastreamento · Monitoramento contínuo de rota (MTR)\n• Varredura de portas · HTTPS/TLS · DNS criptografado: DoH/DoT · Descoberta da MTU do caminho\n• Analisador de canais Wi‑Fi · Descoberta de dispositivos na LAN · Teste de velocidade\n\nExamina os pontos de acesso próximos e o uso dos canais. Os resultados dependem das permissões e dos limites de varredura do Android.\n\nHistórico e registros · Destinos de diagnóstico predefinidos · Ocultar informações privadas",
       "features": [
-        "Diagnóstico automático de falhas de rede em camadas com um toque",
-        "Ping contínuo em tempo real com gráficos interativos de latência",
-        "Comparação de resolução DNS, Traceroute e scanner de portas TCP",
-        "Inspeção de certificados HTTP/TLS e tempo de resposta",
-        "Análise de sinal Wi-Fi e scanner de dispositivos na rede local (LAN)"
+        "Ping · DNS · Rastreamento · Monitoramento contínuo de rota (MTR)",
+        "Varredura de portas · HTTPS/TLS · DNS criptografado: DoH/DoT · Descoberta da MTU do caminho",
+        "Analisador de canais Wi‑Fi · Descoberta de dispositivos na LAN · Teste de velocidade"
       ],
       "privacyNote": "Os testes de rede são iniciados apenas por você e executados diretamente do seu dispositivo. Os registros de diagnóstico ficam no dispositivo, a menos que você os exporte ou compartilhe manualmente."
     },
     "pdfcompressor": {
-      "name": "Compressor e Kit PDF",
-      "tagline": "Compressor de PDF privado 100% local e editor de PDF completo.",
-      "description": "Comprima PDFs para um tamanho alvo ou em lote, junte, divida, extraia e organize páginas, converta Imagem para PDF ou PDF para Imagem, proteja, desbloqueie, adicione marcas d'água ou números de página e remova metadados — tudo offline.",
+      "name": "Compressor de PDF",
+      "tagline": "Reduza o tamanho do PDF mantendo o texto nítido",
+      "description": "Compressor de PDF & Ferramentas\nReduza o tamanho do PDF mantendo o texto nítido\n\nSeus arquivos PDF são processados localmente no seu dispositivo e nunca são enviados aos nossos servidores.\n\n• Comprimir PDF — Reduza o tamanho com inteligência\n• Comprimir em lote — Comprima vários PDFs em sequência\n• Juntar PDF — Combine vários PDFs em um só\n• Dividir PDF — Divida por intervalos de páginas\n• Extrair páginas — Crie um PDF com páginas escolhidas\n• Organizar — Reordenar, girar, duplicar\n• Imagem → PDF — Converta fotos em PDF\n• PDF → Imagem — Exporte páginas como JPG ou PNG\n• Extrair imagens — Salve fotos incorporadas no PDF\n• Proteger — Criptografe o PDF com senha\n• Desbloquear — Remova senha conhecida\n• Marca d'água — Adicione carimbo de texto ou imagem\n• Numerar páginas — Numere cada página com precisão\n• Remover metadados — Inspecione e limpe dados do PDF\n\nSeus documentos permanecem no dispositivo. Todas as ferramentas de PDF e imagem funcionam offline.",
       "features": [
-        "Compressão inteligente de PDF com tamanho alvo e modo em lote",
-        "Juntar, dividir, extrair, reordenar e excluir páginas PDF",
-        "Imagem para PDF, PDF para Imagem e extração de imagens incorporadas",
-        "Proteger com senha, desbloquear, marca d'água e numeração de páginas",
-        "Remova metadados sensíveis de PDF com processamento 100% local"
+        "Comprimir PDF — Reduza o tamanho com inteligência",
+        "Comprimir em lote — Comprima vários PDFs em sequência",
+        "Juntar PDF — Combine vários PDFs em um só",
+        "Dividir PDF — Divida por intervalos de páginas",
+        "Extrair páginas — Crie um PDF com páginas escolhidas",
+        "Organizar — Reordenar, girar, duplicar",
+        "Imagem → PDF — Converta fotos em PDF",
+        "PDF → Imagem — Exporte páginas como JPG ou PNG"
       ],
       "privacyNote": "Seus PDFs e imagens são processados exclusivamente no seu dispositivo Android e nunca são enviados para nenhum servidor do desenvolvedor."
     },
     "photocompressor": {
-      "name": "Compressor de Fotos",
-      "tagline": "Comprima, redimensione e converta fotos offline sem nenhum upload.",
-      "description": "Reduza o tamanho dos arquivos de foto preservando a qualidade visual, redimensione dimensões ou converta entre JPEG, PNG e WebP totalmente offline para que suas fotos pessoais nunca saiam do dispositivo.",
+      "name": "Comprimir e reduzir fotos",
+      "tagline": "Comprima, redimensione e converta fotos para economizar espaço.",
+      "description": "Salve e compartilhe suas fotos com mais facilidade usando Comprimir e reduzir fotos.\n\n• Ajuste a qualidade da compressão.\n• Defina o tamanho desejado em KB ou MB.\n• Redimensione por dimensões ou porcentagem.\n• Processe várias fotos selecionadas.\n• Converta para JPEG, PNG, WebP e outros formatos disponíveis.\n• Visualize os resultados e o histórico.\n\nAs fotos são processadas no seu dispositivo. Para imagens estáticas; formatos avançados dependem da versão do Android e do dispositivo. O tamanho desejado pode reduzir a resolução. Os resultados variam conforme a imagem e as configurações.\n\nContém anúncios, análise de uso e relatórios de falhas. Não exige conta.\n\nContato: anheiyouxia@gmail.com",
       "features": [
-        "Compressão rápida individual e em lote com controle de qualidade",
-        "Redimensione fotos por dimensões personalizadas ou porcentagem",
-        "Converta formatos de imagem entre JPEG, PNG e WebP",
-        "Pré-visualização do tamanho do arquivo antes e depois",
-        "Processamento 100% offline sem uploads para a nuvem"
+        "Ajuste a qualidade da compressão.",
+        "Defina o tamanho desejado em KB ou MB.",
+        "Redimensione por dimensões ou porcentagem.",
+        "Processe várias fotos selecionadas.",
+        "Converta para JPEG, PNG, WebP e outros formatos disponíveis.",
+        "Visualize os resultados e o histórico."
       ],
       "privacyNote": "As fotos selecionadas são comprimidas e redimensionadas localmente no seu dispositivo. As fotos originais permanecem intactas, a menos que você escolha excluí-las."
     },
     "videocompressor": {
-      "name": "Compressor de Vídeo",
-      "tagline": "Reduza o tamanho dos vídeos localmente mantendo seus vídeos privados.",
-      "description": "Comprima rapidamente vídeos grandes para economizar espaço de armazenamento ou compartilhar facilmente em aplicativos de mensagens. Ajuste resolução, taxa de bits e predefinições de qualidade com codificação rápida no dispositivo.",
+      "name": "Compressor de Vídeos",
+      "tagline": "Comprima vídeos no celular e compartilhe facilmente.",
+      "description": "O Compressor de Vídeos ajuda você a reduzir o tamanho dos arquivos diretamente no seu celular Android. A análise e a conversão são feitas localmente, por isso os vídeos selecionados não são enviados para um servidor do desenvolvedor. Escolha entre Alta qualidade, Equilibrado e Tamanho menor no modo rápido, com resolução Original, 1080P, 720P ou 480P. Defina um tamanho de destino e veja a estimativa do arquivo final, a redução esperada e orientações sobre a qualidade. Use predefinições para WhatsApp, Discord, Gmail ou Outlook, Instagram, TikTok, X e WeChat. Corte o início ou o fim do vídeo, altere a velocidade de reprodução ou extraia o áudio AAC como arquivo M4A. Você pode manter o áudio original, recodificá-lo para AAC ou removê-lo. A compressão em lote permite selecionar vários vídeos e aplicar a mesma predefinição. As opções avançadas permitem ajustar taxa de quadros, taxa de bits de vídeo e áudio e escolher H.264 ou H.265/HEVC quando o dispositivo for compatível. As tarefas podem continuar em segundo plano, com progresso, cancelamento, limpeza segura, reprodução, compartilhamento e histórico local. A versão gratuita mantém a compressão principal disponível e pode exibir anúncios. O Video Compressor Pro é uma compra única, sem assinatura, que remove os anúncios e libera controles avançados. O processamento de vídeo não exige conexão com a internet. Consulte a política de privacidade para saber mais sobre anúncios, análises, relatórios de falhas e cobrança do Google Play.",
       "features": [
         "Compressão com predefinições ou resolução e taxa de bits personalizadas",
         "Estime o tamanho do arquivo de saída antes de comprimir",
@@ -162,43 +167,22 @@
       "privacyNote": "A compressão de vídeo é feita inteiramente no seu dispositivo. Nenhum arquivo de vídeo ou miniatura é enviado para servidores do desenvolvedor."
     },
     "video2mp3": {
-      "name": "Vídeo para MP3",
-      "tagline": "Extraia áudio MP3 nítido de qualquer vídeo com privacidade no seu dispositivo.",
-      "description": "Transforme vídeos em arquivos de áudio MP3 de alta qualidade em segundos. Escolha a taxa de bits, corte trechos de áudio e salve diretamente no seu dispositivo com processamento 100% local.",
+      "name": "Vídeo para MP3: extrair áudio",
+      "tagline": "Extraia, corte e converta o áudio dos seus vídeos no dispositivo.",
+      "description": "Extraia o áudio dos vídeos que estão no seu dispositivo e salve no formato ideal para você. Escolha um vídeo, ajuste as opções e crie um arquivo de áudio em poucos passos.\n\n• Formatos de saída: MP3, M4A, WAV, FLAC, OGG, OPUS e MKA. Você também pode copiar a faixa de áudio original sem codificá-la novamente. Nesse modo, os dados da faixa são preservados e o contêiner de saída varia conforme a codificação original.\n\n• Na conversão com codificação, escolha a taxa de bits (incluindo 32, 48, 64 e 96 kb/s), a taxa de amostragem e mono ou estéreo.\n\n• Escolha e corte o trecho desejado. Ao codificar o áudio novamente, você pode ajustar o volume e aplicar fade-in ou fade-out.\n\n• Consulte o histórico de conversões e salve ou compartilhe os arquivos gerados.\n\nA conversão do vídeo acontece no seu dispositivo, sem precisar enviar o vídeo. A interface está disponível em vários idiomas.\n\nPara começar, selecione um vídeo, escolha o formato e as opções desejadas e salve o áudio quando a conversão terminar.",
       "features": [
-        "Extração rápida de áudio de vídeo para MP3",
-        "Opções personalizáveis de taxa de bits e qualidade de áudio",
-        "Suporta MP4, MKV, AVI, MOV e mais contêineres de vídeo",
-        "Interface limpa e leve com salvamento instantâneo",
-        "Processamento 100% local — sem necessidade de internet"
+        "Na conversão com codificação, escolha a taxa de bits (incluindo 32, 48, 64 e 96 kb/s), a taxa de amostragem e mono ou estéreo.",
+        "Escolha e corte o trecho desejado. Ao codificar o áudio novamente, você pode ajustar o volume e aplicar fade-in ou fade-out.",
+        "Consulte o histórico de conversões e salve ou compartilhe os arquivos gerados."
       ],
       "privacyNote": "A extração de áudio funciona totalmente offline no seu dispositivo. Seus arquivos de vídeo e áudio nunca saem do celular."
     },
-    "screentranslator": {
-      "name": "Tradutor de Tela",
-      "tagline": "Tradução de texto na tela em tempo real com mecanismos Offline, Nuvem e IA.",
-      "description": "Traduza textos diretamente na tela em jogos, quadrinhos, aplicativos e páginas da web com uma bolha flutuante. Alterne com flexibilidade entre OCR/tradução 100% offline no dispositivo, APIs na nuvem e mecanismos de tradução por IA.",
-      "features": [
-        "Sobreposição flutuante para tradução instantânea em tempo real",
-        "Escolha flexível de mecanismo: Offline local, API na nuvem ou IA",
-        "Reconhecimento de texto OCR local preciso em vários sistemas de escrita",
-        "Modos de seleção de área e tradução em tela cheia",
-        "Funciona perfeitamente em aplicativos, jogos e navegadores"
-      ],
-      "privacyNote": "A captura de tela ocorre apenas quando você aciona a tradução. No modo Offline, o OCR e a tradução ficam 100% no dispositivo; se escolher mecanismos na Nuvem ou IA, apenas o texto reconhecido é enviado ao provedor escolhido."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Transforme tarefas de inglês e textos em vídeos MP4 de leitura acompanhada.",
-      "description": "Crie áudios e vídeos MP4 envolventes de leitura acompanhada em inglês a partir de qualquer texto ou tarefa escolar, com destaque palavra por palavra e repetição frase por frase para uma prática eficaz do idioma.",
-      "features": [
-        "Converta textos e tarefas de inglês em vídeos MP4 de leitura acompanhada",
-        "Destaque sincronizado palavra por palavra estilo karaokê",
-        "Modo de repetição frase por frase para prática de shadowing",
-        "Velocidade de fala, pausas e estilo de legendas personalizáveis",
-        "Exporte vídeos MP4 localmente para compartilhar e estudar offline"
-      ],
-      "privacyNote": "O texto inserido e os vídeos MP4 gerados são armazenados localmente no seu dispositivo. Nenhum texto ou vídeo exportado é coletado por servidores do desenvolvedor."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

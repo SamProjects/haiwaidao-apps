@@ -40,7 +40,8 @@
     "documents": "Mga Dokumento at PDF",
     "network": "Mga Tool sa Network",
     "productivity": "Produktibidad",
-    "education": "Edukasyon"
+    "education": "Edukasyon",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Bumalik sa Lahat ng App",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "All-in-one na lokal na audio at video transcoder na may custom na FFmpeg CLI.",
-      "description": "Pinapagana ng ffmpeg-kit-next, ang maraming-gamit na Android utility na ito ay nagbibigay-daan sa iyong mag-convert, mag-compress, kumuha ng audio, mag-adjust ng bilis, magsama ng mga clip, at magpatakbo ng mga custom na FFmpeg command nang ganap na offline sa iyong device.",
+      "name": "Pang-convert ng Media FFmpeg",
+      "tagline": "Mag-convert, mag-compress, magsama ng video at kumuha ng audio gamit ang FFmpeg.",
+      "description": "Gawin ang pang-araw-araw na gawain sa video at audio sa iisang tool. Pumili ng file, itakda ang format, resolution at bitrate, at tingnan ang progreso at history.\n\n• Pag-convert ng video: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Pag-compress ng video: Bawasan ang laki habang pinapanatili ang kalidad\n• Video patungong audio: MP3, AAC, FLAC, WAV\n• Pagsamahin ang mga video: Pagsamahin ang maraming video sa isang file\n• Pag-adjust ng bilis: Baguhin ang bilis mula 0.25x hanggang 4.0x\n• Audio patungong video: Gumawa ng video mula sa audio at cover image\n• Palitan ang background music: Palitan o i-mix ang audio track ng video\n\nGamitin nang libre ang mahahalagang tool. Ina-unlock ng Panghabambuhay na Pro ang mga advanced na workflow at inaalis ang mga ad. Manood ng rewarded ad hanggang matapos para makakuha ng puntos. Kapag nakaipon ng 30 puntos, i-redeem ang mga ito para sa 1 oras na paggamit ng command-line mode.\n\nPatakaran sa privacy\nLokal na pinoproseso ng app na ito sa iyong device ang media na pinili mo at hindi nito ina-upload ang nilalaman ng media sa mga server ng developer. May Google Mobile Ads ang app; ang pagproseso ng data para sa advertising ay napapailalim sa mga patakaran ng Google at sa mga pinili mong pahintulot. Tingnan ang online na patakaran sa privacy para sa buong detalye.\n\nPaunawa sa trademark at kawalan ng kaugnayan\nAng app na ito na malayang binuo ay hindi opisyal na produkto ng FFmpeg at hindi ineendorso o iniisponsoran ng mga tagapangasiwa nito. Ang FFmpeg ay trademark ni Fabrice Bellard. Ang iba pang trademark ay pag-aari ng kani-kanilang may-ari.",
       "features": [
-        "Mag-convert sa pagitan ng MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV at iba pa",
-        "Video compression, pagsasaayos ng bilis, pagsasama, at paghahalo ng background music",
-        "Built-in na custom FFmpeg command-line mode na may mga magagamit muli na template",
-        "100% lokal na pagproseso sa device — hindi kailanman umaalis sa iyong telepono ang mga media file",
-        "Kasaysayan ng pagproseso at nababaluktot na pamamahala ng output folder"
+        "Pag-convert ng video: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Pag-compress ng video: Bawasan ang laki habang pinapanatili ang kalidad",
+        "Video patungong audio: MP3, AAC, FLAC, WAV",
+        "Pagsamahin ang mga video: Pagsamahin ang maraming video sa isang file",
+        "Pag-adjust ng bilis: Baguhin ang bilis mula 0.25x hanggang 4.0x",
+        "Audio patungong video: Gumawa ng video mula sa audio at cover image",
+        "Palitan ang background music: Palitan o i-mix ang audio track ng video"
       ],
       "privacyNote": "Lahat ng video, audio, at image transcoding ay tumatakbo nang lokal sa pamamagitan ng FFmpeg dynamic libraries. Independiyenteng software; hindi kaakibat ng opisyal na proyektong FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Propesyonal na toolkit para sa Android network diagnostics at pag-troubleshoot.",
-      "description": "I-diagnose ang mga isyu sa Wi-Fi at mobile network sa loob ng ilang segundo gamit ang one-tap layered auto-diagnosis, real-time na tuloy-tuloy na Ping chart, paghahambing ng DNS lookup, Traceroute, TCP port scanning, mga pagsusuri sa HTTP/TLS, at pagtuklas ng LAN device.",
+      "tagline": "Isang-tap na pagsusuri · Mga tool sa network",
+      "description": "Isang-tap na pagsusuri\nAwtomatikong sinusuri ang pisikal na link, kalidad ng Wi-Fi, gateway, DNS, IPv4/IPv6, TCP handshake at koneksyon sa HTTPS.\n\nMga tool sa network\n• Ping test · Pag-resolve ng DNS · Traceroute · Tuloy-tuloy na pagsubaybay sa ruta (MTR)\n• Pag-scan ng port · HTTPS / TLS · Naka-encrypt na DNS: DoH / DoT · Pagtuklas sa MTU ng ruta\n• Analyzer ng Wi-Fi channel · Pagtuklas sa LAN · Pagsubok sa bilis\n\nSuriin ang mga kalapit na access point at paggamit ng channel. Nakadepende ang resulta ng pag-scan sa mga pahintulot at limitasyon sa pag-scan ng Android.\n\nKasaysayan at mga log · Mga preset na target ng pagsusuri · Pagtatakip ng pribadong datos",
       "features": [
-        "One-tap na layered automatic network fault diagnosis",
-        "Real-time na tuloy-tuloy na Ping na may interactive na latency chart",
-        "Paghahambing ng DNS resolution, Traceroute, at TCP port scanner",
-        "Inspeksyon ng HTTP/TLS certificate at oras ng pagtugon",
-        "Pagsusuri ng signal ng Wi-Fi at scanner ng local area network (LAN) device"
+        "Ping test · Pag-resolve ng DNS · Traceroute · Tuloy-tuloy na pagsubaybay sa ruta (MTR)",
+        "Pag-scan ng port · HTTPS / TLS · Naka-encrypt na DNS: DoH / DoT · Pagtuklas sa MTU ng ruta",
+        "Analyzer ng Wi-Fi channel · Pagtuklas sa LAN · Pagsubok sa bilis"
       ],
       "privacyNote": "Ikaw lamang ang nagsisimula ng mga network test at direktang tumatakbo ang mga ito mula sa iyong device. Nananatili sa iyong device ang mga diagnostic log maliban kung manu-mano mo itong i-export o ibahagi."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Pribado, 100% on-device na PDF compressor at kumpletong PDF editor.",
-      "description": "I-compress ang mga PDF sa target na laki ng file o nang maramihan, pagsamahin, hatiin, kunin at ayusin ang mga pahina, i-convert ang Larawan sa PDF o PDF sa Larawan, protektahan, i-unlock, magdagdag ng watermark o numero ng pahina, at alisin ang metadata — lahat ay offline.",
+      "name": "PDF Compressor at Mga PDF Tool",
+      "tagline": "Paliitin ang laki ng PDF habang pinananatiling malinaw ang teksto",
+      "description": "PDF Compressor at Mga PDF Tool\nPaliitin ang laki ng PDF habang pinananatiling malinaw ang teksto\n\nLokal na pinoproseso sa iyong device ang mga PDF file mo at hindi kailanman ina-upload sa aming mga server.\n\n• I-compress ang PDF — Matalinong paliitin ang PDF\n• Maramihang Compress — Sunod-sunod na i-compress ang mga PDF\n• Pagsamahin ang PDF — Pagsamahin ang maraming PDF\n• Hatiin ang PDF — Hatiin ayon sa saklaw ng pahina\n• Kunin ang Mga Pahina — Pumili ng pahina para sa bagong PDF\n• Ayusin — Ayusin ang sunod, ikot, kopya\n• Larawan → PDF — Gawing PDF ang mga larawan\n• PDF → Larawan — I-export ang pahina bilang JPG o PNG\n• Kunin ang Mga Larawan — I-save ang naka-embed na larawan sa PDF\n• Protektahan — I-encrypt ang PDF gamit ang password\n• I-unlock — Alisin ang alam na password\n• Watermark — Maglagay ng teksto o larawang tatak\n• Numero ng Pahina — Lagyan ng maayos na numero ang bawat pahina\n• Alisin ang Metadata — Suriin at burahin ang mga PDF tag\n\nNananatili sa device mo ang iyong mga dokumento. Gumagana offline ang lahat ng PDF at image tool.",
       "features": [
-        "Matalinong PDF compression na may target na laki ng file at batch mode",
-        "Pagsamahin, hatiin, kunin, ayusin muli, at burahin ang mga pahina ng PDF",
-        "Larawan sa PDF, PDF sa Larawan, at pagkuha ng naka-embed na larawan",
-        "Proteksyon ng password, pag-unlock, watermark, at paglalagay ng numero ng pahina",
-        "Alisin ang sensitibong PDF metadata na may 100% lokal na pagproseso"
+        "I-compress ang PDF — Matalinong paliitin ang PDF",
+        "Maramihang Compress — Sunod-sunod na i-compress ang mga PDF",
+        "Pagsamahin ang PDF — Pagsamahin ang maraming PDF",
+        "Hatiin ang PDF — Hatiin ayon sa saklaw ng pahina",
+        "Kunin ang Mga Pahina — Pumili ng pahina para sa bagong PDF",
+        "Ayusin — Ayusin ang sunod, ikot, kopya",
+        "Larawan → PDF — Gawing PDF ang mga larawan",
+        "PDF → Larawan — I-export ang pahina bilang JPG o PNG"
       ],
       "privacyNote": "Ang iyong mga PDF at larawan ay eksklusibong pinoproseso sa iyong Android device at hindi kailanman ina-upload sa anumang server ng developer."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "I-compress, i-resize, at i-convert ang mga larawan nang offline nang walang upload.",
-      "description": "Paliitin ang laki ng file ng larawan habang pinapanatili ang kalidad ng imahe, i-resize ang mga dimensyon, o i-convert sa pagitan ng JPEG, PNG, at WebP nang ganap na offline upang hindi kailanman umalis sa iyong device ang iyong mga personal na larawan.",
+      "name": "Paliitin ang mga Larawan",
+      "tagline": "I-compress, i-resize at i-convert ang mga larawan para makatipid ng espasyo.",
+      "description": "Mas madaling mag-save at magbahagi ng mga larawan sa Paliitin ang mga Larawan.\n\n• Ayusin ang kalidad ng compression.\n• Pumili ng target na laki ng file sa KB o MB.\n• Baguhin ang laki ayon sa sukat o porsiyento.\n• Iproseso ang maraming napiling larawan.\n• I-convert sa JPEG, PNG, WebP at iba pang available na format.\n• Tingnan ang preview ng resulta at history.\n\nPinoproseso ang mga larawan sa iyong device. Para sa mga larawang hindi gumagalaw; nakadepende ang advanced format sa bersyon ng Android at device. Maaaring bumaba ang resolution para sa target na laki. Nag-iiba ang resulta ayon sa larawan at setting.\n\nMay mga ad, analytics ng paggamit at pag-uulat ng crash. Hindi kailangan ng account.\n\nMakipag-ugnayan: anheiyouxia@gmail.com",
       "features": [
-        "Mabilis na isahan at maramihang photo compression na may kontrol sa kalidad",
-        "I-resize ang mga larawan ayon sa custom na dimensyon o porsyento",
-        "I-convert ang format ng larawan sa pagitan ng JPEG, PNG, at WebP",
-        "Preview ng laki ng file bago at pagkatapos",
-        "100% offline na pagproseso nang walang cloud upload"
+        "Ayusin ang kalidad ng compression.",
+        "Pumili ng target na laki ng file sa KB o MB.",
+        "Baguhin ang laki ayon sa sukat o porsiyento.",
+        "Iproseso ang maraming napiling larawan.",
+        "I-convert sa JPEG, PNG, WebP at iba pang available na format.",
+        "Tingnan ang preview ng resulta at history."
       ],
       "privacyNote": "Ang mga napiling larawan ay kino-compress at nire-resize nang lokal sa iyong device. Nananatiling hindi nagagalaw ang mga orihinal na larawan maliban kung pipiliin mong burahin ang mga ito."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Paliitin ang laki ng video file nang lokal habang pinananatiling pribado ang iyong mga video.",
-      "description": "Mabilis na i-compress ang malalaking video upang makatipid ng storage o madaling maibahagi sa mga messaging app. I-adjust ang resolution, bitrate, at quality preset gamit ang mabilis na on-device encoding.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Preset at custom na compression ng resolution at bitrate",
         "Tantyahin ang laki ng output file bago mag-compress",
@@ -162,43 +167,21 @@
       "privacyNote": "Ang video compression ay ganap na isinasagawa sa iyong device. Walang video file o thumbnail na ina-upload sa mga server ng developer."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Kumuha ng malinaw na MP3 audio mula sa anumang video nang pribado sa iyong device.",
-      "description": "Gawing de-kalidad na MP3 audio file ang mga video sa loob ng ilang segundo. Pumili ng bitrate, mag-trim ng mga bahagi ng audio, at direktang i-save sa iyong device na may 100% lokal na pagproseso.",
+      "name": "Kunin ang MP3 audio sa video",
+      "tagline": "Kunin ang audio sa video, i-trim, ayusin ang volume, at ibahagi.",
+      "description": "Ihiwalay ang musika, usapan, o iba pang tunog mula sa video sa iyong device at i-save bilang audio file. Pumili ng video at mag-export sa MP3, M4A, WAV, FLAC, OGG, OPUS, o MKA. Sa device ginagawa ang conversion, kaya hindi kailangang i-upload ang video para ma-convert.\n\n• Orihinal na audio: kung suportado, direktang kinokopya ang audio track nang walang muling pag-encode. Nananatili ang data ng track at pinipili ang format ng output file ayon sa encoding ng pinagmulan.\n• Sa muling pag-encode, piliin ang bitrate (halimbawa, 32, 48, 64, o 96 kbps), sample rate, at mono o stereo.\n• Itakda ang simula at dulo para kunin ang bahaging kailangan. Sa muling pag-encode inilalapat ang pag-aayos ng volume at mga fade-in/fade-out effect.\n• I-save o ibahagi ang resulta at tingnan ang history ng conversion.\n\nPiliin ang video → ayusin ang mga setting → i-save o ibahagi ang audio. May iba't ibang wika ang interface ng app para mas madaling gamitin at ayusin ang iyong mga file.",
       "features": [
-        "Mabilis na pagkuha ng audio mula sa video patungong MP3",
-        "Nako-customize na audio bitrate at mga opsyon sa kalidad",
-        "Sumusuporta sa MP4, MKV, AVI, MOV, at iba pang video container",
-        "Malinis at magaan na interface na may agarang pag-save",
-        "100% lokal na pagproseso — hindi kailangan ng internet para sa conversion"
+        "Sa muling pag-encode, piliin ang bitrate (halimbawa, 32, 48, 64, o 96 kbps), sample rate, at mono o stereo.",
+        "I-save o ibahagi ang resulta at tingnan ang history ng conversion."
       ],
       "privacyNote": "Ang pagkuha ng audio ay tumatakbo nang ganap na offline sa iyong device. Hindi kailanman umaalis sa iyong telepono ang iyong mga video at audio file."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Real-time na pagsasalin ng teksto sa screen gamit ang Offline, Cloud, at AI engine.",
-      "description": "Isalin ang teksto nang direkta sa iyong screen sa mga laro, komiks, app, at web page gamit ang floating bubble. Lumipat nang malaya sa pagitan ng 100% offline na on-device OCR/translation, Cloud API, at mga AI translation engine.",
-      "features": [
-        "Floating overlay para sa agarang real-time na pagsasalin sa screen",
-        "Nababaluktot na pagpili ng engine: Offline sa device, Cloud API, o AI",
-        "Tumpak na on-device OCR text recognition sa maraming sistema ng pagsulat",
-        "Mga mode ng pagsasalin para sa piling bahagi at buong screen",
-        "Gumagana nang maayos sa mga app, laro, at browser"
-      ],
-      "privacyNote": "Nagaganap lamang ang screen capture kapag aktibo mong sinimulan ang pagsasalin. Sa Offline mode, 100% sa device nananatili ang OCR at pagsasalin; kung pipiliin mo ang Cloud o AI engine, tanging ang nakilalang teksto lamang ang ipinapadala sa napili mong translation provider."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Gawing read-along MP4 video na may word highlighting ang English homework at teksto.",
-      "description": "Gumawa ng nakakaengganyong English read-along audio at MP4 video mula sa anumang teksto o takdang-aralin, na may salita-por-salitang pag-highlight at paulit-ulit na pangungusap para sa epektibong pagsasanay sa wika.",
-      "features": [
-        "I-convert ang mga tekstong Ingles at takdang-aralin sa read-along MP4 video",
-        "Naka-sync na salita-por-salitang pag-highlight na parang karaoke",
-        "Sentence-by-sentence repeat mode para sa pagsasanay ng pagbigkas",
-        "Nako-customize na bilis ng pagsasalita, mga paghinto, at malinaw na estilo ng subtitle",
-        "I-export ang mga MP4 video nang lokal para sa madaling pagbabahagi at offline na pag-aaral"
-      ],
-      "privacyNote": "Ang inilagay na teksto at nabuong MP4 video ay nakaimbak nang lokal sa iyong device. Walang teksto ng takdang-aralin o na-export na video ang kinokolekta ng mga server ng developer."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

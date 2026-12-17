@@ -40,7 +40,8 @@
     "documents": "Dokumen & PDF",
     "network": "Alat Rangkaian",
     "productivity": "Produktiviti",
-    "education": "Pendidikan"
+    "education": "Pendidikan",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Kembali ke Semua Aplikasi",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Transkoder Media (FFmpeg)",
-      "tagline": "Transkoder audio & video setempat serba lengkap dengan CLI FFmpeg tersuai.",
-      "description": "Dikuasakan oleh ffmpeg-kit-next, utiliti Android serba boleh ini membolehkan anda menukar, memampatkan, mengekstrak audio, melaras kelajuan, menggabungkan klip dan menjalankan arahan FFmpeg tersuai sepenuhnya luar talian pada peranti anda.",
+      "name": "Penukar Video & Audio FFmpeg",
+      "tagline": "Tukar, mampat dan gabungkan video, ekstrak audio serta guna arahan FFmpeg.",
+      "description": "Satukan tugasan video dan audio harian dalam satu alat. Pilih fail, tetapkan format output, resolusi dan kadar bit, kemudian lihat kemajuan dan sejarah.\n\n• Penukaran video: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Pemampatan video: Kurangkan saiz sambil mengekalkan kualiti\n• Video kepada audio: MP3, AAC, FLAC, WAV\n• Gabungkan video: Gabungkan beberapa video menjadi satu fail\n• Pelarasan kelajuan: Ubah kelajuan daripada 0.25x hingga 4.0x\n• Audio kepada video: Cipta video daripada audio dan imej muka depan\n• Ganti muzik latar: Ganti atau adun trek audio video\n\nGunakan alat penting secara percuma. Pro Kekal membuka aliran kerja lanjutan dan mengalih keluar iklan. Tonton iklan ganjaran hingga selesai untuk memperoleh mata. Kumpulkan 30 mata untuk ditebus bagi hak menggunakan mod baris perintah selama 1 jam.\n\nDasar privasi\nAplikasi ini memproses media yang anda pilih secara setempat pada peranti anda dan tidak memuat naik kandungan media ke pelayan pembangun. Aplikasi ini mengandungi Google Mobile Ads; pemprosesan data pengiklanan tertakluk pada dasar Google dan pilihan persetujuan anda. Lihat dasar privasi dalam talian untuk butiran lengkap.\n\nNotis tanda dagangan dan ketiadaan hubungan\nAplikasi yang dibangunkan secara bebas ini bukan produk rasmi FFmpeg dan tidak disokong atau ditaja oleh penyelenggaranya. FFmpeg ialah tanda dagangan Fabrice Bellard. Tanda dagangan lain milik pemilik masing-masing.",
       "features": [
-        "Tukar antara MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV dan banyak lagi",
-        "Pemampatan video, pelarasan kelajuan, penggabungan dan adunan muzik latar",
-        "Mod baris arahan FFmpeg tersuai terbina dalam dengan templat boleh guna semula",
-        "100% pemprosesan setempat pada peranti — fail media tidak pernah meninggalkan telefon anda",
-        "Sejarah pemprosesan dan pengurusan folder output yang fleksibel"
+        "Penukaran video: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Pemampatan video: Kurangkan saiz sambil mengekalkan kualiti",
+        "Video kepada audio: MP3, AAC, FLAC, WAV",
+        "Gabungkan video: Gabungkan beberapa video menjadi satu fail",
+        "Pelarasan kelajuan: Ubah kelajuan daripada 0.25x hingga 4.0x",
+        "Audio kepada video: Cipta video daripada audio dan imej muka depan",
+        "Ganti muzik latar: Ganti atau adun trek audio video"
       ],
       "privacyNote": "Semua transkod video, audio dan imej dijalankan secara setempat melalui pustaka dinamik FFmpeg. Perisian bebas; tidak bergabung dengan projek rasmi FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Kit diagnostik & penyelesaian masalah rangkaian Android profesional.",
-      "description": "Diagnosis masalah Wi-Fi dan rangkaian mudah alih dalam beberapa saat dengan autodiagnosis berlapis satu ketikan, carta Ping berterusan masa nyata, perbandingan DNS, Traceroute, imbasan port TCP, semakan HTTP/TLS dan penemuan peranti LAN.",
+      "tagline": "Diagnostik satu sentuhan · Kit alat rangkaian",
+      "description": "Diagnostik satu sentuhan\nMenguji pautan fizikal, kualiti Wi-Fi, get laluan, DNS, IPv4/IPv6, jabat tangan TCP dan sambungan HTTPS secara automatik.\n\nKit alat rangkaian\n• Ujian ping · Carian DNS · Traceroute · Pemantauan laluan berterusan (MTR)\n• Imbas port · HTTPS / TLS · DNS disulitkan: DoH / DoT · Penemuan MTU laluan\n• Penganalisis saluran Wi-Fi · Penemuan LAN · Ujian kelajuan\n\nPeriksa titik akses berdekatan dan penggunaan saluran. Hasil imbasan bergantung pada kebenaran dan had imbasan Android.\n\nRiwayat dan log · Pratetap sasaran diagnostik · Penyamaran privasi",
       "features": [
-        "Diagnosis kerosakan rangkaian automatik berlapis satu ketikan",
-        "Ping berterusan masa nyata dengan carta kependaman interaktif",
-        "Perbandingan resolusi DNS, Traceroute dan pengimbas port TCP",
-        "Pemeriksaan sijil HTTP/TLS dan masa tindak balas",
-        "Analisis isyarat Wi-Fi dan pengimbas peranti rangkaian setempat (LAN)"
+        "Ujian ping · Carian DNS · Traceroute · Pemantauan laluan berterusan (MTR)",
+        "Imbas port · HTTPS / TLS · DNS disulitkan: DoH / DoT · Penemuan MTU laluan",
+        "Penganalisis saluran Wi-Fi · Penemuan LAN · Ujian kelajuan"
       ],
       "privacyNote": "Ujian rangkaian hanya dimulakan oleh anda dan dijalankan terus dari peranti anda. Log diagnostik kekal pada peranti anda melainkan anda mengeksport atau berkongsinya secara manual."
     },
     "pdfcompressor": {
-      "name": "Pemampat & Kit PDF",
-      "tagline": "Pemampat PDF peribadi 100% pada peranti dan editor PDF lengkap.",
-      "description": "Mampatkan PDF ke saiz sasaran atau secara berkelompok, gabung, pisah, ekstrak & susun halaman, tukar Imej ke PDF atau PDF ke Imej, lindungi, buka kunci, tambah tera air atau nombor halaman, serta buang metadata — semuanya luar talian.",
+      "name": "Pemampat PDF & Alat PDF",
+      "tagline": "Kecilkan saiz fail PDF sambil mengekalkan teks yang tajam",
+      "description": "Pemampat PDF & Alat PDF\nKecilkan saiz fail PDF sambil mengekalkan teks yang tajam\n\nFail PDF anda diproses secara setempat pada peranti anda dan tidak pernah dimuat naik ke pelayan kami.\n\n• Mampat PDF — Kecilkan saiz PDF dengan pintar\n• Mampat Berkelompok — Mampat beberapa PDF mengikut urutan\n• Gabung PDF — Satukan beberapa PDF menjadi satu\n• Pisah PDF — Asingkan mengikut julat halaman\n• Ekstrak Halaman — Pilih halaman ke PDF baharu\n• Susun Halaman — Susun semula, putar, salin\n• Imej → PDF — Tukar foto kepada PDF\n• PDF → Imej — Eksport halaman sebagai JPG atau PNG\n• Ekstrak Imej — Simpan foto terbenam daripada PDF\n• Lindungi — Sulitkan PDF dengan kata laluan\n• Buka Kunci — Buang kata laluan yang diketahui\n• Tanda Air — Tambah cop teks atau imej\n• Nombor Halaman — Nomborkan setiap halaman dengan kemas\n• Buang Metadata — Semak & bersihkan tag PDF\n\nDokumen anda kekal pada peranti anda. Semua alat PDF dan imej berfungsi di luar talian.",
       "features": [
-        "Pemampatan PDF pintar dengan saiz fail sasaran dan mod kelompok",
-        "Gabung, pisah, ekstrak, susun semula dan padam halaman PDF",
-        "Imej ke PDF, PDF ke Imej dan pengekstrakan imej terbenam",
-        "Perlindungan kata laluan, buka kunci, tera air dan penomboran halaman",
-        "Buang metadata PDF sensitif dengan 100% pemprosesan setempat"
+        "Mampat PDF — Kecilkan saiz PDF dengan pintar",
+        "Mampat Berkelompok — Mampat beberapa PDF mengikut urutan",
+        "Gabung PDF — Satukan beberapa PDF menjadi satu",
+        "Pisah PDF — Asingkan mengikut julat halaman",
+        "Ekstrak Halaman — Pilih halaman ke PDF baharu",
+        "Susun Halaman — Susun semula, putar, salin",
+        "Imej → PDF — Tukar foto kepada PDF",
+        "PDF → Imej — Eksport halaman sebagai JPG atau PNG"
       ],
       "privacyNote": "PDF dan imej anda diproses secara eksklusif pada peranti Android anda dan tidak pernah dimuat naik ke mana-mana pelayan pembangun."
     },
     "photocompressor": {
-      "name": "Pemampat Foto",
-      "tagline": "Mampat, ubah saiz dan tukar foto secara luar talian tanpa muat naik.",
-      "description": "Kurangkan saiz fail foto sambil mengekalkan kualiti visual, ubah dimensi atau tukar antara format JPEG, PNG dan WebP sepenuhnya luar talian supaya foto peribadi anda tidak pernah meninggalkan peranti.",
+      "name": "Mampat & Kecilkan Foto",
+      "tagline": "Mampatkan, ubah saiz dan tukar format foto untuk menjimatkan ruang.",
+      "description": "Simpan dan kongsi foto dengan lebih mudah menggunakan Mampat & Kecilkan Foto.\n\n• Laraskan kualiti pemampatan.\n• Pilih saiz fail sasaran dalam KB atau MB.\n• Ubah saiz mengikut dimensi atau peratus.\n• Proses beberapa foto yang dipilih serentak.\n• Tukar kepada JPEG, PNG, WebP dan format lain yang tersedia.\n• Lihat pratonton hasil dan sejarah pemampatan.\n\nFoto diproses pada peranti anda. Untuk imej pegun; sokongan format lanjutan bergantung pada versi Android dan peranti. Saiz sasaran boleh mengurangkan resolusi. Hasil berbeza mengikut imej dan tetapan.\n\nMengandungi iklan, analisis penggunaan dan laporan ranap. Akaun tidak diperlukan.\n\nHubungi: anheiyouxia@gmail.com",
       "features": [
-        "Pemampatan foto tunggal dan kelompok pantas dengan kawalan kualiti",
-        "Ubah saiz foto mengikut dimensi tersuai atau peratusan",
-        "Tukar format imej antara JPEG, PNG dan WebP",
-        "Pratonton saiz fail sebelum dan selepas",
-        "100% pemprosesan luar talian tanpa muat naik awan"
+        "Laraskan kualiti pemampatan.",
+        "Pilih saiz fail sasaran dalam KB atau MB.",
+        "Ubah saiz mengikut dimensi atau peratus.",
+        "Proses beberapa foto yang dipilih serentak.",
+        "Tukar kepada JPEG, PNG, WebP dan format lain yang tersedia.",
+        "Lihat pratonton hasil dan sejarah pemampatan."
       ],
       "privacyNote": "Foto yang dipilih dimampatkan dan diubah saiz secara setempat pada peranti anda. Foto asal kekal tidak disentuh melainkan anda memilih untuk memadamkannya."
     },
     "videocompressor": {
-      "name": "Pemampat Video",
-      "tagline": "Kecilkan saiz fail video secara setempat sambil mengekalkan privasi video anda.",
-      "description": "Mampatkan video besar dengan pantas untuk menjimatkan ruang storan atau berkongsi dengan mudah pada aplikasi pemesejan. Laraskan resolusi, kadar bit dan pratetap kualiti dengan pengekodan pantas pada peranti.",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Pemampatan pratetap serta resolusi & kadar bit tersuai",
         "Anggarkan saiz fail output sebelum memampatkan",
@@ -162,43 +167,21 @@
       "privacyNote": "Pemampatan video dilakukan sepenuhnya pada peranti anda. Tiada fail video atau lakaran kecil dimuat naik ke pelayan pembangun."
     },
     "video2mp3": {
-      "name": "Video ke MP3",
-      "tagline": "Ekstrak audio MP3 yang jelas daripada sebarang video secara peribadi pada peranti.",
-      "description": "Tukar video menjadi fail audio MP3 berkualiti tinggi dalam beberapa saat. Pilih kadar bit, potong segmen audio dan simpan terus ke peranti anda dengan 100% pemprosesan setempat.",
+      "name": "Video ke MP3 · Ekstrak Audio",
+      "tagline": "Ekstrak audio, potong, laras kelantangan dan simpan atau kongsi.",
+      "description": "Ekstrak muzik, percakapan atau bunyi lain daripada video pada peranti anda dan simpan sebagai fail audio berasingan. Pilih video, kemudian tukarkan kepada MP3, M4A, WAV, FLAC, OGG, OPUS atau MKA. Penukaran dilakukan pada peranti, jadi video tidak perlu dimuat naik untuk ditukar.\n\n• Audio asal: apabila disokong, trek audio disalin terus tanpa pengekodan semula. Data trek dikekalkan dan format fail output dipilih mengikut pengekodan sumber.\n• Laraskan hasil pengekodan semula: pilih kadar bit, contohnya 32, 48, 64 atau 96 kbps, kadar sampel dan mono atau stereo.\n• Tetapkan masa mula dan tamat untuk mengambil bahagian yang diperlukan. Pelarasan kelantangan dan kesan fade-in/fade-out digunakan semasa pengekodan semula.\n• Simpan hasil pada peranti atau kongsikannya, kemudian semak sejarah penukaran.\n\nCara menggunakannya: pilih video → tetapkan pilihan audio → simpan atau kongsi. Antara muka aplikasi tersedia dalam pelbagai bahasa untuk memudahkan penggunaan.",
       "features": [
-        "Pengekstrakan audio video ke MP3 yang pantas",
-        "Pilihan kadar bit dan kualiti audio boleh disesuaikan",
-        "Menyokong MP4, MKV, AVI, MOV dan lebih banyak bekas video",
-        "Antara muka bersih dan ringan dengan simpanan segera",
-        "100% pemprosesan setempat — tiada internet diperlukan"
+        "Laraskan hasil pengekodan semula: pilih kadar bit, contohnya 32, 48, 64 atau 96 kbps, kadar sampel dan mono atau stereo.",
+        "Simpan hasil pada peranti atau kongsikannya, kemudian semak sejarah penukaran."
       ],
       "privacyNote": "Pengekstrakan audio berjalan sepenuhnya luar talian pada peranti anda. Fail video dan audio anda tidak pernah meninggalkan telefon anda."
     },
-    "screentranslator": {
-      "name": "Penterjemah Skrin",
-      "tagline": "Terjemahan teks skrin masa nyata dengan enjin Luar Talian, Awan dan AI.",
-      "description": "Terjemah teks terus pada skrin anda dalam permainan, komik, aplikasi dan halaman web dengan gelembung terapung. Tukar secara fleksibel antara OCR/terjemahan 100% luar talian pada peranti, API Awan dan enjin terjemahan AI.",
-      "features": [
-        "Tindanan terapung untuk terjemahan skrin masa nyata segera",
-        "Pilihan enjin fleksibel: Luar Talian pada peranti, API Awan atau AI",
-        "Pengecaman teks OCR setempat yang tepat merentas pelbagai skrip",
-        "Mod pilihan kawasan dan terjemahan skrin penuh",
-        "Berfungsi lancar merentas aplikasi, permainan dan pelayar"
-      ],
-      "privacyNote": "Tangkapan skrin hanya berlaku apabila anda mencetuskan terjemahan secara aktif. Dalam mod Luar Talian, OCR dan terjemahan kekal 100% pada peranti; jika anda memilih enjin Awan atau AI, hanya teks yang dikenal pasti dihantar kepada penyedia pilihan anda."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Tukarkan kerja rumah & teks bahasa Inggeris kepada video MP4 baca-bersama.",
-      "description": "Cipta audio dan video MP4 baca-bersama bahasa Inggeris yang menarik daripada sebarang teks atau tugasan, lengkap dengan sorotan perkataan demi perkataan dan ulangan ayat demi ayat untuk latihan bahasa yang berkesan.",
-      "features": [
-        "Tukar petikan dan kerja rumah bahasa Inggeris kepada video MP4 baca-bersama",
-        "Sorotan perkataan demi perkataan disegerakkan ala karaoke",
-        "Mod ulangan ayat demi ayat untuk latihan shadowing",
-        "Kelajuan pertuturan, jeda dan gaya sari kata boleh disesuaikan",
-        "Eksport video MP4 secara setempat untuk perkongsian dan pembelajaran luar talian"
-      ],
-      "privacyNote": "Input teks dan video MP4 yang dijana disimpan secara setempat pada peranti anda. Tiada teks kerja rumah atau video yang dieksport dikumpulkan oleh pelayan pembangun."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

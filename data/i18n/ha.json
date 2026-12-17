@@ -40,7 +40,8 @@
     "documents": "Takardu & PDF",
     "network": "Kayan Aikin Sadarwa",
     "productivity": "Aiki & Ƙwazo",
-    "education": "Ilimi"
+    "education": "Ilimi",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Koma ga Duk Manhajoji",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Mai sauya sauti da bidiyo akan na'ura tare da FFmpeg CLI na musamman.",
-      "description": "Wanda ffmpeg-kit-next ke tallafawa, wannan kayan aikin Android yana ba ku damar sauyawa, matsewa, cire sauti, daidaita sauri, haɗa bidiyoyi, da gudanar da umarnin FFmpeg na musamman ba tare da intanet ba akan na'urarku.",
+      "name": "Media Transcoder (Uses FFmpeg)",
+      "tagline": "Convert, compress and merge videos, extract audio and run FFmpeg commands.",
+      "description": "Bring everyday video and audio tasks into one toolkit. Choose a file on your device, set its output format, resolution and bitrate, and follow progress and processing history.\n\n• Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video compression: Reduce size while retaining quality\n• Video to audio: MP3, AAC, FLAC, WAV\n• Merge videos: Combine multiple videos into one file\n• Speed adjustment: Change speed from 0.25x to 4.0x\n• Audio to video: Create a video from audio and cover art\n• Replace background music: Replace or mix a video audio track\n\nUse the essential tools for free. Pro Lifetime unlocks advanced workflows and removes ads. Earn points by fully watching rewarded ads. Accumulate 30 points to redeem one hour of command-line access.\n\nPrivacy policy\nThis app processes media files selected by you locally on your device and does not upload media content to the developer’s servers. The app includes Google Mobile Ads; advertising data processing is subject to Google’s policies and your consent choices. See the online policy for the full statement, data practices, and contact details.\n\nTrademark and non-affiliation notice\nThis independently developed app is not an official FFmpeg product and is not endorsed or sponsored by its maintainers. FFmpeg is a trademark of Fabrice Bellard. Other trademarks belong to their respective owners.",
       "features": [
-        "Sauya tsakanin MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV da sauransu",
-        "Matse bidiyo, daidaita sauri, haɗawa, da haɗa kiɗan bango",
-        "Yanayin umarnin FFmpeg na musamman tare da samfura masu sake amfani",
-        "100% aiki akan na'ura — fayilolin kafofin watsa labarai ba sa barin wayarku",
-        "Tarihin aiki da sarrafa babban fayil na fitarwa mai sauƙi"
+        "Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video compression: Reduce size while retaining quality",
+        "Video to audio: MP3, AAC, FLAC, WAV",
+        "Merge videos: Combine multiple videos into one file",
+        "Speed adjustment: Change speed from 0.25x to 4.0x",
+        "Audio to video: Create a video from audio and cover art",
+        "Replace background music: Replace or mix a video audio track"
       ],
       "privacyNote": "Dukkan sauya bidiyo, sauti, da hotuna yana gudana kai tsaye ta ɗakunan karatu na FFmpeg. Manhaja ce mai zaman kanta; ba ta da alaƙa da aikin FFmpeg na hukuma."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Kayan aikin binciken hanyar sadarwa da magance matsaloli na Android.",
-      "description": "Gano matsalolin Wi-Fi da hanyar sadarwar wayar hannu cikin daƙiƙu tare da binciken atomatik na taɓawa ɗaya, jadawalin Ping na lokaci-lokaci, kwatanta DNS, Traceroute, binciken tashar TCP, binciken HTTP/TLS, da gano na'urorin LAN.",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "Binciken matsalar hanyar sadarwa ta atomatik da taɓawa ɗaya",
-        "Ping na lokaci-lokaci mai ci gaba tare da jadawalin jinkiri",
-        "Kwatanta warwarewar DNS, Traceroute, da mai binciken tashar TCP",
-        "Binciken takardar shaidar HTTP/TLS da lokacin amsa",
-        "Nazarin siginar Wi-Fi da mai binciken na'urorin hanyar sadarwa ta gida (LAN)"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "Kai ne kawai ke fara gwaje-gwajen hanyar sadarwa kuma suna gudana kai tsaye daga na'urarku. Bayanan bincike suna nan akan na'urarku sai dai idan kun fitar ko raba su da kanku."
     },
     "pdfcompressor": {
-      "name": "Mai Matse PDF & Kayan Aiki",
-      "tagline": "Mai matse PDF mai sirri, 100% akan na'ura da cikakken editan PDF.",
-      "description": "Matse PDF zuwa girman fayil da ake so ko a rukuni, haɗa, raba, cire & tsara shafuka, sauya Hoto zuwa PDF ko PDF zuwa Hoto, kare da kalmar sirri, buɗe, ƙara alamar ruwa ko lambobin shafi, da cire metadata — duka ba tare da intanet ba.",
+      "name": "PDF Compressor & PDF Tools",
+      "tagline": "Reduce PDF file size while keeping text sharp",
+      "description": "PDF Compressor & PDF Tools\nReduce PDF file size while keeping text sharp\n\nYour PDF files are processed locally on your device and are never uploaded to our servers.\n\n• Compress PDF — Shrink PDF size smartly\n• Batch Compress — Compress multiple PDFs in sequence\n• Merge PDF — Combine multiple PDFs\n• Split PDF — Split by page ranges\n• Extract Pages — Pick pages into a new PDF\n• Organize — Reorder, rotate, duplicate\n• Image → PDF — Convert photos to PDF\n• PDF → Image — Export pages as JPG or PNG\n• Extract Images — Save embedded photos from PDF\n• Protect — Encrypt PDF with password\n• Unlock — Remove known password\n• Watermark — Add text or image stamp\n• Page Numbers — Number every page neatly\n• Remove Metadata — Inspect & strip PDF tags\n\nYour documents stay on your device. All PDF and image tools work offline.",
       "features": [
-        "Matsewar PDF mai wayo tare da girman fayil da aka nufa da yanayin rukuni",
-        "Haɗa, raba, cire, sake tsara, da goge shafukan PDF",
-        "Hoto zuwa PDF, PDF zuwa Hoto, da cire hotunan da ke ciki",
-        "Kariya ta kalmar sirri, buɗewa, alamar ruwa, da ƙara lambobin shafi",
-        "Cire metadata mai mahimmanci na PDF tare da 100% aiki akan na'ura"
+        "Compress PDF — Shrink PDF size smartly",
+        "Batch Compress — Compress multiple PDFs in sequence",
+        "Merge PDF — Combine multiple PDFs",
+        "Split PDF — Split by page ranges",
+        "Extract Pages — Pick pages into a new PDF",
+        "Organize — Reorder, rotate, duplicate",
+        "Image → PDF — Convert photos to PDF",
+        "PDF → Image — Export pages as JPG or PNG"
       ],
       "privacyNote": "Ana sarrafa PDF da hotunanku akan na'urarku ta Android ne kawai kuma ba a taɓa loda su zuwa wani sabar mai ƙirƙira ba."
     },
     "photocompressor": {
-      "name": "Mai Matse Hoto",
-      "tagline": "Matse, sauya girma, da sauya nau'in hotuna ba tare da intanet ba.",
-      "description": "Rage girman fayil ɗin hoto yayin kiyaye ingancin gani, sauya girma, ko sauya tsakanin nau'ikan JPEG, PNG, da WebP ba tare da intanet ba.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "Matse hoto ɗaya ko rukuni cikin sauri tare da sarrafa inganci",
-        "Sauya girman hotuna ta hanyar ma'auni na musamman ko kashi",
-        "Sauya nau'ikan hoto tsakanin JPEG, PNG, da WebP",
-        "Duba girman fayil kafin da bayan matsewa",
-        "100% aiki ba tare da intanet ba tare da rashin loda komai a gajimare"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "Ana matsewa da sauya girman hotunan da aka zaɓa kai tsaye akan na'urarku. Hotunan asali ba sa canzawa sai dai idan kun zaɓi goge su."
     },
     "videocompressor": {
-      "name": "Mai Matse Bidiyo",
-      "tagline": "Rage girman fayil ɗin bidiyo akan na'ura yayin kiyaye sirrin bidiyonku.",
-      "description": "Matse manyan bidiyoyi cikin sauri don adana sararin ajiya ko rabawa cikin sauƙi akan manhajojin saƙo. Daidaita ƙuduri, bitrate, da saitunan inganci tare da saurin aiki akan na'ura.",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Matsewar ƙuduri da bitrate na saiti da na musamman",
         "Ƙiyasta girman fayil ɗin fitarwa kafin matsewa",
@@ -162,9 +167,9 @@
       "privacyNote": "Ana yin matsewar bidiyo gaba ɗaya akan na'urarku. Ba a loda kowane fayil ɗin bidiyo ko ƙaramin hoto zuwa sabobin masu ƙirƙira ba."
     },
     "video2mp3": {
-      "name": "Bidiyo zuwa MP3",
-      "tagline": "Cire sautin MP3 mai kyau daga kowane bidiyo cikin sirri akan na'urarku.",
-      "description": "Mayar da bidiyoyi zuwa fayilolin sauti na MP3 masu inganci cikin daƙiƙu. Zaɓi bitrate, yanke sassan sauti, kuma adana kai tsaye akan na'urarku tare da 100% aiki akan na'ura.",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "Cire sauti daga bidiyo zuwa MP3 cikin sauri",
         "Zaɓuɓɓukan bitrate da ingancin sauti masu daidaitawa",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Cire sauti yana aiki gaba ɗaya ba tare da intanet ba akan na'urarku. Fayilolin bidiyo da sautinku ba sa barin wayarku."
     },
-    "screentranslator": {
-      "name": "Mai Fassara Allo",
-      "tagline": "Fassarar rubutu akan allo na lokaci-lokaci tare da injinan Offline, Cloud, da AI.",
-      "description": "Fassara rubutu kai tsaye akan allonku a cikin wasanni, littattafan ban dariya, manhajoji, da shafukan yanar gizo tare da kumfa mai iyo. Sauya cikin sauƙi tsakanin 100% offline OCR/fassara akan na'ura, Cloud APIs, da injinan fassarar AI.",
-      "features": [
-        "Rufin mai iyo don fassarar allo nan take",
-        "Zaɓin injin mai sassauƙa: Offline akan na'ura, Cloud API, ko AI",
-        "Gano rubutun OCR akan na'ura daidai a cikin rubuce-rubuce da yawa",
-        "Zaɓin yanki da yanayin fassarar cikakken allo",
-        "Yana aiki cikin sauƙi a cikin manhajoji, wasanni, da masu bincike"
-      ],
-      "privacyNote": "Ɗaukar hoto na allo yana faruwa ne kawai lokacin da kuka kunna fassara. A cikin yanayin Offline, OCR da fassara suna nan 100% akan na'ura; idan kun zaɓi injinan Cloud ko AI, rubutun da aka gano ne kawai ake aikawa ga mai ba da fassara da kuka zaɓa."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Mayar da aikin gida na Turanci da rubutu zuwa bidiyon MP4 mai haskaka kalmomi.",
-      "description": "Ƙirƙiri sauti da bidiyon MP4 na karatun Turanci masu jan hankali daga kowane rubutu ko aikin gida, tare da haskaka kalma-da-kalma da maimaita jumla-da-jumla don ingantaccen koyon harshe.",
-      "features": [
-        "Sauya rubutun Turanci da aikin gida zuwa bidiyon MP4 na karatu tare",
-        "Haskaka kalma-da-kalma mai daidaitawa kamar karaoke",
-        "Yanayin maimaita jumla-da-jumla don koyon furuci",
-        "Saurin magana, hutu, da salon rubutun ƙasa masu daidaitawa",
-        "Fitar da bidiyon MP4 akan na'ura don rabawa cikin sauƙi da karatu ba tare da intanet ba"
-      ],
-      "privacyNote": "Ana adana rubutun da aka shigar da bidiyon MP4 da aka ƙirƙira kai tsaye akan na'urarku. Ba a tattara kowane rubutun aikin gida ko bidiyon da aka fitar ta sabobin masu ƙirƙira ba."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

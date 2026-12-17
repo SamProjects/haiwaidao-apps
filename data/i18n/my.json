@@ -40,7 +40,8 @@
     "documents": "စာရွက်စာတမ်းနှင့် PDF",
     "network": "ကွန်ရက်ကိရိယာများ",
     "productivity": "လုပ်ငန်းစွမ်းဆောင်ရည်",
-    "education": "ပညာရေး"
+    "education": "ပညာရေး",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← အက်ပ်အားလုံးသို့ ပြန်သွားရန်",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "စိတ်ကြိုက် FFmpeg CLI ပါဝင်သော တစ်နေရာတည်းစုံလင်သည့် စက်တွင်း အသံနှင့် ဗီဒီယိုပြောင်းစက်။",
-      "description": "ffmpeg-kit-next ဖြင့် မောင်းနှင်ထားသော ဤဘက်စုံသုံး Android ကိရိယာဖြင့် သင့်စက်ပေါ်တွင် အင်တာနက်မလိုဘဲ ဖော်မတ်ပြောင်းခြင်း၊ ချုံ့ခြင်း၊ အသံထုတ်ခြင်း၊ အမြန်နှုန်းချိန်ညှိခြင်း၊ ကလစ်ပေါင်းခြင်းနှင့် စိတ်ကြိုက် FFmpeg အမိန့်များ လုပ်ဆောင်နိုင်ပါသည်။",
+      "name": "FFmpeg ဗီဒီယို ပြောင်းစက်",
+      "tagline": "ဗီဒီယိုပြောင်း၊ ချုံ့ပြီး အသံထုတ်ယူပါ။",
+      "description": "FFmpeg ဖြင့် ဗီဒီယိုပြောင်းရန်၊ ချုံ့ရန်နှင့် အသံထုတ်ယူရန် လွယ်ကူသောကိရိယာများ။\n\n• ဗီဒီယို ဖော်မတ်ပြောင်းရန်: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• ဗီဒီယို အရွယ်အစားချုံ့ရန်: အရည်အသွေးကို ထိန်းထားပြီး ဖိုင်အရွယ်အစား လျှော့ချပါ\n• ဗီဒီယိုမှ အသံဖိုင်: MP3, AAC, FLAC, WAV\n• ဗီဒီယိုများ ပေါင်းစည်းရန်: ဗီဒီယိုများစွာကို ဖိုင်တစ်ခုတည်းအဖြစ် ပေါင်းပါ\n• အမြန်နှုန်း ချိန်ညှိရန်: အမြန်နှုန်းကို 0.25x မှ 4.0x အထိ ပြောင်းပါ\n• အသံမှ ဗီဒီယို: အသံနှင့် မျက်နှာဖုံးပုံကို အသုံးပြု၍ ဗီဒီယို ဖန်တီးပါ\n• နောက်ခံတေးဂီတ ပြောင်းရန်: ဗီဒီယို၏ အသံလမ်းကြောင်းကို ပြောင်းပါ သို့မဟုတ် အသံအသစ်နှင့် ရောစပ်ပါ\n\nအရေးကြီးသောကိရိယာများကို အခမဲ့အသုံးပြုပါ။ Pro Lifetime သည် အဆင့်မြင့်လုပ်ဆောင်ချက်များကို ဖွင့်ပေးပြီး ကြော်ငြာများကို ဖယ်ရှားပေးသည်။ ဆုကြော်ငြာကို အဆုံးထိကြည့်ပြီး အမှတ်ရယူပါ။ စုစုပေါင်း ၃၀ မှတ်ဖြင့် ကွန်မန်းလိုင်းကို ၁ နာရီသုံးခွင့် လဲလှယ်နိုင်သည်။\n\nကိုယ်ရေးလုံခြုံမှု မူဝါဒ\nဤအက်ပ်သည် သင်ရွေးချယ်ထားသော မီဒီယာဖိုင်များကို စက်ပေါ်တွင်သာ လုပ်ဆောင်ပြီး မီဒီယာအကြောင်းအရာကို ဆော့ဖ်ဝဲရေးသားသူ၏ ဆာဗာများသို့ တင်ပို့ခြင်းမရှိပါ။ အက်ပ်တွင် Google Mobile Ads ပါဝင်သည်။ ကြော်ငြာဒေတာလုပ်ဆောင်မှုသည် Google မူဝါဒများနှင့် သင့်သဘောတူညီမှုရွေးချယ်မှုများအပေါ် မူတည်သည်။ အပြည့်အစုံ၊ ဒေတာဆိုင်ရာ လုပ်ထုံးလုပ်နည်းများနှင့် ဆက်သွယ်ရန်အချက်အလက်များကို အွန်လိုင်းမူဝါဒတွင် ကြည့်ပါ။\n\nကုန်အမှတ်တံဆိပ်နှင့် ဆက်နွယ်မှုမရှိကြောင်း အသိပေးချက်\nဤအက်ပ်ကို သီးခြားဖန်တီးထားပြီး တရားဝင် FFmpeg ထုတ်ကုန်မဟုတ်ပါ။ ထိန်းသိမ်းသူများက ထောက်ခံခြင်း သို့မဟုတ် ပံ့ပိုးခြင်း မရှိပါ။ FFmpeg သည် Fabrice Bellard ၏ ကုန်အမှတ်တံဆိပ်ဖြစ်သည်။ အခြားကုန်အမှတ်တံဆိပ်များသည် သက်ဆိုင်ရာပိုင်ရှင်များထံတွင် ရှိသည်။",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV နှင့် အခြားဖော်မတ်များအကြား ပြောင်းလဲခြင်း",
-        "ဗီဒီယိုချုံ့ခြင်း၊ အမြန်နှုန်းချိန်ညှိခြင်း၊ ပေါင်းစပ်ခြင်းနှင့် နောက်ခံတေးဂီတရောစပ်ခြင်း",
-        "ပြန်လည်အသုံးပြုနိုင်သော ပုံစံများပါဝင်သည့် စိတ်ကြိုက် FFmpeg command-line စနစ်",
-        "100% စက်တွင်းလုပ်ဆောင်မှု — မီဒီယာဖိုင်များသည် သင့်ဖုန်းမှ ဘယ်တော့မှ မထွက်ပါ",
-        "လုပ်ဆောင်မှုမှတ်တမ်းနှင့် လွယ်ကူသော ထွက်ရှိဖိုင်ဖိုဒါ စီမံခန့်ခွဲမှု"
+        "ဗီဒီယို ဖော်မတ်ပြောင်းရန်: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "ဗီဒီယို အရွယ်အစားချုံ့ရန်: အရည်အသွေးကို ထိန်းထားပြီး ဖိုင်အရွယ်အစား လျှော့ချပါ",
+        "ဗီဒီယိုမှ အသံဖိုင်: MP3, AAC, FLAC, WAV",
+        "ဗီဒီယိုများ ပေါင်းစည်းရန်: ဗီဒီယိုများစွာကို ဖိုင်တစ်ခုတည်းအဖြစ် ပေါင်းပါ",
+        "အမြန်နှုန်း ချိန်ညှိရန်: အမြန်နှုန်းကို 0.25x မှ 4.0x အထိ ပြောင်းပါ",
+        "အသံမှ ဗီဒီယို: အသံနှင့် မျက်နှာဖုံးပုံကို အသုံးပြု၍ ဗီဒီယို ဖန်တီးပါ",
+        "နောက်ခံတေးဂီတ ပြောင်းရန်: ဗီဒီယို၏ အသံလမ်းကြောင်းကို ပြောင်းပါ သို့မဟုတ် အသံအသစ်နှင့် ရောစပ်ပါ"
       ],
       "privacyNote": "ဗီဒီယို၊ အသံနှင့် ရုပ်ပုံပြောင်းလဲမှုအားလုံးကို FFmpeg dynamic libraries မှတစ်ဆင့် စက်တွင်း၌သာ လုပ်ဆောင်ပါသည်။ လွတ်လပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး တရားဝင် FFmpeg ပရောဂျက်နှင့် မသက်ဆိုင်ပါ။"
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "ပရော်ဖက်ရှင်နယ် Android ကွန်ရက်စစ်ဆေးခြင်းနှင့် ပြဿနာရှာဖွေဖြေရှင်းရေး ကိရိယာအစုံ။",
-      "description": "တစ်ချက်နှိပ် အလိုအလျောက်စစ်ဆေးခြင်း၊ တိုက်ရိုက် Ping ဇယားများ၊ DNS နှိုင်းယှဉ်ခြင်း၊ Traceroute၊ TCP port စကန်ဖတ်ခြင်း၊ HTTP/TLS စစ်ဆေးခြင်းနှင့် LAN စက်ရှာဖွေခြင်းတို့ဖြင့် Wi-Fi နှင့် မိုဘိုင်းကွန်ရက်ပြဿနာများကို စက္ကန့်ပိုင်းအတွင်း စစ်ဆေးပါ။",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "တစ်ချက်နှိပ် အလွှာလိုက် အလိုအလျောက် ကွန်ရက်ချို့ယွင်းမှု စစ်ဆေးခြင်း",
-        "အပြန်အလှန်ကြည့်ရှုနိုင်သော latency ဇယားများဖြင့် တိုက်ရိုက် Ping စစ်ဆေးခြင်း",
-        "DNS နှိုင်းယှဉ်ခြင်း၊ Traceroute နှင့် TCP port စကန်နာ",
-        "HTTP/TLS လက်မှတ်စစ်ဆေးခြင်းနှင့် တုံ့ပြန်ချိန်တိုင်းတာခြင်း",
-        "Wi-Fi အချက်ပြစွမ်းအား ခွဲခြမ်းစိတ်ဖြာခြင်းနှင့် LAN စက်ရှာဖွေစက်"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "ကွန်ရက်စမ်းသပ်မှုများကို သင်ကိုယ်တိုင်သာ စတင်ပြီး သင့်စက်မှ တိုက်ရိုက်လုပ်ဆောင်ပါသည်။ စစ်ဆေးမှုမှတ်တမ်းများကို သင်ကိုယ်တိုင် မထုတ်ယူမချင်း သင့်စက်ပေါ်တွင်သာ ရှိနေပါမည်။"
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "ကိုယ်ရေးလုံခြုံပြီး 100% စက်တွင်းအလုပ်လုပ်သော PDF ချုံ့စက်နှင့် ပြည့်စုံသော PDF တည်းဖြတ်စက်။",
-      "description": "PDF များကို လိုချင်သောဖိုင်အရွယ်အစားအထိ သို့မဟုတ် အစုလိုက်ချုံ့ခြင်း၊ စာမျက်နှာပေါင်းခြင်း၊ ခွဲခြင်း၊ ထုတ်ယူခြင်းနှင့် စီစဉ်ခြင်း၊ ပုံမှ PDF သို့မဟုတ် PDF မှ ပုံပြောင်းခြင်း၊ စကားဝှက်ကာကွယ်ခြင်း၊ ဖွင့်ခြင်း၊ ရေစာနှင့် စာမျက်နှာနံပါတ်ထည့်ခြင်း၊ မက်တာဒေတာဖျက်ခြင်းတို့ကို အော့ဖ်လိုင်းဖြင့် လုပ်ဆောင်ပါ။",
+      "name": "PDF ချုံ့စက် & PDF ကိရိယာများ",
+      "tagline": "စာသားကြည်လင်မှုမပျက်စေဘဲ PDF ဖိုင်အရွယ်အစားကို လျှော့ချပါ",
+      "description": "PDF ချုံ့စက် & PDF ကိရိယာများ\nစာသားကြည်လင်မှုမပျက်စေဘဲ PDF ဖိုင်အရွယ်အစားကို လျှော့ချပါ\n\nသင့် PDF ဖိုင်များကို သင့်စက်တွင်း၌သာ လုပ်ဆောင်ပြီး ကျွန်ုပ်တို့၏ ဆာဗာများသို့ ဘယ်သောအခါမျှ မတင်ပါ။\n\n• PDF ချုံ့ရန် — PDF အရွယ်အစားကို စမတ်ကျကျ လျှော့ချပါ\n• အစုလိုက်ချုံ့ရန် — PDF များစွာကို အစဉ်လိုက်ချုံ့ပါ\n• PDF ပေါင်းရန် — PDF ဖိုင်များစွာကို တစ်ဖိုင်တည်းပေါင်းပါ\n• PDF ခွဲရန် — စာမျက်နှာအပိုင်းအခြားအလိုက် ခွဲပါ\n• စာမျက်နှာထုတ်ယူရန် — ရွေးချယ်ထားသော စာမျက်နှာများဖြင့် PDF အသစ်\n• စီစဉ်ရန် — အစီအစဉ်ပြောင်း၊ လှည့်၊ မိတ္တူပွား\n• ပုံ → PDF — ဓာတ်ပုံများကို PDF အဖြစ်ပြောင်းပါ\n• PDF → ပုံ — စာမျက်နှာများကို JPG သို့မဟုတ် PNG ထုတ်ပါ\n• ပုံများထုတ်ယူရန် — PDF အတွင်းရှိ ဓာတ်ပုံများကို သိမ်းပါ\n• ကာကွယ်ရန် — စကားဝှက်ဖြင့် PDF လုံခြုံအောင်ပိတ်ပါ\n• သော့ဖွင့်ရန် — သိရှိပြီးသော စကားဝှက်ကို ဖယ်ရှားပါ\n• ရေစာတံဆိပ် — စာသား သို့မဟုတ် ပုံတံဆိပ် ထည့်ပါ\n• စာမျက်နှာနံပါတ် — စာမျက်နှာတိုင်းတွင် သပ်ရပ်စွာ နံပါတ်တပ်ပါ\n• မက်တာဒေတာဖျက်ရန် — PDF တဂ်များ စစ်ဆေး & ဖယ်ရှားပါ\n\nသင့်စာရွက်စာတမ်းများသည် သင့်စက်ထဲ၌သာ ရှိနေမည်။ PDF နှင့် ပုံကိရိယာအားလုံး အော့ဖ်လိုင်းဖြင့် အလုပ်လုပ်ပါသည်။",
       "features": [
-        "လိုချင်သောဖိုင်အရွယ်အစားနှင့် အစုလိုက်စနစ်ပါဝင်သော စမတ် PDF ချုံ့ခြင်း",
-        "PDF စာမျက်နှာများ ပေါင်းစပ်ခြင်း၊ ခွဲခြင်း၊ ထုတ်ယူခြင်း၊ ပြန်စီခြင်းနှင့် ဖျက်ခြင်း",
-        "ပုံမှ PDF၊ PDF မှ ပုံနှင့် အတွင်းပါပုံများ ထုတ်ယူခြင်း",
-        "စကားဝှက်ကာကွယ်ခြင်း၊ သော့ဖွင့်ခြင်း၊ ရေစာနှင့် စာမျက်နှာနံပါတ်ထည့်ခြင်း",
-        "100% စက်တွင်းလုပ်ဆောင်မှုဖြင့် အရေးကြီး PDF မက်တာဒေတာများ ဖယ်ရှားခြင်း"
+        "PDF ချုံ့ရန် — PDF အရွယ်အစားကို စမတ်ကျကျ လျှော့ချပါ",
+        "အစုလိုက်ချုံ့ရန် — PDF များစွာကို အစဉ်လိုက်ချုံ့ပါ",
+        "PDF ပေါင်းရန် — PDF ဖိုင်များစွာကို တစ်ဖိုင်တည်းပေါင်းပါ",
+        "PDF ခွဲရန် — စာမျက်နှာအပိုင်းအခြားအလိုက် ခွဲပါ",
+        "စာမျက်နှာထုတ်ယူရန် — ရွေးချယ်ထားသော စာမျက်နှာများဖြင့် PDF အသစ်",
+        "စီစဉ်ရန် — အစီအစဉ်ပြောင်း၊ လှည့်၊ မိတ္တူပွား",
+        "ပုံ → PDF — ဓာတ်ပုံများကို PDF အဖြစ်ပြောင်းပါ",
+        "PDF → ပုံ — စာမျက်နှာများကို JPG သို့မဟုတ် PNG ထုတ်ပါ"
       ],
       "privacyNote": "သင့် PDF နှင့် ပုံများကို သင့် Android စက်ပေါ်တွင်သာ လုပ်ဆောင်ပြီး ဖန်တီးသူဆာဗာတစ်ခုခုသို့ ဘယ်တော့မှ မတင်ပါ။"
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "ဆာဗာသို့မတင်ဘဲ ဓာတ်ပုံများကို အော့ဖ်လိုင်းဖြင့် ချုံ့ခြင်း၊ အရွယ်အစားပြောင်းခြင်းနှင့် ဖော်မတ်ပြောင်းခြင်း။",
-      "description": "မြင်ကွင်းအရည်အသွေးကို ထိန်းသိမ်းကာ ဓာတ်ပုံဖိုင်အရွယ်အစားလျှော့ချခြင်း၊ အတိုင်းအတာပြောင်းခြင်း သို့မဟုတ် JPEG, PNG, WebP ဖော်မတ်များအကြား အော့ဖ်လိုင်းဖြင့် ပြောင်းလဲခြင်းကြောင့် သင့်ဓာတ်ပုံများ စက်မှ ဘယ်တော့မှ မထွက်ပါ။",
+      "name": "ဓာတ်ပုံချုံ့နှင့် အရွယ်ပြောင်း",
+      "tagline": "ဓာတ်ပုံကို ချုံ့၊ အရွယ်နှင့် ဖော်မတ်ပြောင်းပြီး နေရာချွေတာပါ။",
+      "description": "ဓာတ်ပုံချုံ့နှင့် အရွယ်ပြောင်း ဖြင့် ဓာတ်ပုံများကို အလွယ်တကူ သိမ်းဆည်းပြီး မျှဝေပါ။\n\n• ချုံ့ခြင်းအရည်အသွေးကို ချိန်ညှိပါ။\n• KB သို့မဟုတ် MB ဖြင့် ရည်မှန်းဖိုင်အရွယ် သတ်မှတ်ပါ။\n• အတိုင်းအတာ သို့မဟုတ် ရာခိုင်နှုန်းအလိုက် အရွယ်ပြောင်းပါ။\n• ရွေးထားသော ဓာတ်ပုံများကို တစ်ပြိုင်နက် လုပ်ဆောင်ပါ။\n• JPEG၊ PNG၊ WebP နှင့် ရရှိနိုင်သော အခြားဖော်မတ်များသို့ ပြောင်းပါ။\n• ရလဒ်အကြိုမြင်ကွင်းနှင့် ချုံ့ခြင်းမှတ်တမ်းကို ကြည့်ပါ။\n\nဓာတ်ပုံများကို သင့်စက်ပေါ်တွင် လုပ်ဆောင်သည်။ ပုံသေများအတွက် ဖြစ်ပြီး အဆင့်မြင့်ဖော်မတ်ပံ့ပိုးမှုသည် Android ဗားရှင်းနှင့် စက်ပေါ် မူတည်သည်။ ရည်မှန်းအရွယ်ကြောင့် ကြည်လင်ပြတ်သားမှု လျော့နိုင်သည်။ ရလဒ်သည် ပုံနှင့် ဆက်တင်များအလိုက် ကွာခြားသည်။\n\nကြော်ငြာ၊ အသုံးပြုမှုဆန်းစစ်ခြင်းနှင့် အက်ပ်ပျက်စီးမှုအစီရင်ခံခြင်း ပါဝင်သည်။ အကောင့်မလိုပါ။\n\nဆက်သွယ်ရန်: anheiyouxia@gmail.com",
       "features": [
-        "အရည်အသွေးထိန်းချုပ်နိုင်သော မြန်ဆန်သည့် တစ်ပုံချင်းနှင့် အစုလိုက် ဓာတ်ပုံချုံ့ခြင်း",
-        "စိတ်ကြိုက်အတိုင်းအတာ သို့မဟုတ် ရာခိုင်နှုန်းဖြင့် ဓာတ်ပုံအရွယ်အစားပြောင်းခြင်း",
-        "JPEG, PNG နှင့် WebP အကြား ပုံဖော်မတ်ပြောင်းလဲခြင်း",
-        "ချုံ့မီနှင့် ချုံ့ပြီး ဖိုင်အရွယ်အစား အကြိုကြည့်ရှုခြင်း",
-        "Cloud သို့ လုံးဝမတင်ဘဲ 100% အော့ဖ်လိုင်းလုပ်ဆောင်မှု"
+        "ချုံ့ခြင်းအရည်အသွေးကို ချိန်ညှိပါ။",
+        "KB သို့မဟုတ် MB ဖြင့် ရည်မှန်းဖိုင်အရွယ် သတ်မှတ်ပါ။",
+        "အတိုင်းအတာ သို့မဟုတ် ရာခိုင်နှုန်းအလိုက် အရွယ်ပြောင်းပါ။",
+        "ရွေးထားသော ဓာတ်ပုံများကို တစ်ပြိုင်နက် လုပ်ဆောင်ပါ။",
+        "JPEG၊ PNG၊ WebP နှင့် ရရှိနိုင်သော အခြားဖော်မတ်များသို့ ပြောင်းပါ။",
+        "ရလဒ်အကြိုမြင်ကွင်းနှင့် ချုံ့ခြင်းမှတ်တမ်းကို ကြည့်ပါ။"
       ],
       "privacyNote": "ရွေးချယ်ထားသော ဓာတ်ပုံများကို သင့်စက်ပေါ်တွင်သာ ချုံ့ပြီး အရွယ်အစားပြောင်းပါသည်။ မူရင်းဓာတ်ပုံများကို သင်မဖျက်မချင်း မထိခိုက်ဘဲ ရှိနေပါမည်။"
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "သင့်ဗီဒီယိုများကို လုံခြုံစွာထားရှိပြီး စက်တွင်း၌ ဗီဒီယိုဖိုင်အရွယ်အစား လျှော့ချပါ။",
-      "description": "သိုလှောင်မှုနေရာချွေတာရန် သို့မဟုတ် စာတိုပို့အက်ပ်များတွင် လွယ်ကူစွာမျှဝေရန် ကြီးမားသောဗီဒီယိုများကို အမြန်ချုံ့ပါ။ မြန်ဆန်သော စက်တွင်းကုဒ်သွင်းမှုဖြင့် resolution၊ bitrate နှင့် အရည်အသွေးတို့ကို ချိန်ညှိပါ။",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "အသင့်သတ်မှတ်ထားသော နှင့် စိတ်ကြိုက် resolution နှင့် bitrate ချုံ့ခြင်း",
         "မချုံ့မီ ထွက်ရှိမည့် ဖိုင်အရွယ်အစား ခန့်မှန်းပြသခြင်း",
@@ -162,43 +167,21 @@
       "privacyNote": "ဗီဒီယိုချုံ့ခြင်းကို သင့်စက်ပေါ်တွင်သာ အပြည့်အဝ လုပ်ဆောင်ပါသည်။ ဗီဒီယိုဖိုင် သို့မဟုတ် ပုံငယ်တစ်ခုမျှ ဖန်တီးသူဆာဗာများသို့ မတင်ပါ။"
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "မည်သည့်ဗီဒီယိုမှမဆို ကြည်လင်သော MP3 အသံကို သင့်စက်ပေါ်တွင် လုံခြုံစွာ ထုတ်ယူပါ။",
-      "description": "ဗီဒီယိုများကို စက္ကန့်ပိုင်းအတွင်း အရည်အသွေးမြင့် MP3 အသံဖိုင်များအဖြစ် ပြောင်းလဲပါ။ Bitrate ရွေးချယ်ပြီး အသံအပိုင်းဖြတ်ကာ 100% စက်တွင်းလုပ်ဆောင်မှုဖြင့် စက်ထဲသို့ တိုက်ရိုက်သိမ်းဆည်းပါ။",
+      "name": "ဗီဒီယိုမှ MP3 အသံထုတ်ယူ",
+      "tagline": "ဗီဒီယိုမှ အသံထုတ်ယူ၊ ဖြတ်တောက်ပြီး သိမ်းဆည်းမျှဝေပါ။",
+      "description": "စက်ထဲရှိ ဗီဒီယိုမှ သီချင်း၊ စကားသံနှင့် အခြားအသံများကို သီးခြားအသံဖိုင်အဖြစ် ထုတ်ယူသိမ်းဆည်းပါ။ ဗီဒီယိုကို ရွေးပြီး MP3, M4A, WAV, FLAC, OGG, OPUS သို့မဟုတ် MKA အဖြစ် ပြောင်းနိုင်သည်။ ပြောင်းလဲမှုကို စက်ပေါ်တွင် ပြုလုပ်သောကြောင့် ဗီဒီယိုကို အပ်လုဒ်တင်ရန် မလိုပါ။\n\n• မူရင်းအသံ: ပံ့ပိုးထားပါက အသံလမ်းကြောင်းကို ပြန်လည် encode မလုပ်ဘဲ တိုက်ရိုက်ကူးယူသည်။ လမ်းကြောင်း၏ဒေတာကို မူလအတိုင်းထားပြီး ရင်းမြစ် encoding နှင့်ကိုက်ညီသည့် ဖိုင်ဖော်မတ်ကို ရွေးပေးသည်။\n• ပြန်လည် encode လုပ်သည့်အခါ bitrate (ဥပမာ 32, 48, 64 သို့မဟုတ် 96 kbps), sample rate နှင့် mono သို့မဟုတ် stereo ကို ရွေးပါ။\n• စတင်ချိန်နှင့် ပြီးဆုံးချိန် သတ်မှတ်ပြီး လိုသည့်အပိုင်းကို ဖြတ်ယူပါ။ အသံအတိုးအကျယ်ချိန်ညှိခြင်းနှင့် fade-in/fade-out အကျိုးသက်ရောက်မှုများကို ပြန်လည် encode လုပ်သည့်အခါ အသုံးပြုသည်။\n• ဖိုင်များကို စက်ထဲသိမ်းဆည်း သို့မဟုတ် မျှဝေပြီး ပြောင်းလဲမှုမှတ်တမ်းကို ကြည့်နိုင်သည်။\n\nအသုံးပြုနည်း: ဗီဒီယိုရွေးပါ → ဆက်တင်ချိန်ပါ → သိမ်းဆည်း သို့မဟုတ် မျှဝေပါ။ အက်ပ်၏ မျက်နှာပြင်ကို ဘာသာစကားအမျိုးမျိုးဖြင့် အသုံးပြုနိုင်သည်။",
       "features": [
-        "ဗီဒီယိုမှ MP3 သို့ မြန်ဆန်သော အသံထုတ်ယူခြင်း",
-        "စိတ်ကြိုက်ချိန်ညှိနိုင်သော အသံ bitrate နှင့် အရည်အသွေးရွေးချယ်စရာများ",
-        "MP4, MKV, AVI, MOV နှင့် အခြားဗီဒီယိုဖော်မတ်များ ပံ့ပိုးခြင်း",
-        "ချက်ချင်းသိမ်းဆည်းနိုင်သော သန့်ရှင်းပေါ့ပါးသည့် မျက်နှာပြင်",
-        "100% စက်တွင်းလုပ်ဆောင်မှု — ပြောင်းလဲရန် အင်တာနက်မလိုပါ"
+        "ပြန်လည် encode လုပ်သည့်အခါ bitrate (ဥပမာ 32, 48, 64 သို့မဟုတ် 96 kbps), sample rate နှင့် mono သို့မဟုတ် stereo ကို ရွေးပါ။",
+        "ဖိုင်များကို စက်ထဲသိမ်းဆည်း သို့မဟုတ် မျှဝေပြီး ပြောင်းလဲမှုမှတ်တမ်းကို ကြည့်နိုင်သည်။"
       ],
       "privacyNote": "အသံထုတ်ယူခြင်းကို သင့်စက်ပေါ်တွင် အော့ဖ်လိုင်းဖြင့်သာ လုပ်ဆောင်ပါသည်။ သင့်ဗီဒီယိုနှင့် အသံဖိုင်များ ဖုန်းမှ ဘယ်တော့မှ မထွက်ပါ။"
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "အော့ဖ်လိုင်း၊ Cloud နှင့် AI အင်ဂျင်များဖြင့် မျက်နှာပြင်ပေါ်ရှိ စာသားများကို တိုက်ရိုက်ဘာသာပြန်ခြင်း။",
-      "description": "ပေါ်နေသောခလုတ်လေးဖြင့် ဂိမ်းများ၊ ကာတွန်းများ၊ အက်ပ်များနှင့် ဝဘ်ဆိုက်များပေါ်ရှိ စာသားများကို တိုက်ရိုက်ဘာသာပြန်ပါ။ 100% အော့ဖ်လိုင်း စက်တွင်း OCR/ဘာသာပြန်၊ Cloud API နှင့် AI ဘာသာပြန်အင်ဂျင်များအကြား လွယ်ကူစွာ ပြောင်းလဲသုံးနိုင်ပါသည်။",
-      "features": [
-        "ချက်ချင်းတိုက်ရိုက် မျက်နှာပြင်ဘာသာပြန်ရန် ပေါ်နေသော overlay",
-        "လွယ်ကူသော အင်ဂျင်ရွေးချယ်မှု — အော့ဖ်လိုင်းစက်တွင်း၊ Cloud API သို့မဟုတ် AI",
-        "စာရေးစနစ်မျိုးစုံအတွက် တိကျသော စက်တွင်း OCR စာသားဖတ်ရှုမှု",
-        "ဧရိယာရွေးချယ်ခြင်းနှင့် မျက်နှာပြင်အပြည့် ဘာသာပြန်စနစ်များ",
-        "အက်ပ်များ၊ ဂိမ်းများနှင့် ဘရောက်ဇာများတွင် ချောမွေ့စွာ အလုပ်လုပ်ခြင်း"
-      ],
-      "privacyNote": "သင်ကိုယ်တိုင် ဘာသာပြန်မှုကို စတင်မှသာ မျက်နှာပြင်ဖမ်းယူပါသည်။ အော့ဖ်လိုင်းစနစ်တွင် OCR နှင့် ဘာသာပြန်မှု 100% စက်တွင်း၌သာ ရှိပြီး Cloud သို့မဟုတ် AI အင်ဂျင်ရွေးပါက ဖတ်ရှုပြီးသော စာသားကိုသာ သင်ရွေးချယ်သည့် ဘာသာပြန်ဝန်ဆောင်မှုသို့ ပေးပို့ပါသည်။"
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "အင်္ဂလိပ်အိမ်စာနှင့် စာသားများကို စကားလုံးအလိုက် အရောင်တင်ပေးသော MP4 ဗီဒီယိုများအဖြစ် ပြောင်းလဲပါ။",
-      "description": "မည်သည့်အင်္ဂလိပ်စာသား သို့မဟုတ် အိမ်စာမှမဆို ထိရောက်သော ဘာသာစကားလေ့ကျင့်မှုအတွက် စကားလုံးတစ်လုံးချင်း အရောင်တင်ခြင်းနှင့် ဝါကျအလိုက် ထပ်ခါတလဲလဲဖတ်ခြင်းပါဝင်သော အသံနှင့် MP4 ဗီဒီယိုများ ဖန်တီးပါ။",
-      "features": [
-        "အင်္ဂလိပ်စာပိုဒ်များနှင့် အိမ်စာများကို လိုက်ဖတ် MP4 ဗီဒီယိုအဖြစ် ပြောင်းလဲခြင်း",
-        "ကာရာအိုကေပုံစံ တစ်ပြိုင်နက် စကားလုံးတစ်လုံးချင်း အရောင်တင်ခြင်း",
-        "အသံထွက်လေ့ကျင့်ရန် ဝါကျအလိုက် ထပ်ကျော့စနစ်",
-        "စိတ်ကြိုက်ချိန်ညှိနိုင်သော ပြောနှုန်း၊ ရပ်နားချိန်နှင့် ကြည်လင်သော စာတန်းထိုးပုံစံ",
-        "လွယ်ကူစွာမျှဝေရန်နှင့် အော့ဖ်လိုင်းလေ့လာရန် MP4 ဗီဒီယိုများ စက်တွင်းသို့ ထုတ်ယူခြင်း"
-      ],
-      "privacyNote": "ထည့်သွင်းသောစာသားနှင့် ထုတ်လုပ်သော MP4 ဗီဒီယိုများကို သင့်စက်ပေါ်တွင်သာ သိမ်းဆည်းပါသည်။ ဖန်တီးသူဆာဗာများက အိမ်စာစာသား သို့မဟုတ် ထုတ်ယူသောဗီဒီယိုများကို စုဆောင်းခြင်းမပြုပါ။"
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

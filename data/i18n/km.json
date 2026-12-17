@@ -40,7 +40,8 @@
     "documents": "ឯកសារ និង PDF",
     "network": "ឧបករណ៍បណ្តាញ",
     "productivity": "ផលិតភាព",
-    "education": "ការអប់រំ"
+    "education": "ការអប់រំ",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← ត្រឡប់ទៅកម្មវិធីទាំងអស់",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "កម្មវិធីបម្លែងសំឡេង និងវីដេអូក្នុងឧបករណ៍គ្រប់ជ្រុងជ្រោយជាមួយ FFmpeg CLI ផ្ទាល់ខ្លួន។",
-      "description": "ដំណើរការដោយ ffmpeg-kit-next ឧបករណ៍ Android ដ៏សម្បូរបែបនេះអនុញ្ញាតឱ្យអ្នកបម្លែង បង្ហាប់ ទាញយកសំឡេង កែល្បឿន បញ្ចូលឈុត និងដំណើរការពាក្យបញ្ជា FFmpeg ផ្ទាល់ខ្លួនដោយគ្មានអ៊ីនធឺណិតទាំងស្រុងលើឧបករណ៍របស់អ្នក។",
+      "name": "FFmpeg បម្លែងវីដេអូ",
+      "tagline": "បម្លែង បង្រួមវីដេអូ និងស្រង់សំឡេង។",
+      "description": "ឧបករណ៍ងាយស្រួលសម្រាប់បម្លែង បង្រួមវីដេអូ និងស្រង់សំឡេងដោយប្រើ FFmpeg។\n\n• បម្លែងវីដេអូ: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• បង្រួមវីដេអូ: បន្ថយទំហំឯកសារ ដោយរក្សាគុណភាព\n• សំឡេងពីវីដេអូ: MP3, AAC, FLAC, WAV\n• បញ្ចូលវីដេអូ: បញ្ចូលវីដេអូច្រើនទៅជាឯកសារតែមួយ\n• កែសម្រួលល្បឿន: ប្ដូរល្បឿនពី 0.25x ដល់ 4.0x\n• វីដេអូពីសំឡេង: បង្កើតវីដេអូពីសំឡេង និងរូបគម្រប\n• ប្ដូរតន្ត្រីផ្ទៃខាងក្រោយ: ប្ដូរឬលាយបទសំឡេងវីដេអូជាមួយសំឡេងថ្មី\n\nប្រើឧបករណ៍សំខាន់ៗដោយឥតគិតថ្លៃ។ Pro Lifetime បើកដំណើរការកម្រិតខ្ពស់ និងដកការផ្សាយពាណិជ្ជកម្មចេញ។ មើលការផ្សាយពាណិជ្ជកម្មរង្វាន់រហូតចប់ ដើម្បីទទួលពិន្ទុ។ ប្រមូលបាន 30 ពិន្ទុ ដើម្បីប្ដូរយកការប្រើបន្ទាត់ពាក្យបញ្ជា 1 ម៉ោង។\n\nគោលការណ៍ឯកជនភាព\nកម្មវិធីនេះដំណើរការឯកសារមេឌៀដែលអ្នកជ្រើសរើសនៅលើឧបករណ៍របស់អ្នក ហើយមិនបង្ហោះមាតិកាមេឌៀទៅម៉ាស៊ីនមេរបស់អ្នកអភិវឌ្ឍន៍ទេ។ កម្មវិធីមាន Google Mobile Ads; ការដំណើរការទិន្នន័យផ្សាយពាណិជ្ជកម្មស្ថិតក្រោមគោលការណ៍ Google និងជម្រើសយល់ព្រមរបស់អ្នក។ សូមមើលគោលការណ៍អនឡាញសម្រាប់សេចក្ដីថ្លែងការណ៍ពេញលេញ ការប្រើប្រាស់ទិន្នន័យ និងព័ត៌មានទំនាក់ទំនង។\n\nសេចក្ដីជូនដំណឹងអំពីពាណិជ្ជសញ្ញា និងការមិនជាប់ពាក់ព័ន្ធ\nកម្មវិធីនេះត្រូវបានបង្កើតដោយឯករាជ្យ មិនមែនជាផលិតផល FFmpeg ផ្លូវការទេ ហើយអ្នកថែទាំក៏មិនបានគាំទ្រ ឬឧបត្ថម្ភវាដែរ។ FFmpeg ជាពាណិជ្ជសញ្ញារបស់ Fabrice Bellard។ ពាណិជ្ជសញ្ញាផ្សេងទៀតជាកម្មសិទ្ធិរបស់ម្ចាស់រៀងៗខ្លួន។",
       "features": [
-        "បម្លែងរវាង MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV និងច្រើនទៀត",
-        "បង្ហាប់វីដេអូ កែល្បឿន បញ្ចូលគ្នា និងលាយតន្ត្រីផ្ទៃខាងក្រោយ",
-        "មុខងារបន្ទាត់ពាក្យបញ្ជា FFmpeg ផ្ទាល់ខ្លួនជាមួយគំរូដែលអាចប្រើឡើងវិញបាន",
-        "ដំណើរការ 100% លើឧបករណ៍ផ្ទាល់ — ឯកសារមេឌៀមិនដែលចាកចេញពីទូរស័ព្ទអ្នកឡើយ",
-        "ប្រវត្តិដំណើរការ និងការគ្រប់គ្រងថតឯកសារលទ្ធផលយ៉ាងបត់បែន"
+        "បម្លែងវីដេអូ: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "បង្រួមវីដេអូ: បន្ថយទំហំឯកសារ ដោយរក្សាគុណភាព",
+        "សំឡេងពីវីដេអូ: MP3, AAC, FLAC, WAV",
+        "បញ្ចូលវីដេអូ: បញ្ចូលវីដេអូច្រើនទៅជាឯកសារតែមួយ",
+        "កែសម្រួលល្បឿន: ប្ដូរល្បឿនពី 0.25x ដល់ 4.0x",
+        "វីដេអូពីសំឡេង: បង្កើតវីដេអូពីសំឡេង និងរូបគម្រប",
+        "ប្ដូរតន្ត្រីផ្ទៃខាងក្រោយ: ប្ដូរឬលាយបទសំឡេងវីដេអូជាមួយសំឡេងថ្មី"
       ],
       "privacyNote": "ការបម្លែងវីដេអូ សំឡេង និងរូបភាពទាំងអស់ដំណើរការក្នុងឧបករណ៍តាមរយៈបណ្ណាល័យថាមវន្ត FFmpeg។ កម្មវិធីឯករាជ្យ មិនមានទំនាក់ទំនងជាមួយគម្រោង FFmpeg ផ្លូវការទេ។"
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "ឈុតឧបករណ៍វិជ្ជាជីវៈសម្រាប់វិភាគ និងដោះស្រាយបញ្ហាបណ្តាញ Android។",
-      "description": "វិភាគបញ្ហា Wi-Fi និងបណ្តាញទូរស័ព្ទក្នុងប៉ុន្មានវិនាទីជាមួយការវិភាគស្វ័យប្រវត្តិតាមស្រទាប់ដោយប៉ះម្តង គំនូសតាង Ping ផ្ទាល់ពេលវេលាពិត ការប្រៀបធៀប DNS, Traceroute, ស្កេនច្រក TCP, ពិនិត្យ HTTP/TLS និងរុករកឧបករណ៍ LAN។",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "ការវិភាគកំហុសបណ្តាញស្វ័យប្រវត្តិតាមស្រទាប់ដោយប៉ះម្តង",
-        "Ping បន្តផ្ទាល់ពេលវេលាពិតជាមួយគំនូសតាងភាពយឺតយ៉ាវអន្តរកម្ម",
-        "ការប្រៀបធៀប DNS, Traceroute និងម៉ាស៊ីនស្កេនច្រក TCP",
-        "ការត្រួតពិនិត្យវិញ្ញាបនបត្រ HTTP/TLS និងពេលវេលាឆ្លើយតប",
-        "ការវិភាគសញ្ញា Wi-Fi និងម៉ាស៊ីនស្កេនឧបករណ៍បណ្តាញមូលដ្ឋាន (LAN)"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "ការធ្វើតេស្តបណ្តាញត្រូវបានចាប់ផ្តើមដោយអ្នកតែប៉ុណ្ណោះ ហើយដំណើរការផ្ទាល់ពីឧបករណ៍របស់អ្នក។ កំណត់ហេតុវិភាគនៅតែស្ថិតលើឧបករណ៍របស់អ្នក លុះត្រាតែអ្នកនាំចេញ ឬចែករំលែកដោយដៃ។"
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "កម្មវិធីបង្ហាប់ PDF ឯកជន 100% លើឧបករណ៍ និងកម្មវិធីកែសម្រួល PDF ពេញលេញ។",
-      "description": "បង្ហាប់ PDF ទៅទំហំគោលដៅ ឬជាបាច់ បញ្ចូល បំបែក ទាញយក និងរៀបចំទំព័រ បម្លែងរូបភាពទៅ PDF ឬ PDF ទៅរូបភាព ការពារ ដោះសោ បន្ថែមសញ្ញាទឹក ឬលេខទំព័រ និងលុបទិន្នន័យមេតា — ទាំងអស់ដោយគ្មានអ៊ីនធឺណិត។",
+      "name": "បង្ហាប់ PDF & ឧបករណ៍ PDF",
+      "tagline": "បន្ថយទំហំឯកសារ PDF ដោយរក្សាអក្សរឲ្យច្បាស់",
+      "description": "បង្ហាប់ PDF & ឧបករណ៍ PDF\nបន្ថយទំហំឯកសារ PDF ដោយរក្សាអក្សរឲ្យច្បាស់\n\nឯកសារ PDF របស់អ្នកត្រូវបានដំណើរការផ្ទាល់លើឧបករណ៍របស់អ្នក ហើយមិនត្រូវបានផ្ទុកឡើងទៅម៉ាស៊ីនមេរបស់យើងឡើយ។\n\n• បង្ហាប់ PDF — បន្ថយទំហំ PDF យ៉ាងឆ្លាតវៃ\n• បង្ហាប់ជាក្រុម — បង្ហាប់ PDF ជាច្រើនតាមលំដាប់\n• បញ្ចូល PDF — បញ្ចូលឯកសារ PDF ជាច្រើនជាមួយគ្នា\n• បំបែក PDF — បំបែកតាមចន្លោះទំព័រ\n• ទាញយកទំព័រ — ជ្រើសទំព័រទៅជា PDF ថ្មី\n• រៀបចំទំព័រ — រៀបលំដាប់ បង្វិល ចម្លង\n• រូបភាព → PDF — បម្លែងរូបថតទៅជា PDF\n• PDF → រូបភាព — នាំចេញទំព័រជា JPG ឬ PNG\n• ទាញយករូបភាព — រក្សាទុករូបថតដែលបង្កប់ក្នុង PDF\n• ការពារ — ដាក់ពាក្យសម្ងាត់ការពារ PDF\n• ដោះសោ — ដកពាក្យសម្ងាត់ដែលដឹងចេញ\n• សញ្ញាទឹក — បន្ថែមត្រាអក្សរ ឬរូបភាព\n• លេខទំព័រ — ដាក់លេខលើទំព័រនីមួយៗឲ្យស្អាត\n• លុបទិន្នន័យមេតា — ពិនិត្យ & សម្អាតស្លាក PDF\n\nឯកសាររបស់អ្នកស្ថិតនៅលើឧបករណ៍របស់អ្នក។ ឧបករណ៍ PDF និងរូបភាពទាំងអស់ដំណើរការក្រៅបណ្ដាញ។",
       "features": [
-        "ការបង្ហាប់ PDF ឆ្លាតវៃជាមួយទំហំឯកសារគោលដៅ និងមុខងារបាច់",
-        "បញ្ចូល បំបែក ទាញយក រៀបចំឡើងវិញ និងលុបទំព័រ PDF",
-        "រូបភាពទៅ PDF, PDF ទៅរូបភាព និងទាញយករូបភាពដែលបង្កប់",
-        "ការពារដោយពាក្យសម្ងាត់ ដោះសោ សញ្ញាទឹក និងដាក់លេខទំព័រ",
-        "លុបទិន្នន័យមេតា PDF រសើបជាមួយការដំណើរការ 100% លើឧបករណ៍"
+        "បង្ហាប់ PDF — បន្ថយទំហំ PDF យ៉ាងឆ្លាតវៃ",
+        "បង្ហាប់ជាក្រុម — បង្ហាប់ PDF ជាច្រើនតាមលំដាប់",
+        "បញ្ចូល PDF — បញ្ចូលឯកសារ PDF ជាច្រើនជាមួយគ្នា",
+        "បំបែក PDF — បំបែកតាមចន្លោះទំព័រ",
+        "ទាញយកទំព័រ — ជ្រើសទំព័រទៅជា PDF ថ្មី",
+        "រៀបចំទំព័រ — រៀបលំដាប់ បង្វិល ចម្លង",
+        "រូបភាព → PDF — បម្លែងរូបថតទៅជា PDF",
+        "PDF → រូបភាព — នាំចេញទំព័រជា JPG ឬ PNG"
       ],
       "privacyNote": "PDF និងរូបភាពរបស់អ្នកត្រូវបានដំណើរការតែលើឧបករណ៍ Android របស់អ្នកប៉ុណ្ណោះ ហើយមិនដែលត្រូវបានផ្ទុកឡើងទៅម៉ាស៊ីនមេអ្នកអភិវឌ្ឍន៍ណាមួយឡើយ។"
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "បង្ហាប់ ប្តូរទំហំ និងបម្លែងរូបថតដោយគ្មានអ៊ីនធឺណិត និងគ្មានការផ្ទុកឡើង។",
-      "description": "កាត់បន្ថយទំហំឯកសាររូបថតដោយរក្សាគុណភាពរូបភាព ប្តូរវិមាត្រ ឬបម្លែងរវាងទម្រង់ JPEG, PNG និង WebP ដោយគ្មានអ៊ីនធឺណិតទាំងស្រុង ដើម្បីឱ្យរូបថតផ្ទាល់ខ្លួនរបស់អ្នកមិនដែលចាកចេញពីឧបករណ៍ឡើយ។",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "ការបង្ហាប់រូបថតតែមួយ និងជាបាច់យ៉ាងរហ័សជាមួយការគ្រប់គ្រងគុណភាព",
-        "ប្តូរទំហំរូបថតតាមវិមាត្រផ្ទាល់ខ្លួន ឬភាគរយ",
-        "បម្លែងទម្រង់រូបភាពរវាង JPEG, PNG និង WebP",
-        "មើលទំហំឯកសារមុន និងក្រោយបង្ហាប់",
-        "ដំណើរការ 100% ដោយគ្មានអ៊ីនធឺណិត គ្មានការផ្ទុកឡើងលើពពក"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "រូបថតដែលបានជ្រើសរើសត្រូវបានបង្ហាប់ និងប្តូរទំហំផ្ទាល់លើឧបករណ៍របស់អ្នក។ រូបថតដើមនៅតែរក្សាដដែល លុះត្រាតែអ្នកជ្រើសរើសលុបវា។"
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "បង្រួមទំហំឯកសារវីដេអូលើឧបករណ៍ផ្ទាល់ ដោយរក្សាឯកជនភាពវីដេអូរបស់អ្នក។",
-      "description": "បង្ហាប់វីដេអូធំៗយ៉ាងរហ័សដើម្បីសន្សំទំហំផ្ទុក ឬចែករំលែកយ៉ាងងាយស្រួលលើកម្មវិធីផ្ញើសារ។ កែតម្រូវគុណភាពបង្ហាញ អត្រាប៊ីត និងការកំណត់គុណភាពជាមួយការអ៊ិនកូដលើឧបករណ៍យ៉ាងរហ័ស។",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "ការបង្ហាប់គុណភាពបង្ហាញ និងអត្រាប៊ីតតាមការកំណត់ជាមុន ឬផ្ទាល់ខ្លួន",
         "ប៉ាន់ស្មានទំហំឯកសារលទ្ធផលមុនពេលបង្ហាប់",
@@ -162,9 +167,9 @@
       "privacyNote": "ការបង្ហាប់វីដេអូត្រូវបានធ្វើឡើងទាំងស្រុងលើឧបករណ៍របស់អ្នក។ គ្មានឯកសារវីដេអូ ឬរូបភាពតូចណាមួយត្រូវបានផ្ទុកឡើងទៅម៉ាស៊ីនមេអ្នកអភិវឌ្ឍន៍ឡើយ។"
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "ទាញយកសំឡេង MP3 ច្បាស់ល្អពីវីដេអូណាមួយដោយឯកជនលើឧបករណ៍របស់អ្នក។",
-      "description": "បម្លែងវីដេអូទៅជាឯកសារសំឡេង MP3 គុណភាពខ្ពស់ក្នុងប៉ុន្មានវិនាទី។ ជ្រើសរើសអត្រាប៊ីត កាត់ផ្នែកសំឡេង និងរក្សាទុកផ្ទាល់លើឧបករណ៍ជាមួយការដំណើរការ 100% លើឧបករណ៍។",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "ការទាញយកសំឡេងពីវីដេអូទៅ MP3 យ៉ាងរហ័ស",
         "ជម្រើសអត្រាប៊ីត និងគុណភាពសំឡេងដែលអាចកែតម្រូវបាន",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "ការទាញយកសំឡេងដំណើរការដោយគ្មានអ៊ីនធឺណិតទាំងស្រុងលើឧបករណ៍របស់អ្នក។ ឯកសារវីដេអូ និងសំឡេងរបស់អ្នកមិនដែលចាកចេញពីទូរស័ព្ទអ្នកឡើយ។"
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "ការបកប្រែអត្ថបទលើអេក្រង់ពេលវេលាពិតជាមួយម៉ាស៊ីនអော့ហ្វឡាញ ពពក និង AI។",
-      "description": "បកប្រែអត្ថបទដោយផ្ទាល់លើអេក្រង់ក្នុងហ្គេម រឿងកំប្លែង កម្មវិធី និងទំព័របណ្តាញជាមួយប៊ូតុងអណ្តែត។ ប្តូរយ៉ាងបត់បែនរវាង OCR/បកប្រែអော့ហ្វឡាញ 100% លើឧបករណ៍ Cloud API និងម៉ាស៊ីនបកប្រែ AI។",
-      "features": [
-        "ស្រទាប់អណ្តែតសម្រាប់ការបកប្រែអេក្រង់ភ្លាមៗពេលវេលាពិត",
-        "ជម្រើសម៉ាស៊ីនបត់បែន៖ អော့ហ្វឡាញលើឧបករណ៍ Cloud API ឬ AI",
-        "ការស្គាល់អត្ថបទ OCR ត្រឹមត្រូវលើឧបករណ៍សម្រាប់អក្សរច្រើនប្រភេទ",
-        "មុខងារបកប្រែតំបន់ជ្រើសរើស និងពេញអេក្រង់",
-        "ដំណើរការរលូនលើកម្មវិធី ហ្គេម និងកម្មវិធីរុករក"
-      ],
-      "privacyNote": "ការថតអេក្រង់កើតឡើងតែពេលអ្នកចុចបកប្រែប៉ុណ្ណោះ។ ក្នុងមុខងារអော့ហ្វឡាញ OCR និងការបកប្រែនៅតែ 100% លើឧបករណ៍ ប្រសិនបើអ្នកជ្រើសរើសម៉ាស៊ីនពពក ឬ AI មានតែអត្ថបទដែលស្គាល់ប៉ុណ្ណោះត្រូវបានផ្ញើទៅអ្នកផ្តល់សេវាបកប្រែដែលអ្នកជ្រើសរើស។"
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "បម្លែងកិច្ចការផ្ទះ និងអត្ថបទភាសាអង់គ្លេសទៅជាវីដេអូ MP4 អានតាមដោយបន្លិចពាក្យ។",
-      "description": "បង្កើតសំឡេង និងវីដេអូ MP4 អានតាមភាសាអង់គ្លេសដ៏គួរឱ្យចាប់អារម្មណ៍ពីអត្ថបទ ឬកិច្ចការផ្ទះណាមួយ ជាមួយការបន្លិចពាក្យម្តងមួយៗ និងការអានឡើងវិញតាមប្រយោគសម្រាប់ការអនុវត្តភាសាប្រកបដោយប្រសិទ្ធភាព។",
-      "features": [
-        "បម្លែងអត្ថបទ និងកិច្ចការផ្ទះភាសាអង់គ្លេសទៅជាវីដេអូ MP4 អានតាម",
-        "ការបន្លិចពាក្យម្តងមួយៗស៊ីសង្វាក់គ្នាបែបខារ៉ាអូខេ",
-        "មុខងារអានឡើងវិញតាមប្រយោគសម្រាប់ហ្វឹកហាត់ការបញ្ចេញសំឡេង",
-        "ល្បឿននិយាយ ការឈប់សម្រាក និងរចនាប័ទ្មចំណងជើងរងច្បាស់លាស់ដែលអាចកែតម្រូវបាន",
-        "នាំចេញវីដេអូ MP4 ក្នុងឧបករណ៍សម្រាប់ការចែករំលែកងាយស្រួល និងសិក្សាដោយគ្មានអ៊ីនធឺណិត"
-      ],
-      "privacyNote": "អត្ថបទដែលបានបញ្ចូល និងវីដេអូ MP4 ដែលបានបង្កើតត្រូវបានរក្សាទុកផ្ទាល់លើឧបករណ៍របស់អ្នក។ ម៉ាស៊ីនមេអ្នកអភិវឌ្ឍន៍មិនប្រមូលអត្ថបទកិច្ចការផ្ទះ ឬវីដេអូដែលបាននាំចេញឡើយ។"
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

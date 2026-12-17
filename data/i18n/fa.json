@@ -40,7 +40,8 @@
     "documents": "اسناد و PDF",
     "network": "ابزارهای شبکه",
     "productivity": "بهره‌وری",
-    "education": "آموزش"
+    "education": "آموزش",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "→ بازگشت به همه اپلیکیشن‌ها",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "تبدیل‌کننده همه‌کاره محلی صدا و تصویر با خط فرمان سفارشی FFmpeg.",
-      "description": "با قدرت ffmpeg-kit-next، این ابزار همه‌کاره اندروید به شما امکان می‌دهد تبدیل، فشرده‌سازی، استخراج صدا، تنظیم سرعت، ادغام کلیپ‌ها و اجرای دستورات سفارشی FFmpeg را کاملاً آفلاین روی دستگاهتان انجام دهید.",
+      "name": "مبدل ویدیو و صدا FFmpeg",
+      "tagline": "ویدیو را تبدیل، فشرده و ادغام کنید، صدا بگیرید و فرمان FFmpeg اجرا کنید.",
+      "description": "کارهای روزمرهٔ ویدیو و صدا را در یک ابزار انجام دهید. فایل را انتخاب کنید، قالب، وضوح و نرخ بیت را تنظیم کنید و پیشرفت و سابقه را ببینید.\n\n• تبدیل ویدیو: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• فشرده‌سازی ویدیو: کاهش حجم با حفظ کیفیت\n• ویدیو به صدا: MP3, AAC, FLAC, WAV\n• ادغام ویدیوها: ترکیب چند ویدیو در یک فایل\n• تنظیم سرعت: تغییر سرعت از 0.25x تا 4.0x\n• صدا به ویدیو: ساخت ویدیو از صدا و تصویر جلد\n• جایگزینی موسیقی پس‌زمینه: جایگزینی یا ترکیب ترک صوتی ویدیو\n\nاز ابزارهای ضروری به‌صورت رایگان استفاده کنید. Pro دائمی گردش‌کارهای پیشرفته را باز می‌کند و تبلیغات را حذف می‌کند. برای دریافت امتیاز، یک تبلیغ جایزه‌دار را کامل تماشا کنید. ۳۰ امتیاز جمع کنید و آن‌ها را برای ۱ ساعت استفاده از حالت خط فرمان خرج کنید.\n\nسیاست حفظ حریم خصوصی\nاین برنامه رسانه‌های انتخاب‌شده توسط شما را به‌صورت محلی در دستگاهتان پردازش می‌کند و محتوای رسانه‌ای را در سرورهای توسعه‌دهنده بارگذاری نمی‌کند. برنامه شامل Google Mobile Ads است؛ پردازش داده‌های تبلیغاتی تابع سیاست‌های Google و انتخاب‌های رضایت شماست. برای جزئیات کامل، سیاست حفظ حریم خصوصی آنلاین را ببینید.\n\nاطلاعیه علامت تجاری و عدم وابستگی\nاین برنامه که مستقل توسعه یافته، محصول رسمی FFmpeg نیست و نگهدارندگان آن را تأیید یا پشتیبانی نمی‌کنند. FFmpeg علامت تجاری Fabrice Bellard است. سایر علائم تجاری متعلق به صاحبان مربوطه هستند.",
       "features": [
-        "تبدیل بین MP4، MKV، MOV، WebM، MP3، AAC، FLAC، WAV و بیشتر",
-        "فشرده‌سازی ویدیو، تنظیم سرعت، ادغام و میکس موسیقی پس‌زمینه",
-        "حالت خط فرمان سفارشی FFmpeg داخلی با قالب‌های قابل استفاده مجدد",
-        "۱۰۰٪ پردازش محلی روی دستگاه — فایل‌های رسانه‌ای هرگز از گوشی خارج نمی‌شوند",
-        "تاریخچه پردازش و مدیریت انعطاف‌پذیر پوشه خروجی"
+        "تبدیل ویدیو: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "فشرده‌سازی ویدیو: کاهش حجم با حفظ کیفیت",
+        "ویدیو به صدا: MP3, AAC, FLAC, WAV",
+        "ادغام ویدیوها: ترکیب چند ویدیو در یک فایل",
+        "تنظیم سرعت: تغییر سرعت از 0.25x تا 4.0x",
+        "صدا به ویدیو: ساخت ویدیو از صدا و تصویر جلد",
+        "جایگزینی موسیقی پس‌زمینه: جایگزینی یا ترکیب ترک صوتی ویدیو"
       ],
       "privacyNote": "تمامی تبدیل‌های ویدیو، صدا و تصویر به صورت محلی از طریق کتابخانه‌های پویای FFmpeg انجام می‌شود. نرم‌افزار مستقل؛ وابسته به پروژه رسمی FFmpeg نیست."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "مجموعه ابزار حرفه‌ای عیب‌یابی و تشخیص شبکه اندروید.",
-      "description": "مشکلات Wi-Fi و شبکه موبایل را در چند ثانیه با عیب‌یابی خودکار لایه‌ای تک‌لمسی، نمودارهای زنده Ping، مقایسه DNS، Traceroute، اسکن پورت TCP، بررسی HTTP/TLS و کشف دستگاه‌های LAN تشخیص دهید.",
+      "tagline": "عیب‌یابی فوری · ابزارهای شبکه",
+      "description": "عیب‌یابی فوری\nاتصال فیزیکی، کیفیت Wi-Fi، دروازه، DNS، IPv4/IPv6، دست‌دهی TCP و اتصال HTTPS به‌طور خودکار آزمایش می‌شوند.\n\nابزارهای شبکه\n• آزمون Ping · جست‌وجوی DNS · ردیابی مسیر · پایش پیوسته مسیر (MTR)\n• پویش درگاه‌ها · HTTPS / TLS · DNS رمزگذاری‌شده: DoH / DoT · یافتن MTU مسیر\n• تحلیل‌گر کانال Wi-Fi · شناسایی دستگاه‌های شبکه محلی · آزمون سرعت\n\nنقاط دسترسی نزدیک و میزان استفاده از کانال‌ها را بررسی می‌کند. نتایج اسکن به مجوزها و محدودیت‌های اسکن Android بستگی دارد.\n\nتاریخچه و گزارش‌ها · پیش‌تنظیم‌های مقصد عیب‌یابی · پنهان‌سازی اطلاعات خصوصی",
       "features": [
-        "عیب‌یابی خودکار لایه‌ای خطاهای شبکه با یک لمس",
-        "Ping پیوسته زنده با نمودارهای تعاملی تأخیر",
-        "مقایسه DNS، Traceroute و اسکنر پورت TCP",
-        "بررسی گواهینامه HTTP/TLS و زمان‌بندی پاسخ",
-        "تحلیل سیگنال Wi-Fi و اسکنر دستگاه‌های شبکه محلی (LAN)"
+        "آزمون Ping · جست‌وجوی DNS · ردیابی مسیر · پایش پیوسته مسیر (MTR)",
+        "پویش درگاه‌ها · HTTPS / TLS · DNS رمزگذاری‌شده: DoH / DoT · یافتن MTU مسیر",
+        "تحلیل‌گر کانال Wi-Fi · شناسایی دستگاه‌های شبکه محلی · آزمون سرعت"
       ],
       "privacyNote": "آزمایش‌های شبکه فقط توسط شما آغاز می‌شوند و مستقیماً از دستگاهتان اجرا می‌گردند. گزارش‌های عیب‌یابی روی دستگاه شما می‌مانند مگر اینکه به صورت دستی آن‌ها را صادر یا به اشتراک بگذارید."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "فشرده‌ساز خصوصی PDF با پردازش ۱۰۰٪ محلی و ویرایشگر کامل PDF.",
-      "description": "فایل‌های PDF را به حجم دلخواه یا دسته‌ای فشرده کنید، صفحات را ادغام، تقسیم، استخراج و مرتب کنید، تصویر را به PDF یا PDF را به تصویر تبدیل کنید، رمزگذاری، رمزگشایی، واترمارک، شماره‌گذاری صفحه و حذف متادیتا انجام دهید — همه به صورت آفلاین.",
+      "name": "فشرده‌ساز PDF & ابزارهای PDF",
+      "tagline": "حجم فایل PDF را با حفظ وضوح متن کاهش دهید",
+      "description": "فشرده‌ساز PDF & ابزارهای PDF\nحجم فایل PDF را با حفظ وضوح متن کاهش دهید\n\nفایل‌های PDF شما به‌صورت محلی روی دستگاه پردازش می‌شوند و هرگز به سرورهای ما بارگذاری نمی‌شوند.\n\n• فشرده‌سازی PDF — کاهش هوشمند حجم فایل PDF\n• فشرده‌سازی گروهی — فشرده‌سازی چند فایل PDF به ترتیب\n• ادغام PDF — ترکیب چند فایل PDF\n• تقسیم PDF — تقسیم بر اساس بازه صفحات\n• استخراج صفحات — انتخاب صفحات در یک PDF جدید\n• مرتب‌سازی — چیدمان مجدد، چرخش، تکثیر\n• تصویر ← PDF — تبدیل عکس‌ها به PDF\n• PDF ← تصویر — خروجی صفحات به JPG یا PNG\n• استخراج تصاویر — ذخیره عکس‌های تعبیه‌شده در PDF\n• محافظت — رمزگذاری PDF با گذرواژه\n• باز کردن قفل — حذف گذرواژه شناخته‌شده\n• واترمارک — افزودن مهر متنی یا تصویری\n• شماره صفحات — شماره‌گذاری منظم هر صفحه\n• حذف فراداده — بررسی & پاکسازی برچسب‌های PDF\n\nاسناد شما روی دستگاهتان می‌مانند. تمام ابزارهای PDF و تصویر به‌صورت آفلاین کار می‌کنند.",
       "features": [
-        "فشرده‌سازی هوشمند PDF با حجم هدف و حالت دسته‌ای",
-        "ادغام، تقسیم، استخراج، مرتب‌سازی مجدد و حذف صفحات PDF",
-        "تبدیل تصویر به PDF، PDF به تصویر و استخراج تصاویر داخلی",
-        "محافظت با رمز عبور، باز کردن قفل، واترمارک و شماره‌گذاری صفحات",
-        "حذف متادیتای حساس PDF با ۱۰۰٪ پردازش محلی"
+        "فشرده‌سازی PDF — کاهش هوشمند حجم فایل PDF",
+        "فشرده‌سازی گروهی — فشرده‌سازی چند فایل PDF به ترتیب",
+        "ادغام PDF — ترکیب چند فایل PDF",
+        "تقسیم PDF — تقسیم بر اساس بازه صفحات",
+        "استخراج صفحات — انتخاب صفحات در یک PDF جدید",
+        "مرتب‌سازی — چیدمان مجدد، چرخش، تکثیر",
+        "تصویر ← PDF — تبدیل عکس‌ها به PDF",
+        "PDF ← تصویر — خروجی صفحات به JPG یا PNG"
       ],
       "privacyNote": "فایل‌های PDF و تصاویر شما منحصراً روی دستگاه اندروید شما پردازش می‌شوند و هرگز به هیچ سرور توسعه‌دهنده‌ای آپلود نمی‌شوند."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "فشرده‌سازی، تغییر اندازه و تبدیل عکس‌ها به صورت آفلاین بدون آپلود.",
-      "description": "حجم فایل عکس‌ها را با حفظ کیفیت بصری کاهش دهید، ابعاد را تغییر دهید یا بین فرمت‌های JPEG، PNG و WebP کاملاً آفلاین تبدیل کنید تا عکس‌های شخصی شما هرگز از دستگاه خارج نشوند.",
+      "name": "فشرده‌سازی و تغییر اندازه عکس",
+      "tagline": "عکس‌ها را فشرده کنید، اندازه و قالبشان را تغییر دهید و فضا ذخیره کنید.",
+      "description": "با فشرده‌سازی و تغییر اندازه عکس ذخیره و اشتراک‌گذاری عکس‌ها را آسان‌تر کنید.\n\n• کیفیت فشرده‌سازی را تنظیم کنید.\n• اندازهٔ هدف فایل را بر حسب KB یا MB انتخاب کنید.\n• اندازه را با ابعاد یا درصد تغییر دهید.\n• چند عکس انتخاب‌شده را هم‌زمان پردازش کنید.\n• به JPEG، PNG، WebP و قالب‌های دیگرِ موجود تبدیل کنید.\n• پیش‌نمایش نتیجه و سابقهٔ فشرده‌سازی را ببینید.\n\nعکس‌ها روی دستگاه شما پردازش می‌شوند. برای تصاویر ثابت؛ پشتیبانی از قالب‌های پیشرفته به نسخهٔ Android و دستگاه بستگی دارد. اندازهٔ هدف ممکن است وضوح را کاهش دهد. نتایج با تصویر و تنظیمات متفاوت‌اند.\n\nدارای تبلیغات، تحلیل استفاده و گزارش خرابی است. به حساب نیاز نیست.\n\nتماس: anheiyouxia@gmail.com",
       "features": [
-        "فشرده‌سازی سریع تکی و دسته‌ای عکس با کنترل کیفیت",
-        "تغییر اندازه عکس‌ها با ابعاد دلخواه یا درصد",
-        "تبدیل فرمت تصویر بین JPEG، PNG و WebP",
-        "پیش‌نمایش حجم فایل قبل و بعد از فشرده‌سازی",
-        "۱۰۰٪ پردازش آفلاین بدون هیچ‌گونه آپلود ابری"
+        "کیفیت فشرده‌سازی را تنظیم کنید.",
+        "اندازهٔ هدف فایل را بر حسب KB یا MB انتخاب کنید.",
+        "اندازه را با ابعاد یا درصد تغییر دهید.",
+        "چند عکس انتخاب‌شده را هم‌زمان پردازش کنید.",
+        "به JPEG، PNG، WebP و قالب‌های دیگرِ موجود تبدیل کنید.",
+        "پیش‌نمایش نتیجه و سابقهٔ فشرده‌سازی را ببینید."
       ],
       "privacyNote": "عکس‌های انتخاب‌شده به صورت محلی روی دستگاه شما فشرده و تغییر اندازه داده می‌شوند. عکس‌های اصلی دست‌نخورده می‌مانند مگر اینکه خودتان آن‌ها را حذف کنید."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "حجم فایل‌های ویدیویی را محلی کاهش دهید و حریم خصوصی آن‌ها را حفظ کنید.",
-      "description": "ویدیوهای حجیم را به سرعت فشرده کنید تا فضای ذخیره‌سازی صرفه‌جویی شود یا به راحتی در پیام‌رسان‌ها به اشتراک بگذارید. وضوح، بیت‌ریت و پیش‌تنظیمات کیفیت را با رمزگذاری سریع محلی تنظیم کنید.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "فشرده‌سازی با وضوح و بیت‌ریت از پیش تعیین‌شده یا سفارشی",
         "تخمین حجم فایل خروجی قبل از فشرده‌سازی",
@@ -162,9 +167,9 @@
       "privacyNote": "فشرده‌سازی ویدیو کاملاً روی دستگاه شما انجام می‌شود. هیچ فایل ویدیویی یا تصویر بندانگشتی به سرورهای توسعه‌دهنده آپلود نمی‌شود."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "صدای شفاف MP3 را از هر ویدیویی به صورت خصوصی روی دستگاه استخراج کنید.",
-      "description": "ویدیوها را در چند ثانیه به فایل‌های صوتی MP3 باکیفیت تبدیل کنید. بیت‌ریت را انتخاب کنید، بخش‌های صوتی را برش دهید و با ۱۰۰٪ پردازش محلی مستقیماً روی دستگاه ذخیره کنید.",
+      "name": "استخراج صدای ویدیو به MP3",
+      "tagline": "صدا را از ویدیو استخراج کنید، تنظیم کنید و با قالب دلخواه ذخیره کنید.",
+      "description": "صدا را از ویدیوهای موجود در دستگاهتان جدا کنید و در قالب مناسب ذخیره کنید. می‌توانید قطعهٔ صوتی اصلی را انتخاب کنید یا تنظیمات تبدیل را تغییر دهید؛ سپس فایل آماده را ذخیره یا با دیگران به‌اشتراک بگذارید. پردازش روی دستگاه انجام می‌شود و برای تبدیل، نیازی به بارگذاری ویدیو نیست.\n\nقالب دلخواه را انتخاب کنید\nصدا را با قالب‌های MP3، M4A، WAV، FLAC، OGG، OPUS یا MKA خروجی بگیرید. برای نگه‌داشتن قطعهٔ صوتی اصلی، حالت کپی را انتخاب کنید تا صدا بدون کدگذاری دوباره منتقل شود. قالب فایل خروجی بر اساس کدک صدای منبع به‌طور خودکار انتخاب می‌شود.\n\nتنظیمات تبدیل را مشخص کنید\nدر حالت کدگذاری دوباره، نرخ بیت از جمله ۳۲، ۴۸، ۶۴ یا ۹۶ کیلوبت‌برثانیه، نرخ نمونه‌برداری و صدای تک‌کاناله یا دوکاناله را انتخاب کنید. با این گزینه‌ها می‌توانید تنظیمات را با اندازه و کاربرد فایل هماهنگ کنید.\n\nبخش دلخواه را ببُرید و صدا را تنظیم کنید\nابتدا و انتهای بخش دلخواه را مشخص کنید. برش هنگام کپی‌کردن قطعهٔ صوتی اصلی هم در دسترس است. برای تغییر بلندی صدا و افزودن محوشدن تدریجی در آغاز یا پایان، کدگذاری دوباره لازم است.\n\nذخیره و اشتراک‌گذاری\nفایل آماده را در دستگاه ذخیره کنید یا از برنامه‌ای دیگر به‌اشتراک بگذارید. سابقهٔ تبدیل‌ها نیز در برنامه قابل مشاهده است. رابط برنامه به چند زبان در دسترس است.\n\nشروع کار\nویدیو و تنظیمات دلخواه را انتخاب کنید و سپس صدا را خروجی بگیرید. می‌توانید فایل آماده را در دستگاه ذخیره کنید یا از برنامه‌ای دیگر به‌اشتراک بگذارید.",
       "features": [
         "استخراج سریع صدا از ویدیو به MP3",
         "گزینه‌های قابل تنظیم بیت‌ریت و کیفیت صدا",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "استخراج صدا کاملاً آفلاین روی دستگاه شما انجام می‌شود. فایل‌های ویدیویی و صوتی شما هرگز از گوشی خارج نمی‌شوند."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "ترجمه زنده متن روی صفحه با موتورهای آفلاین، ابری و هوش مصنوعی.",
-      "description": "متن را مستقیماً روی صفحه در بازی‌ها، کمیک‌ها، برنامه‌ها و صفحات وب با حباب شناور ترجمه کنید. به راحتی بین OCR/ترجمه ۱۰۰٪ آفلاین روی دستگاه، APIهای ابری و موتورهای ترجمه هوش مصنوعی جابه‌جا شوید.",
-      "features": [
-        "لایه شناور برای ترجمه فوری و زنده صفحه نمایش",
-        "انتخاب انعطاف‌پذیر موتور: آفلاین روی دستگاه، API ابری یا هوش مصنوعی",
-        "تشخیص دقیق متن OCR روی دستگاه در خطوط مختلف",
-        "حالت‌های ترجمه ناحیه انتخابی و تمام‌صفحه",
-        "عملکرد روان در برنامه‌ها، بازی‌ها و مرورگرها"
-      ],
-      "privacyNote": "ضبط صفحه فقط زمانی انجام می‌شود که شما فعالانه ترجمه را اجرا کنید. در حالت آفلاین، OCR و ترجمه ۱۰۰٪ روی دستگاه می‌مانند؛ در صورت انتخاب موتورهای ابری یا هوش مصنوعی، فقط متن شناسایی‌شده به ارائه‌دهنده ترجمه انتخابی شما ارسال می‌شود."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "تکالیف و متون انگلیسی را به ویدیوهای MP4 هم‌خوانی با هایلایت کلمات تبدیل کنید.",
-      "description": "از هر متن یا تکلیف انگلیسی، صدا و ویدیوهای MP4 جذاب هم‌خوانی بسازید، همراه با هایلایت کلمه به کلمه و تکرار جمله به جمله برای تمرین مؤثر زبان.",
-      "features": [
-        "تبدیل متون و تکالیف انگلیسی به ویدیوهای MP4 هم‌خوانی",
-        "هایلایت هم‌زمان کلمه به کلمه به سبک کارائوکه",
-        "حالت تکرار جمله به جمله برای تمرین تلفظ و سایه‌خوانی",
-        "سرعت گفتار، مکث‌ها و سبک زیرنویس قابل تنظیم",
-        "خروجی محلی ویدیوهای MP4 برای اشتراک‌گذاری آسان و مطالعه آفلاین"
-      ],
-      "privacyNote": "متن ورودی و ویدیوهای MP4 تولیدشده به صورت محلی روی دستگاه شما ذخیره می‌شوند. هیچ متن تکلیف یا ویدیوی خروجی توسط سرورهای توسعه‌دهنده جمع‌آوری نمی‌شود."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

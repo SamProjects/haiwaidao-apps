@@ -1,5 +1,5 @@
 import { initSite, t, getAppCopy, getSiteConfig, withLangUrl, escapeHtml } from './i18n.js';
-import { loadAllApps, renderAppIconHtml } from './apps-registry.js';
+import { loadAllApps } from './apps-registry.js';
 
 let allApps = [];
 let activeCategory = 'all';
@@ -9,63 +9,54 @@ async function main() {
   await initSite();
   allApps = await loadAllApps();
 
+  const searchInput = document.getElementById('appSearchInput');
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      searchQuery = searchInput.value.trim().toLowerCase();
+      renderApps();
+    });
+  }
+
   renderAll();
-  setupControls();
   window.addEventListener('hwd:langchange', renderAll);
 }
 
-function setupControls() {
-  const searchInput = document.getElementById('appSearchInput');
-  searchInput?.addEventListener('input', (e) => {
-    searchQuery = e.target.value.trim().toLowerCase();
-    renderAppsGrid();
-  });
-}
-
 function renderAll() {
-  document.title = t('meta.title');
-  updateStats();
-  renderCategoryTabs();
-  renderAppsGrid();
-  updateNavLinks();
-}
-
-function updateStats() {
-  const site = getSiteConfig();
-  const appCountEl = document.getElementById('statAppCount');
-  const langCountEl = document.getElementById('statLangCount');
-  if (appCountEl) appCountEl.textContent = String(allApps.length);
-  if (langCountEl && site) langCountEl.textContent = `${site.languages.length}+`;
-}
-
-function updateNavLinks() {
   document.querySelectorAll('a[data-lang-link]').forEach(a => {
-    const base = a.getAttribute('data-lang-link');
-    a.setAttribute('href', withLangUrl(base));
+    a.setAttribute('href', withLangUrl(a.getAttribute('data-lang-link')));
   });
+
+  const statAppCount = document.getElementById('statAppCount');
+  if (statAppCount) statAppCount.textContent = String(allApps.length);
+
+  const statLangCount = document.getElementById('statLangCount');
+  const site = getSiteConfig();
+  if (statLangCount && site?.languages) statLangCount.textContent = `${site.languages.length}+`;
+
+  renderCategories();
+  renderApps();
 }
 
-function renderCategoryTabs() {
-  const container = document.getElementById('categoryTabs');
-  const site = getSiteConfig();
-  if (!container || !site) return;
+function renderCategories() {
+  const tabsEl = document.getElementById('categoryTabs');
+  if (!tabsEl) return;
 
-  container.innerHTML = site.categories.map(cat => `
-    <button type="button" class="cat-tab ${cat === activeCategory ? 'active' : ''}" data-cat="${cat}">
-      ${escapeHtml(t(`categories.${cat}`, cat))}
-    </button>
-  `).join('');
+  const cats = ['all', ...new Set(allApps.map(a => a.category))];
+  tabsEl.innerHTML = cats.map(cat => {
+    const label = cat === 'all' ? t('categories.all', 'All') : t(`categories.${cat}`, cat);
+    return `<button type="button" role="tab" aria-selected="${cat === activeCategory}" class="tab-btn ${cat === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(cat)}">${escapeHtml(label)}</button>`;
+  }).join('');
 
-  container.querySelectorAll('.cat-tab').forEach(btn => {
+  tabsEl.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      activeCategory = btn.dataset.cat;
-      renderCategoryTabs();
-      renderAppsGrid();
+      activeCategory = btn.getAttribute('data-cat');
+      renderCategories();
+      renderApps();
     });
   });
 }
 
-function renderAppsGrid() {
+function renderApps() {
   const grid = document.getElementById('appsGrid');
   if (!grid) return;
 
@@ -73,17 +64,12 @@ function renderAppsGrid() {
     if (activeCategory !== 'all' && app.category !== activeCategory) return false;
     if (!searchQuery) return true;
     const copy = getAppCopy(app.slug, app);
-    const hay = `${copy.name} ${copy.tagline} ${copy.description} ${app.packageId} ${app.slug}`.toLowerCase();
+    const hay = `${copy.name} ${copy.tagline} ${copy.description} ${app.packageId} ${app.category}`.toLowerCase();
     return hay.includes(searchQuery);
   });
 
-  if (filtered.length === 0) {
-    grid.innerHTML = `
-      <div class="empty-state" style="grid-column: 1 / -1;">
-        <h3>${escapeHtml(t('catalog.emptyTitle'))}</h3>
-        <p>${escapeHtml(t('catalog.emptyDesc'))}</p>
-      </div>
-    `;
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="empty-state">${escapeHtml(t('catalog.emptyState', 'No matching applications found.'))}</div>`;
     return;
   }
 
@@ -91,25 +77,30 @@ function renderAppsGrid() {
     const copy = getAppCopy(app.slug, app);
     const detailUrl = withLangUrl(`app.html?id=${encodeURIComponent(app.slug)}`);
     const privacyUrl = withLangUrl(`privacy.html?app=${encodeURIComponent(app.slug)}`);
+    const catLabel = t(`categories.${app.category}`, app.category);
+    const langBadge = app.languagesCount ? `${app.languagesCount} langs` : '';
+
     return `
       <article class="app-card">
-        <div class="app-card-top">
-          ${renderAppIconHtml(app)}
-          <div class="app-meta-head">
-            <h3 class="app-title"><a href="${detailUrl}">${escapeHtml(copy.name)}</a></h3>
-            <div class="app-badges">
-              <span class="badge">${escapeHtml(t(`categories.${app.category}`, app.category))}</span>
-              ${app.onDevice ? `<span class="badge badge-green">${escapeHtml(t('catalog.onDeviceBadge'))}</span>` : ''}
-              <span class="badge">v${escapeHtml(app.version)}</span>
+        <a class="app-card-banner" href="${escapeHtml(detailUrl)}">
+          <img src="${escapeHtml(app.featureGraphic)}" alt="${escapeHtml(copy.name)} banner" loading="lazy" />
+        </a>
+        <div class="app-card-body">
+          <div class="app-card-head">
+            <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(copy.name)} icon" loading="lazy" />
+            <div class="app-title-wrap">
+              <h3 class="app-card-title"><a href="${escapeHtml(detailUrl)}">${escapeHtml(copy.name)}</a></h3>
+              <div class="app-meta-badges">
+                <span class="badge badge-accent">${escapeHtml(catLabel)}</span>
+                ${langBadge ? `<span class="badge">${escapeHtml(langBadge)}</span>` : ''}
+              </div>
             </div>
           </div>
-        </div>
-        <p class="app-tagline">${escapeHtml(copy.tagline)}</p>
-        <div class="app-card-footer">
-          <span class="app-pkg" title="${escapeHtml(app.packageId)}">${escapeHtml(app.packageId)}</span>
-          <div class="card-actions">
-            <a class="btn" href="${privacyUrl}">${escapeHtml(t('catalog.privacyLink'))}</a>
-            <a class="btn btn-primary" href="${detailUrl}">${escapeHtml(t('catalog.viewDetails'))}</a>
+          <p class="app-card-tagline">${escapeHtml(copy.tagline)}</p>
+          <div class="app-card-actions">
+            <a class="btn btn-primary" href="${escapeHtml(detailUrl)}">${escapeHtml(t('catalog.viewDetails', 'Details'))}</a>
+            <a class="btn" href="${escapeHtml(app.playStoreUrl)}" target="_blank" rel="noopener">Google Play ↗</a>
+            <a class="btn" href="${escapeHtml(privacyUrl)}">${escapeHtml(t('nav.privacy', 'Privacy'))}</a>
           </div>
         </div>
       </article>

@@ -40,7 +40,8 @@
     "documents": "Asiakirjat ja PDF",
     "network": "Verkkotyökalut",
     "productivity": "Tuottavuus",
-    "education": "Koulutus"
+    "education": "Koulutus",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Takaisin kaikkiin sovelluksiin",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Monipuolinen paikallinen ääni- ja videomuunnin mukautetulla FFmpeg CLI:llä.",
-      "description": "ffmpeg-kit-next-kirjastoon perustuva monipuolinen Android-työkalu mahdollistaa muuntamisen, pakkaamisen, äänen erottamisen, nopeuden säätämisen, leikkeiden yhdistämisen ja mukautettujen FFmpeg-komentojen ajamisen täysin offline-tilassa laitteellasi.",
+      "name": "Video- ja äänimuunnin FFmpeg",
+      "tagline": "Muunna, pakkaa ja yhdistä videoita, poimi ääni ja käytä omia FFmpeg-komentoja.",
+      "description": "Hoida päivittäiset video- ja äänitehtävät yhdellä työkalulla. Valitse tiedosto, määritä muoto, tarkkuus ja bittinopeus ja seuraa etenemistä ja historiaa.\n\n• Videon muuntaminen: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Videon pakkaaminen: Pienennä kokoa laadusta tinkimättä\n• Video ääneksi: MP3, AAC, FLAC, WAV\n• Yhdistä videot: Yhdistä useita videoita yhdeksi tiedostoksi\n• Nopeuden säätö: Muuta nopeutta välillä 0,25x–4,0x\n• Ääni videoksi: Luo video äänestä ja kansikuvasta\n• Vaihda taustamusiikki: Vaihda tai miksaa videon ääniraita\n\nKäytä tärkeimpiä työkaluja maksutta. Pysyvä Pro avaa edistyneet työnkulut ja poistaa mainokset. Katso palkkiomainos loppuun ja ansaitse pisteitä. Kerää 30 pistettä ja lunasta ne tunnin komentorivitilan käyttöön.\n\nTietosuojakäytäntö\nTämä sovellus käsittelee valitsemasi mediatiedostot paikallisesti laitteellasi eikä lähetä mediasisältöä kehittäjän palvelimille. Sovellus sisältää Google Mobile Ads -mainoksia; mainontatietojen käsittelyyn sovelletaan Googlen käytäntöjä ja tekemiäsi suostumusvalintoja. Katso täydelliset tiedot verkossa olevasta tietosuojakäytännöstä.\n\nTavaramerkki- ja riippumattomuusilmoitus\nTämä itsenäisesti kehitetty sovellus ei ole virallinen FFmpeg-tuote, eivätkä sen ylläpitäjät tue tai sponsoroi sitä. FFmpeg on Fabrice Bellardin tavaramerkki. Muut tavaramerkit kuuluvat omistajilleen.",
       "features": [
-        "Muunna muotojen MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ja muiden välillä",
-        "Videon pakkaus, nopeuden säätö, yhdistäminen ja taustamusiikin miksaus",
-        "Sisäänrakennettu mukautettu FFmpeg-komentorivitila uudelleenkäytettävillä malleilla",
-        "100 % paikallinen käsittely laitteella — mediatiedostot eivät koskaan poistu puhelimestasi",
-        "Käsittelyhistoria ja joustava kohdekansion hallinta"
+        "Videon muuntaminen: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Videon pakkaaminen: Pienennä kokoa laadusta tinkimättä",
+        "Video ääneksi: MP3, AAC, FLAC, WAV",
+        "Yhdistä videot: Yhdistä useita videoita yhdeksi tiedostoksi",
+        "Nopeuden säätö: Muuta nopeutta välillä 0,25x–4,0x",
+        "Ääni videoksi: Luo video äänestä ja kansikuvasta",
+        "Vaihda taustamusiikki: Vaihda tai miksaa videon ääniraita"
       ],
       "privacyNote": "Kaikki video-, ääni- ja kuvamuunnokset suoritetaan paikallisesti dynaamisten FFmpeg-kirjastojen avulla. Itsenäinen ohjelmisto; ei liity viralliseen FFmpeg-projektiin."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Ammattimainen Android-työkalupakki verkkodiagnostiikkaan ja vianmääritykseen.",
-      "description": "Diagnosoi Wi-Fi- ja mobiiliverkko-ongelmat sekunneissa yhden napautuksen kerrostetulla automaattidiagnoosilla, reaaliaikaisilla jatkuvilla Ping-kaavioilla, DNS-vertailulla, Traceroutella, TCP-porttiskannauksella, HTTP/TLS-tarkistuksilla ja LAN-laitteiden etsinnällä.",
+      "tagline": "Yhden painalluksen vianmääritys · Verkkotyökalut",
+      "description": "Yhden painalluksen vianmääritys\nTestaa automaattisesti fyysisen yhteyden, Wi-Fi-yhteyden laadun, yhdyskäytävän, DNS:n, IPv4:n ja IPv6:n, TCP-kättelyn sekä HTTPS-yhteyden.\n\nVerkkotyökalut\n• Ping-testi · DNS-haku · Reittijäljitys · Jatkuva reitin valvonta (MTR)\n• Porttiskannaus · HTTPS / TLS · Salattu DNS: DoH / DoT · Polun MTU:n selvitys\n• Wi-Fi-kanava-analysaattori · Lähiverkon laitteet · Nopeustesti\n\nTarkastele lähistön tukiasemia ja niiden käyttämiä kanavia. Skannauksen tuloksiin vaikuttavat käyttöoikeudet ja Androidin asettamat skannausrajoitukset.\n\nHistoria ja lokit · Vianmäärityksen kohdepohjat · Yksityisten tietojen piilotus",
       "features": [
-        "Yhden napautuksen kerrostettu automaattinen verkkovikadiagnoosi",
-        "Reaaliaikainen jatkuva Ping interaktiivisilla viivekaavioilla",
-        "DNS-selvitysvertailu, Traceroute ja TCP-porttiskanneri",
-        "HTTP/TLS-varmenteiden tarkistus ja vasteajan mittaus",
-        "Wi-Fi-signaalianalyysi ja lähiverkon (LAN) laiteskanneri"
+        "Ping-testi · DNS-haku · Reittijäljitys · Jatkuva reitin valvonta (MTR)",
+        "Porttiskannaus · HTTPS / TLS · Salattu DNS: DoH / DoT · Polun MTU:n selvitys",
+        "Wi-Fi-kanava-analysaattori · Lähiverkon laitteet · Nopeustesti"
       ],
       "privacyNote": "Verkkotestit käynnistät vain sinä, ja ne ajetaan suoraan laitteeltasi. Diagnostiikkalokit pysyvät laitteellasi, ellet itse vie tai jaa niitä."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Yksityinen, 100 % laitteella toimiva PDF-pakkaaja ja täydellinen PDF-editori.",
-      "description": "Pakkaa PDF-tiedostoja tavoitekokoon tai eräajona, yhdistä, jaa, pura ja järjestä sivuja, muunna kuvia PDF:ksi tai PDF kuviksi, suojaa salasanalla, poista suojaus, lisää vesileimoja tai sivunumeroita ja poista metatiedot — kaikki offline-tilassa.",
+      "name": "PDF-pakkaaja ja PDF-työkalut",
+      "tagline": "Pienennä PDF-tiedostojen kokoa pitäen teksti terävänä",
+      "description": "PDF-pakkaaja ja PDF-työkalut\nPienennä PDF-tiedostojen kokoa pitäen teksti terävänä\n\nPDF-tiedostosi käsitellään täysin paikallisesti laitteellasi eikä niitä koskaan lähetetä palvelimillemme.\n\n• Pakkaa PDF — Pienennä PDF-kokoa älykkäästi\n• Eräpakkaus — Pakkaa useita PDF-tiedostoja peräkkäin\n• Yhdistä PDF — Yhdistä useita PDF-tiedostoja\n• Jaa PDF — Jaa sivuvälien mukaan\n• Poimi sivuja — Luo uusi PDF valituista sivuista\n• Järjestä sivut — Järjestä, kierrä, monista, poista\n• Kuva → PDF — Muunna valokuvat PDF:ksi\n• PDF → Kuva — Vie sivut JPG- tai PNG-muodossa\n• Poimi kuvat — Tallenna PDF:ään upotetut kuvat\n• Suojaa — Salaa PDF salasanalla\n• Avaa lukitus — Poista tunnettu salasana\n• Vesileima — Lisää teksti- tai kuvavesileima\n• Sivunumerot — Numeroi jokainen sivu siististi\n• Poista metatiedot — Tarkista ja puhdista PDF-tiedot\n\nAsiakirjasi pysyvät laitteellasi. Kaikki PDF- ja kuvatyökalut toimivat offline-tilassa.",
       "features": [
-        "Älykäs PDF-pakkaus tavoitetiedostokoolla ja erätilalla",
-        "Yhdistä, jaa, pura, järjestä uudelleen ja poista PDF-sivuja",
-        "Kuva PDF:ksi, PDF kuvaksi ja upotettujen kuvien purku",
-        "Salasanasuojaus, lukituksen poisto, vesileimat ja sivunumerointi",
-        "Poista arkaluonteiset PDF-metatiedot 100 % paikallisella käsittelyllä"
+        "Pakkaa PDF — Pienennä PDF-kokoa älykkäästi",
+        "Eräpakkaus — Pakkaa useita PDF-tiedostoja peräkkäin",
+        "Yhdistä PDF — Yhdistä useita PDF-tiedostoja",
+        "Jaa PDF — Jaa sivuvälien mukaan",
+        "Poimi sivuja — Luo uusi PDF valituista sivuista",
+        "Järjestä sivut — Järjestä, kierrä, monista, poista",
+        "Kuva → PDF — Muunna valokuvat PDF:ksi",
+        "PDF → Kuva — Vie sivut JPG- tai PNG-muodossa"
       ],
       "privacyNote": "PDF-tiedostosi ja kuvasi käsitellään yksinomaan Android-laitteellasi eikä niitä koskaan ladata kehittäjäpalvelimelle."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Pakkaa, muuta kokoa ja muunna valokuvia offline-tilassa ilman latauksia.",
-      "description": "Pienennä valokuvien tiedostokokoa kuvanlaadun säilyttäen, muuta mittoja tai muunna JPEG-, PNG- ja WebP-muotojen välillä täysin offline-tilassa, jotta henkilökohtaiset kuvasi eivät koskaan poistu laitteeltasi.",
+      "name": "Pakkaa ja pienennä kuvia",
+      "tagline": "Pakkaa kuvia, muuta kokoa ja muunna muotoa säästääksesi tallennustilaa.",
+      "description": "Tallenna ja jaa kuvasi helpommin Pakkaa ja pienennä kuvia -sovelluksella.\n\n• Säädä pakkauksen laatua.\n• Valitse tavoitekoko kilotavuina tai megatavuina.\n• Muuta mittoja tai kokoa prosentteina.\n• Käsittele useita valittuja kuvia.\n• Muunna JPEG-, PNG-, WebP- ja muihin käytettävissä oleviin muotoihin.\n• Katso esikatselu ja pakkaushistoria.\n\nKuvat käsitellään laitteellasi. Still-kuville; edistyneiden muotojen tuki riippuu Android-versiosta ja laitteesta. Tavoitekoko voi pienentää tarkkuutta. Tulokset vaihtelevat kuvan ja asetusten mukaan.\n\nSisältää mainoksia, käyttöanalytiikkaa ja kaatumisraportteja. Tiliä ei tarvita.\n\nYhteystiedot: anheiyouxia@gmail.com",
       "features": [
-        "Nopea yksittäisten ja erävalokuvien pakkaus laadun säädöllä",
-        "Muuta valokuvien kokoa mukautettujen mittojen tai prosentin mukaan",
-        "Muunna kuvamuotoja JPEG:n, PNG:n ja WebP:n välillä",
-        "Tiedostokoon esikatselu ennen ja jälkeen",
-        "100 % offline-käsittely ilman pilvilatauksia"
+        "Säädä pakkauksen laatua.",
+        "Valitse tavoitekoko kilotavuina tai megatavuina.",
+        "Muuta mittoja tai kokoa prosentteina.",
+        "Käsittele useita valittuja kuvia.",
+        "Muunna JPEG-, PNG-, WebP- ja muihin käytettävissä oleviin muotoihin.",
+        "Katso esikatselu ja pakkaushistoria."
       ],
       "privacyNote": "Valitut valokuvat pakataan ja skaalataan paikallisesti laitteellasi. Alkuperäiset kuvat pysyvät koskemattomina, ellet itse poista niitä."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Pienennä videotiedostojen kokoa paikallisesti pitäen videosi yksityisinä.",
-      "description": "Pakkaa suuret videot nopeasti tallennustilan säästämiseksi tai helppoon jakamiseen viestisovelluksissa. Säädä resoluutiota, bittinopeutta ja laatuesiasetuksia nopealla laitepohjaisella koodauksella.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Esiasetettu ja mukautettu resoluutio- ja bittinopeuspakkaus",
         "Arvioi tulostiedoston koko ennen pakkaamista",
@@ -162,43 +167,21 @@
       "privacyNote": "Videon pakkaus suoritetaan kokonaan laitteellasi. Videotiedostoja tai pikkukuvia ei ladata kehittäjäpalvelimille."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Erota kirkas MP3-ääni mistä tahansa videosta yksityisesti laitteellasi.",
-      "description": "Muunna videot laadukkaiksi MP3-äänitiedostoiksi sekunneissa. Valitse bittinopeus, leikkaa ääniosioita ja tallenna suoraan laitteellesi 100 % paikallisella käsittelyllä.",
+      "name": "Video MP3-muotoon: poimi ääni",
+      "tagline": "Poimi, leikkaa ja muunna videoiden ääni laitteella.",
+      "description": "Poimi ääni laitteellasi olevista videoista ja tallenna se sopivassa muodossa. Valitse video, määritä asetukset ja luo äänitiedosto muutamassa vaiheessa.\n\n• Tulostusmuodot: MP3, M4A, WAV, FLAC, OGG, OPUS ja MKA. Voit myös kopioida alkuperäisen ääniraidan suoraan ilman uudelleenkoodausta. Raidan tiedot säilyvät, ja valmiin tiedoston säiliömuoto määräytyy raidan alkuperäisen koodauksen mukaan.\n\n• Kun ääni koodataan uudelleen, voit valita bittinopeuden (esimerkiksi 32, 48, 64 tai 96 kb/s), näytteenottotaajuuden sekä mono- tai stereoäänen.\n\n• Valitse ja leikkaa haluamasi kohta. Kun ääni koodataan uudelleen, voit säätää äänenvoimakkuutta ja lisätä alku- tai loppuhäivytyksen.\n\n• Tarkastele muunnoshistoriaa ja tallenna tai jaa valmiit tiedostot.\n\nVideo muunnetaan laitteellasi, joten sitä ei tarvitse lähettää muunnosta varten. Käyttöliittymä on saatavilla useilla kielillä.\n\nAloita valitsemalla video, valitse sitten muoto ja asetukset ja tallenna äänitiedosto, kun muunnos on valmis.",
       "features": [
-        "Nopea äänen erotus videosta MP3-muotoon",
-        "Mukautettava äänen bittinopeus ja laatuasetukset",
-        "Tukee MP4-, MKV-, AVI-, MOV- ja muita videosäiliöitä",
-        "Selkeä, kevyt käyttöliittymä välittömällä tallennuksella",
-        "100 % paikallinen käsittely — muuntaminen ei vaadi internetiä"
+        "Valitse ja leikkaa haluamasi kohta. Kun ääni koodataan uudelleen, voit säätää äänenvoimakkuutta ja lisätä alku- tai loppuhäivytyksen.",
+        "Tarkastele muunnoshistoriaa ja tallenna tai jaa valmiit tiedostot."
       ],
       "privacyNote": "Äänen erotus toimii täysin offline-tilassa laitteellasi. Video- ja äänitiedostosi eivät koskaan poistu puhelimestasi."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Reaaliaikainen näytön tekstin käännös Offline-, Pilvi- ja Tekoäly-moottoreilla.",
-      "description": "Käännä tekstiä suoraan näytöltäsi peleissä, sarjakuvissa, sovelluksissa ja verkkosivuilla kelluvan kuplan avulla. Vaihda joustavasti 100 % offline-tilassa toimivan laitepohjaisen OCR/käännöksen, pilvi-API:en ja tekoälykäännösmoottorien välillä.",
-      "features": [
-        "Kelluva peittokuva välittömään reaaliaikaiseen näytön kääntämiseen",
-        "Joustava moottorivalinta: Offline laitteella, Cloud API tai Tekoäly",
-        "Tarkka laitepohjainen OCR-tekstintunnistus useille kirjoitusjärjestelmille",
-        "Aluevalinta- ja koko näytön käännöstilat",
-        "Toimii saumattomasti sovelluksissa, peleissä ja selaimissa"
-      ],
-      "privacyNote": "Näytön kaappaus tapahtuu vain, kun käynnistät käännöksen aktiivisesti. Offline-tilassa OCR ja käännös pysyvät 100 % laitteella; jos valitset Pilvi- tai Tekoäly-moottorin, vain tunnistettu teksti lähetetään valitsemallesi käännöspalveluntarjoajalle."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Muunna englannin läksyt ja tekstit sanakorostetuiksi lukuharjoitus-MP4-videoiksi.",
-      "description": "Luo innostavaa englanninkielistä ääntä ja MP4-lukuharjoitusvideoita mistä tahansa tekstistä tai läksystä — mukana sana sanalta -korostus ja lause lauseelta -toisto tehokkaaseen kieliharjoitteluun.",
-      "features": [
-        "Muunna englanninkieliset tekstit ja läksyt MP4-lukuharjoitusvideoiksi",
-        "Synkronoitu sana sanalta -korostus karaoketyyliin",
-        "Lause lauseelta -toistotila shadowing-harjoitteluun",
-        "Mukautettava puhenopeus, tauot ja selkeä tekstitystyyli",
-        "Vie MP4-videot paikallisesti helppoa jakamista ja offline-opiskelua varten"
-      ],
-      "privacyNote": "Syötetty teksti ja luodut MP4-videot tallennetaan paikallisesti laitteellesi. Kehittäjäpalvelimet eivät kerää läksytekstejä tai vietyjä videoita."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

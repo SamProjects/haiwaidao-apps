@@ -40,7 +40,8 @@
     "documents": "Awọn Iwe & PDF",
     "network": "Awọn Ohun Elo Nẹtiwọọki",
     "productivity": "Iṣelọpọ",
-    "education": "Ẹkọ"
+    "education": "Ẹkọ",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Pada si Gbogbo Awọn Aapù",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Oluyipada ohun ati fidio agbegbe gbogbo-ni-ọkan pẹlu FFmpeg CLI aṣa.",
-      "description": "Ti ffmpeg-kit-next ṣe agbara rẹ, ohun elo Android yii jẹ ki o yipada, funmorawon, fa ohun jade, ṣatunṣe iyara, darapọ awọn agekuru, ati ṣiṣe awọn aṣẹ FFmpeg aṣa patapata lori ẹrọ rẹ laisi intanẹẹti.",
+      "name": "Media Transcoder (Uses FFmpeg)",
+      "tagline": "Convert, compress and merge videos, extract audio and run FFmpeg commands.",
+      "description": "Bring everyday video and audio tasks into one toolkit. Choose a file on your device, set its output format, resolution and bitrate, and follow progress and processing history.\n\n• Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video compression: Reduce size while retaining quality\n• Video to audio: MP3, AAC, FLAC, WAV\n• Merge videos: Combine multiple videos into one file\n• Speed adjustment: Change speed from 0.25x to 4.0x\n• Audio to video: Create a video from audio and cover art\n• Replace background music: Replace or mix a video audio track\n\nUse the essential tools for free. Pro Lifetime unlocks advanced workflows and removes ads. Earn points by fully watching rewarded ads. Accumulate 30 points to redeem one hour of command-line access.\n\nPrivacy policy\nThis app processes media files selected by you locally on your device and does not upload media content to the developer’s servers. The app includes Google Mobile Ads; advertising data processing is subject to Google’s policies and your consent choices. See the online policy for the full statement, data practices, and contact details.\n\nTrademark and non-affiliation notice\nThis independently developed app is not an official FFmpeg product and is not endorsed or sponsored by its maintainers. FFmpeg is a trademark of Fabrice Bellard. Other trademarks belong to their respective owners.",
       "features": [
-        "Yipada laarin MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ati diẹ sii",
-        "Funmorawon fidio, atunṣe iyara, idapọ, ati dapọ orin abẹlẹ",
-        "Ipo laini aṣẹ FFmpeg aṣa ti a ṣe sinu pẹlu awọn awoṣe ti a le tun lo",
-        "100% iṣiṣẹ agbegbe lori ẹrọ — awọn faili media ko fi foonu rẹ silẹ rara",
-        "Itan iṣiṣẹ ati iṣakoso folda abajade ti o rọrun"
+        "Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video compression: Reduce size while retaining quality",
+        "Video to audio: MP3, AAC, FLAC, WAV",
+        "Merge videos: Combine multiple videos into one file",
+        "Speed adjustment: Change speed from 0.25x to 4.0x",
+        "Audio to video: Create a video from audio and cover art",
+        "Replace background music: Replace or mix a video audio track"
       ],
       "privacyNote": "Gbogbo iyipada fidio, ohun, ati aworan n ṣiṣẹ ni agbegbe nipasẹ awọn ile-ikawe FFmpeg. Sọfitiwia ominira; ko ni ibatan pẹlu iṣẹ akanṣe FFmpeg osise."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Ohun elo ayẹwo nẹtiwọọki Android ọjọgbọn & yanju iṣoro.",
-      "description": "Ṣe iwadii Wi-Fi ati awọn iṣoro nẹtiwọọki alagbeka ni iṣẹju-aaya pẹlu ayẹwo aifọwọyi tẹ-kan, awọn shatti Ping akoko gidi, lafiwe DNS, Traceroute, ọlọjẹ ibudo TCP, awọn sọwedowo HTTP/TLS, ati wiwa ẹrọ LAN.",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "Ayẹwo aṣiṣe nẹtiwọọki aifọwọyi pẹlu tẹ-kan",
-        "Ping akoko gidi ti o tẹsiwaju pẹlu awọn shatti idaduro ibaraenisepo",
-        "Lafiwe ipinnu DNS, Traceroute, ati ọlọjẹ ibudo TCP",
-        "Ayẹwo ijẹrisi HTTP/TLS ati akoko idahun",
-        "Itupalẹ ifihan Wi-Fi ati ọlọjẹ ẹrọ nẹtiwọọki agbegbe (LAN)"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "Awọn idanwo nẹtiwọọki ni iwọ nikan bẹrẹ ati pe wọn n ṣiṣẹ taara lati ẹrọ rẹ. Awọn igbasilẹ ayẹwo wa lori ẹrọ rẹ ayafi ti o ba gbejade tabi pin wọn pẹlu ọwọ."
     },
     "pdfcompressor": {
-      "name": "Olufunmorawon PDF & Ohun Elo",
-      "tagline": "Olufunmorawon PDF aladani, 100% lori ẹrọ ati olootu PDF pipe.",
-      "description": "Funmorawon PDF si iwọn faili ibi-afẹde tabi ni ipele, darapọ, pin, fa jade & ṣeto awọn oju-iwe, yi Aworan pada si PDF tabi PDF si Aworan, daabobo pẹlu ọrọ igbaniwọle, ṣii, ṣafikun aami-omi tabi awọn nọmba oju-iwe, ki o yọ metadata kuro — gbogbo rẹ laisi intanẹẹti.",
+      "name": "PDF Compressor & PDF Tools",
+      "tagline": "Reduce PDF file size while keeping text sharp",
+      "description": "PDF Compressor & PDF Tools\nReduce PDF file size while keeping text sharp\n\nYour PDF files are processed locally on your device and are never uploaded to our servers.\n\n• Compress PDF — Shrink PDF size smartly\n• Batch Compress — Compress multiple PDFs in sequence\n• Merge PDF — Combine multiple PDFs\n• Split PDF — Split by page ranges\n• Extract Pages — Pick pages into a new PDF\n• Organize — Reorder, rotate, duplicate\n• Image → PDF — Convert photos to PDF\n• PDF → Image — Export pages as JPG or PNG\n• Extract Images — Save embedded photos from PDF\n• Protect — Encrypt PDF with password\n• Unlock — Remove known password\n• Watermark — Add text or image stamp\n• Page Numbers — Number every page neatly\n• Remove Metadata — Inspect & strip PDF tags\n\nYour documents stay on your device. All PDF and image tools work offline.",
       "features": [
-        "Funmorawon PDF ọlọgbọn pẹlu iwọn faili ibi-afẹde ati ipo ipele",
-        "Darapọ, pin, fa jade, tunto, ati pa awọn oju-iwe PDF rẹ",
-        "Aworan si PDF, PDF si Aworan, ati yiyọ awọn aworan ti a fi sii",
-        "Idaabobo ọrọ igbaniwọle, ṣiṣi, aami-omi, ati fifi awọn nọmba oju-iwe kun",
-        "Yọ metadata PDF kuro pẹlu 100% iṣiṣẹ agbegbe"
+        "Compress PDF — Shrink PDF size smartly",
+        "Batch Compress — Compress multiple PDFs in sequence",
+        "Merge PDF — Combine multiple PDFs",
+        "Split PDF — Split by page ranges",
+        "Extract Pages — Pick pages into a new PDF",
+        "Organize — Reorder, rotate, duplicate",
+        "Image → PDF — Convert photos to PDF",
+        "PDF → Image — Export pages as JPG or PNG"
       ],
       "privacyNote": "Awọn PDF ati awọn aworan rẹ ni a ṣe ilana nikan lori ẹrọ Android rẹ ati pe a ko gbe wọn si olupin olùgbéejáde kankan."
     },
     "photocompressor": {
-      "name": "Olufunmorawon Fọto",
-      "tagline": "Funmorawon, yi iwọn pada, ki o yi awọn fọto pada laisi intanẹẹti ati laisi gbigbejade.",
-      "description": "Din iwọn faili fọto ku lakoko titọju didara wiwo, yi awọn iwọn pada, tabi yipada laarin awọn ọna kika JPEG, PNG, ati WebP patapata laisi intanẹẹti.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "Funmorawon fọto ẹyọkan ati ipele ni iyara pẹlu iṣakoso didara",
-        "Yi iwọn fọto pada nipasẹ awọn iwọn aṣa tabi ogorun",
-        "Yipada awọn ọna kika aworan laarin JPEG, PNG, ati WebP",
-        "Awotẹlẹ iwọn faili ṣaaju ati lẹhin",
-        "100% iṣiṣẹ laisi intanẹẹti pẹlu gbigbejade awọsanma odo"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "Awọn fọto ti a yan ni a funmorawon ati yi iwọn pada ni agbegbe lori ẹrọ rẹ. Awọn fọto atilẹba ko ni ifọwọkan ayafi ti o ba yan lati pa wọn rẹ."
     },
     "videocompressor": {
-      "name": "Olufunmorawon Fidio",
-      "tagline": "Din iwọn faili fidio ku ni agbegbe lakoko titọju awọn fidio rẹ ni ikọkọ.",
-      "description": "Funmorawon awọn fidio nla ni iyara lati fi aaye ipamọ pamọ tabi pin ni irọrun lori awọn aapù fifiranṣẹ. Ṣatunṣe ipinnu, bitrate, ati awọn tito tẹlẹ didara pẹlu fifi koodu yara lori ẹrọ.",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Tito tẹlẹ ati ipinnu aṣa & funmorawon bitrate",
         "Ṣe iṣiro iwọn faili abajade ṣaaju funmorawon",
@@ -162,9 +167,9 @@
       "privacyNote": "Funmorawon fidio ni a ṣe patapata lori ẹrọ rẹ. Ko si awọn faili fidio tabi awọn aworan kekere ti a gbejade si awọn olupin olùgbéejáde."
     },
     "video2mp3": {
-      "name": "Fidio si MP3",
-      "tagline": "Fa ohun MP3 mimọ jade lati fidio eyikeyi ni ikọkọ lori ẹrọ rẹ.",
-      "description": "Yi awọn fidio pada si awọn faili ohun MP3 didara giga ni iṣẹju-aaya. Yan bitrate, ge awọn apakan ohun, ki o fi pamọ taara si ẹrọ rẹ pẹlu 100% iṣiṣẹ agbegbe.",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "Yiyọ ohun fidio-si-MP3 ni iyara",
         "Bitrate ohun ti a le ṣatunṣe ati awọn aṣayan didara",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Yiyọ ohun n ṣiṣẹ patapata laisi intanẹẹti lori ẹrọ rẹ. Awọn faili fidio ati ohun rẹ ko fi foonu rẹ silẹ rara."
     },
-    "screentranslator": {
-      "name": "Olutumọ Iboju",
-      "tagline": "Itumọ ọrọ lori iboju ni akoko gidi pẹlu awọn ẹrọ Offline, Cloud, ati AI.",
-      "description": "Tumọ ọrọ taara lori iboju rẹ ninu awọn ere, awọn apanilerin, awọn aapù, ati awọn oju-iwe wẹẹbu pẹlu bubble ti n leefofo. Yipada ni irọrun laarin 100% offline OCR/itumọ lori ẹrọ, Cloud APIs, ati awọn ẹrọ itumọ AI.",
-      "features": [
-        "Ibori ti n leefofo fun itumọ iboju akoko gidi lẹsẹkẹsẹ",
-        "Yiyan ẹrọ rọ: Offline lori ẹrọ, Cloud API, tabi AI",
-        "Idanimọ ọrọ OCR lori ẹrọ ti o peye kọja awọn iwe afọwọkọ pupọ",
-        "Yiyan agbegbe ati awọn ipo itumọ iboju kikun",
-        "Ṣiṣẹ lainidi kọja awọn aapù, awọn ere, ati awọn aṣawakiri"
-      ],
-      "privacyNote": "Yiya iboju waye nikan nigbati o ba bẹrẹ itumọ. Ni ipo Offline, OCR ati itumọ duro 100% lori ẹrọ; ti o ba yan awọn ẹrọ Cloud tabi AI, ọrọ ti a mọ nikan ni a firanṣẹ si olupese itumọ ti o yan."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Yi iṣẹ-ile Gẹẹsi & ọrọ pada si awọn fidio MP4 kika-pẹlu ti o ṣe afihan ọrọ.",
-      "description": "Ṣẹda ohun kika-pẹlu Gẹẹsi ti o wuni ati awọn fidio MP4 lati ọrọ eyikeyi tabi iṣẹ-ile, pẹlu afihan ọrọ-nipasẹ-ọrọ ati atunwi gbolohun-nipasẹ-gbolohun fun adaṣe ede to munadoko.",
-      "features": [
-        "Yi awọn ọrọ Gẹẹsi ati iṣẹ-ile pada si awọn fidio MP4 kika-pẹlu",
-        "Afihan ọrọ-nipasẹ-ọrọ ti a muuṣiṣẹpọ bi karaoke",
-        "Ipo atunwi gbolohun-nipasẹ-gbolohun fun adaṣe sọrọ",
-        "Iyara ọrọ ti a le ṣatunṣe, awọn idaduro, ati aṣa akọle ti o han gbangba",
-        "Gbe awọn fidio MP4 jade ni agbegbe fun pinpin irọrun ati ikẹkọ laisi intanẹẹti"
-      ],
-      "privacyNote": "Ọrọ ti a tẹ sii ati awọn fidio MP4 ti a ṣẹda ni a tọju ni agbegbe lori ẹrọ rẹ. Ko si ọrọ iṣẹ-ile tabi awọn fidio ti a gbejade ti awọn olupin olùgbéejáde n gba."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

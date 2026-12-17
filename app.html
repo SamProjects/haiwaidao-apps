@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem('color-scheme')??'light dark';}catch{}</script>
   <title>App Details — Haiwaidao Apps</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -13,8 +15,8 @@
         <span class="brand-mark">H</span>
         <span>Haiwaidao Apps</span>
       </a>
-      <nav class="nav-links">
-        <a href="index.html" data-lang-link="index.html" data-i18n="nav.apps">Apps</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" data-lang-link="index.html" class="active" data-i18n="nav.apps">Apps</a>
         <a href="privacy.html" data-lang-link="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
         <a href="mailto:anheiyouxia@gmail.com" data-i18n="nav.contact">Contact</a>
         <a href="https://github.com/SamProjects/haiwaidao-apps" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
@@ -23,13 +25,16 @@
         <button type="button" class="btn" id="langPickerBtn" aria-label="Select language">
           🌐 <span id="langPickerBtnLabel">English</span>
         </button>
-        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">🌙</button>
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle color scheme">🌙</button>
       </div>
     </div>
   </header>
 
   <main class="page-shell">
-    <div class="container" id="appDetailRoot"></div>
+    <div class="container">
+      <a class="back-link" href="index.html" data-lang-link="index.html" data-i18n="privacy.backHome">← Back to All Apps</a>
+      <div id="appDetailRoot"></div>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -43,24 +48,20 @@
     </div>
   </footer>
 
-  <!-- Lightbox for Screenshots -->
-  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-    <img id="lightboxImg" src="" alt="Screenshot preview" />
-  </div>
-
-  <!-- 64-Language Searchable Modal -->
-  <div class="modal-backdrop" id="langModal" role="dialog" aria-modal="true" aria-label="Language Selector">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h3>🌐 Language (64+)</h3>
-        <button type="button" class="icon-btn" id="langModalClose" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-search">
-        <input type="search" id="langSearchInput" data-i18n-placeholder="catalog.languageSearchPlaceholder" placeholder="Search 64 languages..." />
-      </div>
-      <div class="lang-grid" id="langGrid"></div>
+  <dialog class="modal-dialog" id="langModal" closedby="any" aria-labelledby="langModalTitle">
+    <div class="modal-header">
+      <h3 id="langModalTitle">🌐 Language (64+)</h3>
+      <button type="button" class="icon-btn" id="langModalClose" aria-label="Close">✕</button>
     </div>
-  </div>
+    <div class="modal-search">
+      <input type="search" id="langSearchInput" data-i18n-placeholder="catalog.languageSearchPlaceholder" placeholder="Search 64 languages..." />
+    </div>
+    <div class="lang-grid" id="langGrid"></div>
+  </dialog>
+
+  <dialog class="lightbox-dialog" id="lightboxModal" closedby="any" aria-label="Screenshot Preview">
+    <img class="lightbox-img" id="lightboxImg" src="" alt="App screenshot" />
+  </dialog>
 
   <script type="module" src="assets/js/app-detail.js"></script>
 </body>

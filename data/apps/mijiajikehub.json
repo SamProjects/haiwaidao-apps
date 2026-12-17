@@ -1,0 +1,28 @@
+{
+  "slug": "mijiajikehub",
+  "packageId": "com.haiwaidao.mijiajikehub",
+  "category": "smarthome",
+  "accentColor": "#ea580c",
+  "fallbackGlyph": "HUB",
+  "onDevice": true,
+  "effectiveDate": "2026-12-01",
+  "lastUpdated": "2026-12-16",
+  "permissions": [
+    "INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE — Connect directly to your local Mijia Hub over home LAN via encrypted WebSocket (secp256k1 ECJPAKE + AES-128-GCM)",
+    "FOREGROUND_SERVICE — Maintain stable LAN keep-alive heartbeat (25s) while editing or debugging automation rules"
+  ],
+  "thirdPartySdks": [
+    "No third-party cloud relay servers",
+    "Optional user-configured AI API endpoint (only when explicitly enabled by the user with their own API key)"
+  ],
+  "icon": "assets/images/apps/mijiajikehub/icon.png",
+  "featureGraphic": "assets/images/apps/mijiajikehub/feature-graphic.png",
+  "screenshots": [
+    "assets/images/apps/mijiajikehub/screenshots/01.png",
+    "assets/images/apps/mijiajikehub/screenshots/02.png",
+    "assets/images/apps/mijiajikehub/screenshots/03.png",
+    "assets/images/apps/mijiajikehub/screenshots/04.png"
+  ],
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.mijiajikehub",
+  "languagesCount": 3
+}

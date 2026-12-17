@@ -40,7 +40,8 @@
     "documents": "Dokumentai ir PDF",
     "network": "Tinklo įrankiai",
     "productivity": "Produktyvumas",
-    "education": "Švietimas"
+    "education": "Švietimas",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Grįžti į visas programėles",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Viskas viename lokalus garso ir vaizdo perkoduotojas su pasirinktine FFmpeg CLI.",
-      "description": "Veikianti su ffmpeg-kit-next, ši universali Android priemonė leidžia konvertuoti, glaudinti, išskirti garsą, keisti greitį, sujungti klipus ir vykdyti pasirinktines FFmpeg komandas visiškai be interneto jūsų įrenginyje.",
+      "name": "Medijos keitiklis FFmpeg",
+      "tagline": "Konvertuokite, glaudinkite ir junkite vaizdo įrašus, išgaukite garsą su FFmpeg.",
+      "description": "Kasdienės vaizdo ir garso užduotys viename įrankyje. Pasirinkite failą, nustatykite formatą, raišką ir bitų spartą, stebėkite eigą ir istoriją.\n\n• Vaizdo įrašo konvertavimas: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Vaizdo įrašo glaudinimas: Sumažinkite dydį išlaikydami kokybę\n• Ištraukti garsą iš vaizdo įrašo: MP3, AAC, FLAC, WAV\n• Vaizdo įrašų sujungimas: Sujunkite kelis vaizdo įrašus į vieną failą\n• Greičio keitimas: Keiskite greitį nuo 0,25x iki 4,0x\n• Garsas į vaizdo įrašą: Sukurkite vaizdo įrašą iš garso ir viršelio\n• Foninės muzikos keitimas: Pakeiskite arba sumaišykite vaizdo įrašo garso takelį\n\nNaudokite pagrindinius įrankius nemokamai. „Pro“ visam laikui atrakina pažangias darbo eigas ir pašalina skelbimus. Iki galo peržiūrėję atlygio reklamą gausite taškų. Sukaupkite 30 taškų ir iškeiskite juos į 1 valandos komandinės eilutės prieigą.\n\nPrivatumo politika\nŠi programa jūsų pasirinktus medijos failus apdoroja vietoje, jūsų įrenginyje, ir neįkelia medijos turinio į kūrėjo serverius. Programoje naudojama Google Mobile Ads; reklamos duomenys tvarkomi pagal Google politiką ir jūsų sutikimo pasirinkimus. Išsami informacija pateikta internetinėje privatumo politikoje.\n\nPranešimas apie prekių ženklą ir ryšio nebuvimą\nŠi nepriklausomai sukurta programa nėra oficialus FFmpeg produktas, jos nepatvirtino ir neremia FFmpeg prižiūrėtojai. FFmpeg yra Fabrice Bellard prekių ženklas. Kiti prekių ženklai priklauso atitinkamiems jų savininkams.",
       "features": [
-        "Konvertuokite tarp MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ir kitų formatų",
-        "Vaizdo glaudinimas, greičio reguliavimas, sujungimas ir foninės muzikos maišymas",
-        "Integruotas pasirinktinis FFmpeg komandinės eilutės režimas su pakartotinai naudojamais šablonais",
-        "100 % lokalus apdorojimas įrenginyje — medijos failai niekada nepalieka jūsų telefono",
-        "Apdorojimo istorija ir lankstus išvesties aplankų valdymas"
+        "Vaizdo įrašo konvertavimas: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Vaizdo įrašo glaudinimas: Sumažinkite dydį išlaikydami kokybę",
+        "Ištraukti garsą iš vaizdo įrašo: MP3, AAC, FLAC, WAV",
+        "Vaizdo įrašų sujungimas: Sujunkite kelis vaizdo įrašus į vieną failą",
+        "Greičio keitimas: Keiskite greitį nuo 0,25x iki 4,0x",
+        "Garsas į vaizdo įrašą: Sukurkite vaizdo įrašą iš garso ir viršelio",
+        "Foninės muzikos keitimas: Pakeiskite arba sumaišykite vaizdo įrašo garso takelį"
       ],
       "privacyNote": "Visas vaizdo, garso ir vaizdų perkodavimas vyksta lokaliai per FFmpeg dinamines bibliotekas. Nepriklausoma programinė įranga; nesusijusi su oficialiu FFmpeg projektu."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Profesionalus Android tinklo diagnostikos ir trikčių šalinimo įrankių rinkinys.",
-      "description": "Per kelias sekundes diagnozuokite Wi-Fi ir mobiliojo tinklo problemas naudodami vieno paspaudimo sluoksniuotą automatinę diagnostiką, nuolatines realaus laiko Ping diagramas, DNS paieškos palyginimą, Traceroute, TCP prievadų skenavimą, HTTP/TLS patikras ir LAN įrenginių paiešką.",
+      "tagline": "Diagnostika vienu paspaudimu · Tinklo įrankiai",
+      "description": "Diagnostika vienu paspaudimu\nAutomatiškai tikrinamas fizinis ryšys, Wi-Fi kokybė, šliuzas, DNS, IPv4/IPv6 adresai, TCP ryšio užmezgimas ir HTTPS pasiekiamumas.\n\nTinklo įrankiai\n• Ping testas · DNS užklausa · Maršruto atsekimas · Nuolatinis maršruto stebėjimas (MTR)\n• Prievadų tikrinimas · HTTPS/TLS · Šifruotas DNS: DoH / DoT · Kelio MTU nustatymas\n• Wi-Fi kanalų analizatorius · Įrenginių paieška vietiniame tinkle (LAN) · Spartos testas\n\nPeržiūrėkite netoliese esančius prieigos taškus ir kanalų naudojimą. Nuskaitymo rezultatai priklauso nuo leidimų ir „Android“ nustatytų nuskaitymo apribojimų.\n\nIstorija ir žurnalai · Diagnostikos paskirties šablonai · Asmens duomenų maskavimas",
       "features": [
-        "Vieno paspaudimo sluoksniuota automatinė tinklo trikčių diagnostika",
-        "Nuolatinis realaus laiko Ping su interaktyviomis delsos diagramomis",
-        "DNS skiriamosios gebos palyginimas, Traceroute ir TCP prievadų skeneris",
-        "HTTP/TLS sertifikatų tikrinimas ir atsako laiko matavimas",
-        "Wi-Fi signalo analizė ir vietinio tinklo (LAN) įrenginių skeneris"
+        "Ping testas · DNS užklausa · Maršruto atsekimas · Nuolatinis maršruto stebėjimas (MTR)",
+        "Prievadų tikrinimas · HTTPS/TLS · Šifruotas DNS: DoH / DoT · Kelio MTU nustatymas",
+        "Wi-Fi kanalų analizatorius · Įrenginių paieška vietiniame tinkle (LAN) · Spartos testas"
       ],
       "privacyNote": "Tinklo testus inicijuojate tik jūs ir jie vykdomi tiesiogiai iš jūsų įrenginio. Diagnostikos žurnalai lieka jūsų įrenginyje, nebent juos patys eksportuojate ar bendrinate."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privatus, 100 % įrenginyje veikiantis PDF glaudintuvas ir visapusiškas PDF redaktorius.",
-      "description": "Glaudinkite PDF failus iki tikslinio dydžio arba paketais, sujunkite, padalinkite, išskirkite ir tvarkykite puslapius, konvertuokite vaizdus į PDF arba PDF į vaizdus, apsaugokite, atrakinkite, pridėkite vandens ženklus ar puslapių numerius ir pašalinkite metaduomenis — viskas be interneto.",
+      "name": "PDF Kompresorius",
+      "tagline": "Sumažinkite PDF failo dydį išsaugodami ryškų tekstą",
+      "description": "PDF Kompresorius & PDF įrankiai\nSumažinkite PDF failo dydį išsaugodami ryškų tekstą\n\nJūsų PDF failai apdorojami tik jūsų įrenginyje ir niekada neįkeliami į mūsų serverius.\n\n• Glaudinti PDF — Išmaniai sumažinkite PDF dydį\n• Paketinis glaudinimas — Nuosekliai glaudinkite kelis PDF\n• Sujungti PDF — Sujunkite kelis PDF failus\n• Padalyti PDF — Dalyti pagal puslapių intervalus\n• Išskirti puslapius — At rinkti puslapius į naują PDF\n• Tvarkyti — Perrikiuoti, pasukti, dubliuoti\n• Vaizdas → PDF — Konvertuoti nuotraukas į PDF\n• PDF → Vaizdas — Eksportuoti puslapius kaip JPG arba PNG\n• Išskirti vaizdus — Išsaugoti įterptas nuotraukas iš PDF\n• Apsaugoti — Užšifruoti PDF slaptažodžiu\n• Atrakinti — Pašalinti žinomą slaptažodį\n• Vandenženklis — Pridėti teksto ar vaizdo antspaudą\n• Puslapių numeriai — Tvarkingai sunumeruoti puslapius\n• Pašalinti metaduomenis — Peržiūrėti & išvalyti PDF žymas\n\nDokumentai lieka jūsų įrenginyje. Visi PDF ir vaizdų įrankiai veikia neprisijungus.",
       "features": [
-        "Išmanusis PDF glaudinimas su tiksliniu failo dydžiu ir paketiniu režimu",
-        "PDF puslapių sujungimas, padalijimas, išskyrimas, pertvarkymas ir trynimas",
-        "Vaizdas į PDF, PDF į vaizdą ir įterptųjų vaizdų išskyrimas",
-        "Apsauga slaptažodžiu, atrakinimas, vandens ženklai ir puslapių numeravimas",
-        "Jautrių PDF metaduomenų šalinimas su 100 % lokaliu apdorojimu"
+        "Glaudinti PDF — Išmaniai sumažinkite PDF dydį",
+        "Paketinis glaudinimas — Nuosekliai glaudinkite kelis PDF",
+        "Sujungti PDF — Sujunkite kelis PDF failus",
+        "Padalyti PDF — Dalyti pagal puslapių intervalus",
+        "Išskirti puslapius — At rinkti puslapius į naują PDF",
+        "Tvarkyti — Perrikiuoti, pasukti, dubliuoti",
+        "Vaizdas → PDF — Konvertuoti nuotraukas į PDF",
+        "PDF → Vaizdas — Eksportuoti puslapius kaip JPG arba PNG"
       ],
       "privacyNote": "Jūsų PDF failai ir vaizdai apdorojami išskirtinai jūsų Android įrenginyje ir niekada neįkeliami į jokį kūrėjo serverį."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Glaudinkite, keiskite dydį ir konvertuokite nuotraukas be interneto ir be įkėlimų.",
-      "description": "Sumažinkite nuotraukų failų dydį išsaugodami vaizdo kokybę, pakeiskite matmenis arba konvertuokite tarp JPEG, PNG ir WebP formatų visiškai be interneto, kad asmeninės nuotraukos niekada nepaliktų jūsų įrenginio.",
+      "name": "Nuotraukų glaudinimas",
+      "tagline": "Glaudinkite nuotraukas, keiskite dydį ir formatą, kad sutaupytumėte vietos.",
+      "description": "Lengviau išsaugokite ir bendrinkite nuotraukas su Nuotraukų glaudinimas.\n\n• Nustatykite glaudinimo kokybę.\n• Pasirinkite tikslinį failo dydį KB arba MB.\n• Keiskite matmenis arba mastelį procentais.\n• Apdorokite kelias pasirinktas nuotraukas.\n• Konvertuokite į JPEG, PNG, WebP ir kitus galimus formatus.\n• Peržiūrėkite rezultatus ir glaudinimo istoriją.\n\nNuotraukos apdorojamos jūsų įrenginyje. Skirta nejudantiems vaizdams; pažangių formatų palaikymas priklauso nuo Android versijos ir įrenginio. Tikslinis dydis gali sumažinti raišką. Rezultatai priklauso nuo vaizdo ir nustatymų.\n\nYra skelbimų, naudojimo analizė ir strigčių ataskaitos. Paskyra nereikalinga.\n\nKontaktai: anheiyouxia@gmail.com",
       "features": [
-        "Greitas pavienis ir paketinis nuotraukų glaudinimas su kokybės kontrole",
-        "Nuotraukų dydžio keitimas pagal pasirinktus matmenis arba procentus",
-        "Vaizdo formatų konvertavimas tarp JPEG, PNG ir WebP",
-        "Failo dydžio peržiūra prieš ir po glaudinimo",
-        "100 % apdorojimas be interneto, be jokio įkėlimo į debesį"
+        "Nustatykite glaudinimo kokybę.",
+        "Pasirinkite tikslinį failo dydį KB arba MB.",
+        "Keiskite matmenis arba mastelį procentais.",
+        "Apdorokite kelias pasirinktas nuotraukas.",
+        "Konvertuokite į JPEG, PNG, WebP ir kitus galimus formatus.",
+        "Peržiūrėkite rezultatus ir glaudinimo istoriją."
       ],
       "privacyNote": "Pasirinktos nuotraukos glaudinamos ir jų dydis keičiamas lokaliai jūsų įrenginyje. Originalios nuotraukos lieka nepaliestos, nebent pasirinksite jas ištrinti."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Sumažinkite vaizdo įrašų failų dydį lokaliai, išsaugodami savo privatumą.",
-      "description": "Greitai suglaudinkite didelius vaizdo įrašus, kad sutaupytumėte vietos arba lengvai bendrintumėte susirašinėjimo programėlėse. Reguliuokite skiriamąją gebą, bitų spartą ir kokybės nustatymus naudodami greitą lokalų kodavimą.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Iš anksto nustatytas ir pasirinktinis skiriamosios gebos bei bitų spartos glaudinimas",
         "Išvesties failo dydžio įvertinimas prieš glaudinimą",
@@ -162,9 +167,9 @@
       "privacyNote": "Vaizdo įrašų glaudinimas atliekamas tik jūsų įrenginyje. Jokie vaizdo failai ar miniatiūros neįkeliami į kūrėjo serverius."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Išskirkite aiškų MP3 garsą iš bet kurio vaizdo įrašo privačiai savo įrenginyje.",
-      "description": "Per kelias sekundes paverskite vaizdo įrašus aukštos kokybės MP3 garso failais. Pasirinkite bitų spartą, apkarpykite garso ištraukas ir išsaugokite tiesiogiai įrenginyje su 100 % lokaliu apdorojimu.",
+      "name": "Audio iš video į MP3",
+      "tagline": "Ištraukite garsą iš vaizdo įrašo, jį koreguokite ir išsaugokite norimu formatu.",
+      "description": "Ištraukite garsą iš įrenginyje esančių vaizdo įrašų ir išsaugokite jį tinkamu formatu. Galite pasirinkti pradinį garso takelį arba nustatyti konvertavimo parinktis, tada išsaugoti failą ar juo bendrinti. Konvertavimas vyksta įrenginyje, todėl vaizdo įrašo įkelti nereikia.\n\nPASIRINKITE FORMATĄ\nEksportuokite garsą MP3, M4A, WAV, FLAC, OGG, OPUS arba MKA formatu. Jei norite išlaikyti pradinį garso takelį, rinkitės kopijavimo režimą: takelis perkeliamas nekoduojant iš naujo. Galutinio failo formatas priklauso nuo šaltinio garso kodeko.\n\nNUSTATYKITE KOKYBĘ\nPerkodavimo režimu pasirinkite duomenų spartą, įskaitant 32, 48, 64 arba 96 kb/s, diskretizavimo dažnį ir mono arba stereo garsą. Taip pritaikysite failo parametrus jo dydžiui ir paskirčiai.\n\nAPKIRPKITE IR KOREGUOKITE GARSĄ\nNurodykite norimo fragmento pradžią ir pabaigą. Apkirpti galima ir kopijuojant pradinį garso takelį. Garsumui keisti ir laipsniško garso atsiradimo ar išnykimo efektams reikia perkoduoti.\n\nIŠSAUGOKITE IR BENDRINKITE\nParuoštą failą išsaugokite įrenginyje arba bendrinkite kitoje programėlėje. Konvertavimo istoriją galite peržiūrėti programėlėje. Sąsaja pasiekiama keliomis kalbomis.\n\nKAIP PRADĖTI\nPasirinkite vaizdo įrašą ir nustatykite parametrus, tada eksportuokite garsą. Paruoštą failą galite išsaugoti įrenginyje arba bendrinti kitoje programėlėje.",
       "features": [
         "Greitas garso išskyrimas iš vaizdo įrašo į MP3",
         "Pasirinktinė garso bitų sparta ir kokybės parinktys",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Garso išskyrimas vyksta visiškai be interneto jūsų įrenginyje. Jūsų vaizdo ir garso failai niekada nepalieka jūsų telefono."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Realaus laiko ekrano teksto vertimas su neprisijungus, debesies ir AI varikliais.",
-      "description": "Verskite tekstą tiesiogiai ekrane žaidimuose, komiksuose, programėlėse ir tinklalapiuose naudodami slankiojantį burbulą. Lanksčiai perjunkite tarp 100 % neprisijungus veikiančio OCR/vertimo, debesies API ir AI vertimo variklių.",
-      "features": [
-        "Slankiojantis sluoksnis momentiniam realaus laiko ekrano vertimui",
-        "Lankstus variklio pasirinkimas: neprisijungus įrenginyje, debesies API arba AI",
-        "Tikslus įrenginyje veikiantis OCR teksto atpažinimas įvairiomis rašto sistemomis",
-        "Pasirinktos srities ir viso ekrano vertimo režimai",
-        "Sklandžiai veikia programėlėse, žaidimuose ir naršyklėse"
-      ],
-      "privacyNote": "Ekrano fiksavimas vyksta tik tada, kai aktyviai paleidžiate vertimą. Neprisijungus režime OCR ir vertimas lieka 100 % įrenginyje; pasirinkus debesies ar AI variklius, pasirinktam vertimo teikėjui siunčiamas tik atpažintas tekstas."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Paverskite anglų kalbos namų darbus ir tekstus MP4 vaizdo įrašais su žodžių paryškinimu.",
-      "description": "Kurkite įtraukiančius anglų kalbos skaitymo garso ir MP4 vaizdo įrašus iš bet kurio teksto ar namų darbų užduoties, su žodis po žodžio paryškinimu ir kartojimu sakinys po sakinio efektyviai kalbos praktikai.",
-      "features": [
-        "Paverskite angliškus tekstus ir namų darbus skaitymo MP4 vaizdo įrašais",
-        "Sinchronizuotas žodis po žodžio karaokės stiliaus paryškinimas",
-        "Kartojimo sakinys po sakinio režimas tarimo praktikai",
-        "Pasirinktinis kalbėjimo greitis, pauzės ir aiškus subtitrų stilius",
-        "Eksportuokite MP4 vaizdo įrašus lokaliai lengvam bendrinimui ir mokymuisi be interneto"
-      ],
-      "privacyNote": "Įvestas tekstas ir sugeneruoti MP4 vaizdo įrašai saugomi lokaliai jūsų įrenginyje. Kūrėjo serveriai nerenka namų darbų tekstų ar eksportuotų vaizdo įrašų."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

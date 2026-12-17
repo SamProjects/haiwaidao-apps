@@ -1,19 +1,32 @@
 {
   "slug": "netdoctor",
   "packageId": "com.haiwaidao.netdoctor",
-  "version": "0.0.7",
   "category": "network",
-  "accentColor": "#10b981",
-  "icon": "assets/images/apps/netdoctor/icon.png",
+  "accentColor": "#0d9488",
   "fallbackGlyph": "ND",
   "onDevice": true,
-  "playStoreUrl": "",
-  "effectiveDate": "2026-10-07",
-  "lastUpdated": "2026-10-07",
+  "effectiveDate": "2026-08-21",
+  "lastUpdated": "2026-12-16",
   "permissions": [
-    "INTERNET & ACCESS_NETWORK_STATE",
-    "ACCESS_WIFI_STATE",
-    "ACCESS_FINE_LOCATION (Optional, for Wi-Fi SSID/BSSID analysis on Android)"
+    "INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE — Run Ping, DNS, Traceroute, MTR, Port Scan, DoH/DoT, and speed diagnostics",
+    "ACCESS_FINE_LOCATION (Optional) — Required by Android OS solely to scan nearby Wi-Fi access points and channel congestion; location is never uploaded or stored externally"
   ],
-  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+  "thirdPartySdks": [
+    "Google Mobile Ads (AdMob)",
+    "Google User Messaging Platform (UMP)",
+    "Firebase Analytics & Crashlytics"
+  ],
+  "icon": "assets/images/apps/netdoctor/icon.png",
+  "featureGraphic": "assets/images/apps/netdoctor/feature-graphic.png",
+  "screenshots": [
+    "assets/images/apps/netdoctor/screenshots/01.png",
+    "assets/images/apps/netdoctor/screenshots/02.png",
+    "assets/images/apps/netdoctor/screenshots/03.png",
+    "assets/images/apps/netdoctor/screenshots/04.png",
+    "assets/images/apps/netdoctor/screenshots/05.png",
+    "assets/images/apps/netdoctor/screenshots/06.png",
+    "assets/images/apps/netdoctor/screenshots/07.png"
+  ],
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.netdoctor",
+  "languagesCount": 56
 }

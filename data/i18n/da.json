@@ -40,7 +40,8 @@
     "documents": "Dokumenter og PDF",
     "network": "Netværksværktøjer",
     "productivity": "Produktivitet",
-    "education": "Uddannelse"
+    "education": "Uddannelse",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Tilbage til alle apps",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Alt-i-én lokal lyd- og videokonverter med brugerdefineret FFmpeg CLI.",
-      "description": "Drevet af ffmpeg-kit-next lader dette alsidige Android-værktøj dig konvertere, komprimere, udtrække lyd, justere hastighed, flette klip og køre brugerdefinerede FFmpeg-kommandoer helt offline på din enhed.",
+      "name": "Video- og lydkonverter FFmpeg",
+      "tagline": "Konvertér, komprimér og saml videoer, udtræk lyd og brug egne FFmpeg-kommandoer.",
+      "description": "Saml hverdagens video- og lydopgaver i ét værktøj. Vælg en fil, indstil format, opløsning og bitrate, og følg fremdrift og historik.\n\n• Videokonvertering: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Videokomprimering: Reducer størrelsen, og bevar kvaliteten\n• Video til lyd: MP3, AAC, FLAC, WAV\n• Flet videoer: Kombiner flere videoer i én fil\n• Hastighedsjustering: Skift hastighed fra 0,25x til 4,0x\n• Lyd til video: Opret en video ud fra lyd og et omslagsbillede\n• Udskift baggrundsmusik: Udskift eller bland en videos lydspor\n\nBrug de vigtigste værktøjer gratis. Pro for altid låser op for avancerede arbejdsgange og fjerner annoncer. Se en belønningsannonce helt færdig for at få point. Saml 30 point, og indløs dem for 1 times brug af kommandolinjetilstand.\n\nPrivatlivspolitik\nDenne app behandler de mediefiler, du vælger, lokalt på din enhed og uploader ikke medieindhold til udviklerens servere. Appen indeholder Google Mobile Ads; behandlingen af annoncedata følger Googles politikker og dine samtykkevalg. Se privatlivspolitikken online for alle oplysninger.\n\nMeddelelse om varemærker og manglende tilknytning\nDenne uafhængigt udviklede app er ikke et officielt FFmpeg-produkt og er hverken godkendt eller sponsoreret af projektets vedligeholdere. FFmpeg er et varemærke tilhørende Fabrice Bellard. Andre varemærker tilhører deres respektive ejere.",
       "features": [
-        "Konvertér mellem MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV m.fl.",
-        "Videokomprimering, hastighedsjustering, fletning og miksning af baggrundsmusik",
-        "Indbygget brugerdefineret FFmpeg-kommandolinjetilstand med genanvendelige skabeloner",
-        "100 % lokal behandling på enheden — mediefiler forlader aldrig din telefon",
-        "Behandlingshistorik og fleksibel styring af outputmapper"
+        "Videokonvertering: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Videokomprimering: Reducer størrelsen, og bevar kvaliteten",
+        "Video til lyd: MP3, AAC, FLAC, WAV",
+        "Flet videoer: Kombiner flere videoer i én fil",
+        "Hastighedsjustering: Skift hastighed fra 0,25x til 4,0x",
+        "Lyd til video: Opret en video ud fra lyd og et omslagsbillede",
+        "Udskift baggrundsmusik: Udskift eller bland en videos lydspor"
       ],
       "privacyNote": "Al video-, lyd- og billedkonvertering kører lokalt via dynamiske FFmpeg-biblioteker. Uafhængig software; ikke tilknyttet det officielle FFmpeg-projekt."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Professionelt Android-værktøjssæt til netværksdiagnostik og fejlfinding.",
-      "description": "Diagnosticér Wi-Fi- og mobilnetværksproblemer på få sekunder med lagdelt autodiagnose med ét tryk, kontinuerlige Ping-grafer i realtid, DNS-sammenligning, Traceroute, TCP-portscanning, HTTP/TLS-tjek og LAN-enhedsregistrering.",
+      "tagline": "Netværksdiagnostik med ét tryk · Netværksværktøjer",
+      "description": "Netværksdiagnostik med ét tryk\nTester automatisk det fysiske link, Wi-Fi-kvaliteten, gatewayen, DNS, IPv4/IPv6, TCP-forbindelsen og HTTPS-forbindelsen.\n\nNetværksværktøjer\n• Ping-test · DNS-opslag · Rutesporing · Løbende rutemonitorering (MTR)\n• Portscanning · HTTPS/TLS · Krypteret DNS: DoH / DoT · Opdagelse af stiens MTU\n• Wi-Fi-kanalanalyse · LAN-scanning · Hastighedstest\n\nUndersøg nærliggende adgangspunkter og kanalbrug. Resultaterne afhænger af tilladelser og Androids scanningsbegrænsninger.\n\nHistorik og logfiler · Forudindstillinger for diagnostiske mål · Sløring af personlige oplysninger",
       "features": [
-        "Lagdelt automatisk netværksfejldiagnose med ét tryk",
-        "Kontinuerlig Ping i realtid med interaktive latensgrafer",
-        "Sammenligning af DNS-opslag, Traceroute og TCP-portscanner",
-        "HTTP/TLS-certifikatinspektion og svartidsmåling",
-        "Wi-Fi-signalanalyse og scanner til enheder på lokalnetværket (LAN)"
+        "Ping-test · DNS-opslag · Rutesporing · Løbende rutemonitorering (MTR)",
+        "Portscanning · HTTPS/TLS · Krypteret DNS: DoH / DoT · Opdagelse af stiens MTU",
+        "Wi-Fi-kanalanalyse · LAN-scanning · Hastighedstest"
       ],
       "privacyNote": "Netværkstests startes kun af dig og kører direkte fra din enhed. Diagnostiklogfiler forbliver på din enhed, medmindre du manuelt eksporterer eller deler dem."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privat, 100 % lokal PDF-kompressor og komplet PDF-editor.",
-      "description": "Komprimér PDF'er til en målfilstørrelse eller i batch, flet, opdel, udtræk og organisér sider, konvertér billede til PDF eller PDF til billede, adgangskodebeskyt, lås op, tilføj vandmærker eller sidetal og fjern metadata — helt offline.",
+      "name": "PDF-komprimering",
+      "tagline": "Reducer PDF-filstørrelsen og bevar skarp tekst",
+      "description": "PDF-komprimering & PDF-værktøjer\nReducer PDF-filstørrelsen og bevar skarp tekst\n\nDine PDF-filer behandles lokalt på din enhed og uploades aldrig til vores servere.\n\n• Komprimer PDF — Reducer PDF-størrelse smart\n• Batch-komprimering — Komprimer flere PDF-filer i rækkefølge\n• Flet PDF — Saml flere PDF-filer til én\n• Opdel PDF — Opdel efter sideintervaller\n• Udtræk sider — Vælg sider til en ny PDF\n• Organiser — Omarranger, roter, dupliker\n• Billede → PDF — Konverter fotos til PDF\n• PDF → Billede — Eksporter sider som JPG eller PNG\n• Udtræk billeder — Gem indlejrede billeder fra PDF\n• Beskyt — Krypter PDF med adgangskode\n• Lås op — Fjern kendt adgangskode\n• Vandmærke — Tilføj tekst- eller billedstempel\n• Sidetal — Nummerer hver side pænt\n• Fjern metadata — Se og ryd PDF-tags\n\nDine dokumenter bliver på enheden. Alle PDF- og billedværktøjer fungerer offline.",
       "features": [
-        "Smart PDF-komprimering med målfilstørrelse og batchtilstand",
-        "Flet, opdel, udtræk, omarrangér og slet PDF-sider",
-        "Billede til PDF, PDF til billede og udtrækning af indlejrede billeder",
-        "Adgangskodebeskyttelse, oplåsning, vandmærke og sidetal",
-        "Fjern følsomme PDF-metadata med 100 % lokal behandling"
+        "Komprimer PDF — Reducer PDF-størrelse smart",
+        "Batch-komprimering — Komprimer flere PDF-filer i rækkefølge",
+        "Flet PDF — Saml flere PDF-filer til én",
+        "Opdel PDF — Opdel efter sideintervaller",
+        "Udtræk sider — Vælg sider til en ny PDF",
+        "Organiser — Omarranger, roter, dupliker",
+        "Billede → PDF — Konverter fotos til PDF",
+        "PDF → Billede — Eksporter sider som JPG eller PNG"
       ],
       "privacyNote": "Dine PDF'er og billeder behandles udelukkende på din Android-enhed og uploades aldrig til nogen udviklerserver."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Komprimér, tilpas størrelse og konvertér fotos offline uden uploads.",
-      "description": "Reducér fotofilstørrelser med bevaret visuel kvalitet, tilpas dimensioner eller konvertér mellem JPEG-, PNG- og WebP-formater helt offline, så dine personlige fotos aldrig forlader enheden.",
+      "name": "Komprimer og formindsk fotos",
+      "tagline": "Komprimér, tilpas størrelsen og konvertér fotos for at spare plads.",
+      "description": "Gem og del dine fotos nemmere med Komprimer og formindsk fotos.\n\n• Justér komprimeringskvaliteten.\n• Vælg en målstørrelse i KB eller MB.\n• Skift mål eller skalér i procent.\n• Behandl flere valgte fotos.\n• Konvertér til JPEG, PNG, WebP og andre tilgængelige formater.\n• Se forhåndsvisning og komprimeringshistorik.\n\nFotos behandles på din enhed. Til stillbilleder; avancerede formater afhænger af Android-version og enhed. Målstørrelsen kan reducere opløsningen. Resultater varierer med billede og indstillinger.\n\nIndeholder annoncer, brugsanalyse og nedbrudsrapporter. Ingen konto nødvendig.\n\nKontakt: anheiyouxia@gmail.com",
       "features": [
-        "Hurtig enkelt- og batch-fotokomprimering med kvalitetskontrol",
-        "Tilpas størrelsen på fotos efter brugerdefinerede mål eller procent",
-        "Konvertér billedformater mellem JPEG, PNG og WebP",
-        "Forhåndsvisning af filstørrelse før og efter",
-        "100 % offline behandling uden cloud-uploads"
+        "Justér komprimeringskvaliteten.",
+        "Vælg en målstørrelse i KB eller MB.",
+        "Skift mål eller skalér i procent.",
+        "Behandl flere valgte fotos.",
+        "Konvertér til JPEG, PNG, WebP og andre tilgængelige formater.",
+        "Se forhåndsvisning og komprimeringshistorik."
       ],
       "privacyNote": "Valgte fotos komprimeres og skaleres lokalt på din enhed. Originale fotos forbliver urørte, medmindre du vælger at slette dem."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Formindsk videofilstørrelser lokalt, mens dine videoer forbliver private.",
-      "description": "Komprimér hurtigt store videoer for at spare lagerplads eller nemt dele i beskedapps. Juster opløsning, bitrate og kvalitetsforudindstillinger med hurtig kodning på enheden.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Forudindstillet og brugerdefineret opløsnings- og bitratekomprimering",
         "Estimér outputfilstørrelse før komprimering",
@@ -162,43 +167,22 @@
       "privacyNote": "Videokomprimering udføres udelukkende på din enhed. Ingen videofiler eller miniaturer uploades til udviklerservere."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Udtræk klar MP3-lyd fra enhver video privat på din enhed.",
-      "description": "Forvandl videoer til MP3-lydfiler i høj kvalitet på få sekunder. Vælg bitrate, trim lydsegmenter og gem direkte på din enhed med 100 % lokal behandling.",
+      "name": "Video til MP3: lydudtrækker",
+      "tagline": "Udtræk, klip og konvertér lyd fra videoer på enheden.",
+      "description": "Udtræk lyden fra videoer på din enhed, og gem den i et format, der passer til dig. Vælg en video, indstil mulighederne, og opret en lydfil på få trin.\n\n• Outputformater: MP3, M4A, WAV, FLAC, OGG, OPUS og MKA. Du kan også kopiere det oprindelige lydspor direkte uden at omkode det. Sporets data bevares, og containerformatet i outputfilen afhænger af den oprindelige kodning.\n\n• Ved konvertering med omkodning kan du vælge bithastighed (bl.a. 32, 48, 64 og 96 kb/s), samplingsfrekvens og mono eller stereo.\n\n• Vælg og klip det ønskede udsnit. Når lyden omkodes, kan du justere lydstyrken og tilføje ind- eller udtoning.\n\n• Se konverteringshistorikken, og gem eller del de færdige filer.\n\nVideoen konverteres på din enhed, så du behøver ikke at uploade den for at konvertere. Brugerfladen findes på flere sprog.\n\nSådan kommer du i gang: Vælg en video, vælg format og indstillinger, og gem lydfilen, når konverteringen er færdig.",
       "features": [
-        "Hurtig lydudtrækning fra video til MP3",
-        "Tilpasselig lydbitrate og kvalitetsindstillinger",
-        "Understøtter MP4, MKV, AVI, MOV og flere videocontainere",
-        "Rent, letvægts interface med øjeblikkelig lagring",
-        "100 % lokal behandling — intet internet krævet til konvertering"
+        "Ved konvertering med omkodning kan du vælge bithastighed (bl.a. 32, 48, 64 og 96 kb/s), samplingsfrekvens og mono eller stereo.",
+        "Vælg og klip det ønskede udsnit. Når lyden omkodes, kan du justere lydstyrken og tilføje ind- eller udtoning.",
+        "Se konverteringshistorikken, og gem eller del de færdige filer."
       ],
       "privacyNote": "Lydudtrækning kører helt offline på din enhed. Dine video- og lydfiler forlader aldrig din telefon."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Skærmtekstoversættelse i realtid med Offline-, Cloud- og AI-motorer.",
-      "description": "Oversæt tekst direkte på skærmen i spil, tegneserier, apps og websider med en flydende boble. Skift fleksibelt mellem 100 % offline OCR/oversættelse på enheden, Cloud-API'er og AI-oversættelsesmotorer.",
-      "features": [
-        "Flydende overlejring til øjeblikkelig skærmoversættelse i realtid",
-        "Fleksibelt motorvalg: Offline på enheden, Cloud API eller AI",
-        "Præcis OCR-tekstgenkendelse på enheden på tværs af flere skriftsystemer",
-        "Områdevalg og fuldskærms-oversættelsestilstande",
-        "Fungerer problemfrit i apps, spil og browsere"
-      ],
-      "privacyNote": "Skærmoptagelse sker kun, når du aktivt starter en oversættelse. I offline-tilstand forbliver OCR og oversættelse 100 % på enheden; hvis du vælger Cloud- eller AI-motorer, sendes kun den genkendte tekst til din valgte oversættelsesudbyder."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Forvandl engelske lektier og tekster til medlæsnings-MP4-videoer med ordfremhævning.",
-      "description": "Opret engagerende engelsk medlæsningslyd og MP4-videoer fra enhver tekst eller lektieopgave, komplet med ord-for-ord-fremhævning og sætning-for-sætning-gentagelse til effektiv sprogtræning.",
-      "features": [
-        "Konvertér engelske tekster og lektier til medlæsnings-MP4-videoer",
-        "Synkroniseret ord-for-ord-fremhævning i karaokestil",
-        "Sætning-for-sætning-gentagelsestilstand til shadowing-træning",
-        "Tilpasselig talehastighed, pauser og tydelig undertekststil",
-        "Eksportér MP4-videoer lokalt til nem deling og offline studier"
-      ],
-      "privacyNote": "Indtastet tekst og genererede MP4-videoer gemmes lokalt på din enhed. Ingen lektietekster eller eksporterede videoer indsamles af udviklerservere."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

@@ -40,7 +40,8 @@
     "documents": "Documenten & PDF",
     "network": "Netwerktools",
     "productivity": "Productiviteit",
-    "education": "Onderwijs"
+    "education": "Onderwijs",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Terug naar alle apps",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Alles-in-één lokale audio- en videotranscoder met aangepaste FFmpeg CLI.",
-      "description": "Aangedreven door ffmpeg-kit-next laat dit veelzijdige Android-hulpprogramma u converteren, comprimeren, audio extraheren, snelheid aanpassen, clips samenvoegen en aangepaste FFmpeg-opdrachten volledig offline op uw apparaat uitvoeren.",
+      "name": "Mediaconverter FFmpeg",
+      "tagline": "Converteer, comprimeer en voeg video’s samen, extraheer audio en gebruik FFmpeg.",
+      "description": "Eén hulpmiddel voor dagelijkse video- en audiotaken. Kies een bestand, stel formaat, resolutie en bitrate in en bekijk de voortgang en geschiedenis.\n\n• Video converteren: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video comprimeren: Bestand verkleinen met behoud van kwaliteit\n• Video naar audio: MP3, AAC, FLAC, WAV\n• Video’s samenvoegen: Meerdere video’s combineren tot één bestand\n• Snelheid aanpassen: Snelheid wijzigen van 0,25x tot 4,0x\n• Audio naar video: Een video maken van audio en een omslagafbeelding\n• Achtergrondmuziek vervangen: De audiotrack van een video vervangen of mengen\n\nGebruik de belangrijkste functies gratis. Pro voor altijd ontgrendelt geavanceerde workflows en verwijdert advertenties. Bekijk een beloonde advertentie helemaal om punten te verdienen. Verzamel 30 punten en wissel ze in voor 1 uur gebruik van de opdrachtregelmodus.\n\nPrivacybeleid\nDeze app verwerkt de door u geselecteerde media lokaal op uw apparaat en uploadt geen media-inhoud naar de servers van de ontwikkelaar. De app bevat Google Mobile Ads; de verwerking van advertentiegegevens valt onder het beleid van Google en uw toestemmingskeuzes. Raadpleeg het online privacybeleid voor alle details.\n\nKennisgeving over handelsmerken en niet-gelieerde status\nDeze onafhankelijk ontwikkelde app is geen officieel FFmpeg-product en wordt niet onderschreven of gesponsord door de beheerders ervan. FFmpeg is een handelsmerk van Fabrice Bellard. Andere handelsmerken zijn eigendom van hun respectieve eigenaren.",
       "features": [
-        "Converteer tussen MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV en meer",
-        "Videocompressie, snelheidsaanpassing, samenvoegen en achtergrondmuziek mixen",
-        "Ingebouwde aangepaste FFmpeg-opdrachtregelmodus met herbruikbare sjablonen",
-        "100% lokale verwerking op het apparaat — mediabestanden verlaten uw telefoon nooit",
-        "Verwerkingsgeschiedenis en flexibel beheer van uitvoermappen"
+        "Video converteren: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video comprimeren: Bestand verkleinen met behoud van kwaliteit",
+        "Video naar audio: MP3, AAC, FLAC, WAV",
+        "Video’s samenvoegen: Meerdere video’s combineren tot één bestand",
+        "Snelheid aanpassen: Snelheid wijzigen van 0,25x tot 4,0x",
+        "Audio naar video: Een video maken van audio en een omslagafbeelding",
+        "Achtergrondmuziek vervangen: De audiotrack van een video vervangen of mengen"
       ],
       "privacyNote": "Alle video-, audio- en afbeeldingstranscodering wordt lokaal uitgevoerd via dynamische FFmpeg-bibliotheken. Onafhankelijke software; niet gelieerd aan het officiële FFmpeg-project."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Professionele Android-toolkit voor netwerkdiagnostiek en probleemoplossing.",
-      "description": "Diagnosticeer Wi-Fi- en mobiele netwerkproblemen binnen enkele seconden met gelaagde autodiagnose met één tik, realtime continue Ping-grafieken, DNS-vergelijking, Traceroute, TCP-poortscanning, HTTP/TLS-controles en LAN-apparaatdetectie.",
+      "tagline": "Diagnose met één tik · Netwerktoolkit",
+      "description": "Diagnose met één tik\nTest automatisch de fysieke verbinding, Wi-Fi-kwaliteit, gateway, DNS, IPv4/IPv6, TCP-handshake en HTTPS-connectiviteit.\n\nNetwerktoolkit\n• Ping-test · DNS-opzoeking · Traceroute · Doorlopende routemonitoring (MTR)\n• Poortscan · HTTPS/TLS · Versleutelde DNS: DoH / DoT · Path MTU-detectie\n• Wi-Fi-kanaalanalyse · LAN-verkenning · Snelheidstest\n\nBekijk nabijgelegen toegangspunten en het kanaalgebruik. De scanresultaten zijn afhankelijk van de machtigingen en de scanbeperkingen van Android.\n\nGeschiedenis en logboeken · Voorinstellingen voor diagnosedoelen · Privacyafscherming",
       "features": [
-        "Gelaagde automatische netwerkfoutdiagnose met één tik",
-        "Realtime continue Ping met interactieve latentiegrafieken",
-        "DNS-omzettingsvergelijking, Traceroute en TCP-poortscanner",
-        "HTTP/TLS-certificaatinspectie en responstijdmeting",
-        "Wi-Fi-signaalanalyse en scanner voor apparaten in het lokale netwerk (LAN)"
+        "Ping-test · DNS-opzoeking · Traceroute · Doorlopende routemonitoring (MTR)",
+        "Poortscan · HTTPS/TLS · Versleutelde DNS: DoH / DoT · Path MTU-detectie",
+        "Wi-Fi-kanaalanalyse · LAN-verkenning · Snelheidstest"
       ],
       "privacyNote": "Netwerktests worden alleen door u gestart en rechtstreeks vanaf uw apparaat uitgevoerd. Diagnostische logboeken blijven op uw apparaat, tenzij u ze handmatig exporteert of deelt."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privé, 100% op het apparaat werkende PDF-compressor en complete PDF-editor.",
-      "description": "Comprimeer PDF's naar een doelbestandsgrootte of in batches, voeg samen, splits, extraheer en organiseer pagina's, converteer afbeelding naar PDF of PDF naar afbeelding, beveilig, ontgrendel, voeg watermerken of paginanummers toe en verwijder metagegevens — volledig offline.",
+      "name": "PDF Compressor & PDF-tools",
+      "tagline": "Verklein PDF-bestanden terwijl tekst haarscherp blijft",
+      "description": "PDF Compressor & PDF-tools\nVerklein PDF-bestanden terwijl tekst haarscherp blijft\n\nUw PDF-bestanden worden lokaal op uw apparaat verwerkt en nooit naar onze servers geüpload.\n\n• PDF comprimeren — PDF-grootte slim verkleinen\n• Batch comprimeren — Meerdere PDF's na elkaar verkleinen\n• PDF samenvoegen — Meerdere PDF's combineren\n• PDF splitsen — Splitsen op paginabereik\n• Pagina's extraheren — Kies pagina's voor een nieuwe PDF\n• Ordenen — Herschikken, draaien, dupliceren\n• Afbeelding → PDF — Foto's omzetten naar PDF\n• PDF → Afbeelding — Pagina's opslaan als JPG of PNG\n• Beelden extraheren — Ingesloten foto's uit PDF halen\n• Beveiligen — PDF versleutelen met wachtwoord\n• Ontgrendelen — Bekend wachtwoord verwijderen\n• Watermerk — Tekst- of beeldstempel plaatsen\n• Paginanummers — Elke pagina netjes nummeren\n• Metadata wissen — PDF-tags bekijken en opschonen\n\nUw documenten blijven op uw apparaat. Alle PDF- en afbeeldingstools werken offline.",
       "features": [
-        "Slimme PDF-compressie met doelbestandsgrootte en batchmodus",
-        "PDF-pagina's samenvoegen, splitsen, extraheren, herschikken en verwijderen",
-        "Afbeelding naar PDF, PDF naar afbeelding en extractie van ingesloten afbeeldingen",
-        "Wachtwoordbeveiliging, ontgrendelen, watermerken en paginanummers toevoegen",
-        "Gevoelige PDF-metagegevens verwijderen met 100% lokale verwerking"
+        "PDF comprimeren — PDF-grootte slim verkleinen",
+        "Batch comprimeren — Meerdere PDF's na elkaar verkleinen",
+        "PDF samenvoegen — Meerdere PDF's combineren",
+        "PDF splitsen — Splitsen op paginabereik",
+        "Pagina's extraheren — Kies pagina's voor een nieuwe PDF",
+        "Ordenen — Herschikken, draaien, dupliceren",
+        "Afbeelding → PDF — Foto's omzetten naar PDF",
+        "PDF → Afbeelding — Pagina's opslaan als JPG of PNG"
       ],
       "privacyNote": "Uw PDF's en afbeeldingen worden uitsluitend op uw Android-apparaat verwerkt en nooit naar een ontwikkelaarsserver geüpload."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Comprimeer, wijzig het formaat en converteer foto's offline zonder uploads.",
-      "description": "Verklein fotobestanden met behoud van visuele kwaliteit, wijzig afmetingen of converteer tussen JPEG-, PNG- en WebP-formaten volledig offline, zodat uw persoonlijke foto's uw apparaat nooit verlaten.",
+      "name": "Foto verkleinen & comprimeren",
+      "tagline": "Comprimeer, verklein en converteer foto's om opslagruimte te besparen.",
+      "description": "Bewaar en deel je foto's eenvoudiger met Foto verkleinen & comprimeren.\n\n• Pas de compressiekwaliteit aan.\n• Kies een doelbestandsgrootte in KB of MB.\n• Wijzig afmetingen of schaal in procenten.\n• Verwerk meerdere geselecteerde foto's.\n• Converteer naar JPEG, PNG, WebP en andere beschikbare formaten.\n• Bekijk voorbeelden en de compressiegeschiedenis.\n\nFoto's worden op je apparaat verwerkt. Voor stilstaande beelden; geavanceerde formaten hangen af van de Android-versie en het apparaat. De doelgrootte kan de resolutie verlagen. Resultaten verschillen per afbeelding en instelling.\n\nBevat advertenties, gebruiksanalyse en crashrapportage. Geen account nodig.\n\nContact: anheiyouxia@gmail.com",
       "features": [
-        "Snelle enkele en batch-fotocompressie met kwaliteitscontrole",
-        "Formaat van foto's wijzigen op aangepaste afmetingen of percentage",
-        "Afbeeldingsformaten converteren tussen JPEG, PNG en WebP",
-        "Voorbeeld van bestandsgrootte voor en na compressie",
-        "100% offline verwerking zonder clouduploads"
+        "Pas de compressiekwaliteit aan.",
+        "Kies een doelbestandsgrootte in KB of MB.",
+        "Wijzig afmetingen of schaal in procenten.",
+        "Verwerk meerdere geselecteerde foto's.",
+        "Converteer naar JPEG, PNG, WebP en andere beschikbare formaten.",
+        "Bekijk voorbeelden en de compressiegeschiedenis."
       ],
       "privacyNote": "Geselecteerde foto's worden lokaal op uw apparaat gecomprimeerd en verkleind. Originele foto's blijven onaangeroerd, tenzij u ervoor kiest ze te verwijderen."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Verklein videobestanden lokaal terwijl uw video's privé blijven.",
-      "description": "Comprimeer grote video's snel om opslagruimte te besparen of eenvoudig te delen via berichtenapps. Pas resolutie, bitrate en kwaliteitsvoorinstellingen aan met snelle codering op het apparaat.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Vooraf ingestelde en aangepaste resolutie- en bitratecompressie",
         "Schat de uitvoerbestandsgrootte vóór het comprimeren",
@@ -162,43 +167,22 @@
       "privacyNote": "Videocompressie wordt volledig op uw apparaat uitgevoerd. Er worden geen videobestanden of miniaturen naar ontwikkelaarsservers geüpload."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Extraheer heldere MP3-audio uit elke video, privé op uw apparaat.",
-      "description": "Zet video's binnen enkele seconden om in hoogwaardige MP3-audiobestanden. Kies bitrate, knip audiosegmenten bij en sla rechtstreeks op uw apparaat op met 100% lokale verwerking.",
+      "name": "Audio uit video naar MP3",
+      "tagline": "Haal audio uit video's, knip en converteer op je apparaat.",
+      "description": "Haal het geluid uit video's op je apparaat en sla het op in een formaat dat bij je past. Kies een video, stel de opties in en maak in een paar stappen een audiobestand.\n\n• Uitvoerformaten: MP3, M4A, WAV, FLAC, OGG, OPUS en MKA. Je kunt ook de oorspronkelijke audiotrack rechtstreeks kopiëren zonder opnieuw te coderen. De trackgegevens blijven daarbij behouden; de uitvoercontainer hangt af van de oorspronkelijke codering.\n\n• Kies bij opnieuw coderen de bitsnelheid (waaronder 32, 48, 64 en 96 kb/s), de samplefrequentie en mono of stereo.\n\n• Kies en knip het gewenste fragment. Bij het opnieuw coderen kun je het volume aanpassen en een fade-in of fade-out toevoegen.\n\n• Bekijk de conversiegeschiedenis en sla de gemaakte bestanden op of deel ze.\n\nDe video wordt op je apparaat geconverteerd; je hoeft de video daarvoor niet te uploaden. De interface is beschikbaar in meerdere talen.\n\nAan de slag: selecteer een video, kies het formaat en de gewenste instellingen en sla de audio op zodra de conversie klaar is.",
       "features": [
-        "Snelle audio-extractie van video naar MP3",
-        "Aanpasbare audiobitrate en kwaliteitsopties",
-        "Ondersteunt MP4, MKV, AVI, MOV en meer videocontainers",
-        "Strakke, lichte interface met direct opslaan",
-        "100% lokale verwerking — geen internet nodig voor conversie"
+        "Kies bij opnieuw coderen de bitsnelheid (waaronder 32, 48, 64 en 96 kb/s), de samplefrequentie en mono of stereo.",
+        "Kies en knip het gewenste fragment. Bij het opnieuw coderen kun je het volume aanpassen en een fade-in of fade-out toevoegen.",
+        "Bekijk de conversiegeschiedenis en sla de gemaakte bestanden op of deel ze."
       ],
       "privacyNote": "Audio-extractie werkt volledig offline op uw apparaat. Uw video- en audiobestanden verlaten uw telefoon nooit."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Realtime schermtekstvertaling met Offline-, Cloud- en AI-engines.",
-      "description": "Vertaal tekst rechtstreeks op uw scherm in games, strips, apps en webpagina's met een zwevende bubbel. Schakel flexibel tussen 100% offline OCR/vertaling op het apparaat, Cloud-API's en AI-vertaalengines.",
-      "features": [
-        "Zwevende overlay voor directe realtime schermvertaling",
-        "Flexibele enginekeuze: Offline op apparaat, Cloud API of AI",
-        "Nauwkeurige OCR-tekstherkenning op het apparaat voor meerdere schriften",
-        "Gebiedsselectie en volledig scherm vertaalmodi",
-        "Werkt naadloos in apps, games en browsers"
-      ],
-      "privacyNote": "Schermopname vindt alleen plaats wanneer u actief een vertaling start. In de Offline-modus blijven OCR en vertaling 100% op het apparaat; als u Cloud- of AI-engines kiest, wordt alleen de herkende tekst naar uw gekozen vertaalprovider verzonden."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Zet Engels huiswerk en tekst om in meelees-MP4-video's met woordmarkering.",
-      "description": "Maak boeiende Engelse meeleesaudio en MP4-video's van elke tekst of huiswerkopdracht, compleet met woord-voor-woord-markering en zin-voor-zin-herhaling voor effectieve taaloefening.",
-      "features": [
-        "Zet Engelse teksten en huiswerk om in meelees-MP4-video's",
-        "Gesynchroniseerde woord-voor-woord-markering in karaokestijl",
-        "Zin-voor-zin-herhaalmodus voor shadowing-oefeningen",
-        "Aanpasbare spreeksnelheid, pauzes en duidelijke ondertitelstijl",
-        "Exporteer MP4-video's lokaal om eenvoudig te delen en offline te studeren"
-      ],
-      "privacyNote": "Tekstinvoer en gegenereerde MP4-video's worden lokaal op uw apparaat opgeslagen. Er worden geen huiswerkteksten of geëxporteerde video's verzameld door ontwikkelaarsservers."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

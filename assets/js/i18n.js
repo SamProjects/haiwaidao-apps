@@ -1,5 +1,5 @@
 // High-Performance Multilingual Engine (64+ Languages, Parallel Fetch, Session Cache, RTL-aware)
-const CACHE_VER = 'v2';
+const CACHE_VER = 'v3';
 let siteConfig = null;
 let bundledApps = null;
 let currentLang = 'en';
@@ -9,9 +9,8 @@ let enDict = null;
 export async function initSite() {
   initTheme();
 
-  // Pre-detect language before fetching so we can fetch bundle + locale in PARALLEL
   const urlLang = new URLSearchParams(window.location.search).get('lang');
-  const savedLang = localStorage.getItem('hwd_lang');
+  const savedLang = safeGetItem('hwd_lang');
   const guessLang = urlLang || savedLang || guessBrowserLang();
 
   const [bundle, initialDict] = await Promise.all([
@@ -76,7 +75,7 @@ export function withLangUrl(url) {
 export async function loadLanguage(langCode, updateUrl = true) {
   const resolved = resolveLang(langCode);
   currentLang = resolved;
-  localStorage.setItem('hwd_lang', resolved);
+  safeSetItem('hwd_lang', resolved);
 
   try {
     currentDict = await loadLocaleFile(resolved);
@@ -87,6 +86,21 @@ export async function loadLanguage(langCode, updateUrl = true) {
   }
 
   applyLanguageState(updateUrl);
+}
+
+export function enableDialogLightDismissFallback(dialog) {
+  if (!dialog || ('closedBy' in HTMLDialogElement.prototype)) return;
+  dialog.addEventListener('click', (event) => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    const inside = (
+      rect.top <= event.clientY &&
+      event.clientY <= rect.top + rect.height &&
+      rect.left <= event.clientX &&
+      event.clientX <= rect.left + rect.width
+    );
+    if (!inside) dialog.close();
+  });
 }
 
 function applyLanguageState(updateUrl) {
@@ -127,129 +141,163 @@ async function loadLocaleFile(langCode) {
   return data;
 }
 
+async function fetchJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`HTTP ${res.status}: ${path}`);
+  return res.json();
+}
+
+function guessBrowserLang() {
+  const raw = (navigator.language || 'en').trim();
+  const lower = raw.toLowerCase();
+  if (lower === 'zh-tw' || lower === 'zh-hk' || lower === 'zh-hant') return 'zh-TW';
+  if (lower.startsWith('zh')) return 'zh-CN';
+  return lower.split('-')[0] || 'en';
+}
+
+function detectBrowserLang(languages) {
+  const prefs = navigator.languages || [navigator.language || 'en'];
+  for (const p of prefs) {
+    const low = p.toLowerCase();
+    const exact = languages.find(l => l.code.toLowerCase() === low);
+    if (exact) return exact.code;
+    if (low.startsWith('zh-tw') || low.startsWith('zh-hk') || low.startsWith('zh-hant')) return 'zh-TW';
+    if (low.startsWith('zh')) return 'zh-CN';
+    const base = low.split('-')[0];
+    const match = languages.find(l => l.code.toLowerCase() === base);
+    if (match) return match.code;
+  }
+  return 'en';
+}
+
+function resolveLang(code) {
+  if (!code || !siteConfig?.languages) return 'en';
+  const low = code.toLowerCase();
+  const exact = siteConfig.languages.find(l => l.code.toLowerCase() === low);
+  if (exact) return exact.code;
+  const base = low.split('-')[0];
+  const prefix = siteConfig.languages.find(l => l.code.toLowerCase() === base);
+  return prefix ? prefix.code : siteConfig.defaultLang || 'en';
+}
+
 function applyStaticTranslations() {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    const text = t(key);
-    if (text) el.textContent = text;
+    const txt = t(key);
+    if (txt) el.textContent = txt;
   });
   document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
     const key = el.getAttribute('data-i18n-placeholder');
-    const text = t(key);
-    if (text) el.setAttribute('placeholder', text);
+    const txt = t(key);
+    if (txt) el.setAttribute('placeholder', txt);
   });
 }
 
 function updateLangButtonLabel(langObj) {
-  const btn = document.getElementById('langPickerBtnLabel');
-  if (btn && langObj) btn.textContent = langObj.native;
+  const lbl = document.getElementById('langPickerBtnLabel');
+  if (lbl && langObj) lbl.textContent = langObj.native || langObj.name;
 }
 
 function setupLanguageModal() {
-  const openBtn = document.getElementById('langPickerBtn');
-  const modal = document.getElementById('langModal');
+  const btn = document.getElementById('langPickerBtn');
+  const dialog = document.getElementById('langModal');
   const closeBtn = document.getElementById('langModalClose');
   const searchInput = document.getElementById('langSearchInput');
   const grid = document.getElementById('langGrid');
-  if (!openBtn || !modal || !grid) return;
+  if (!btn || !dialog || !grid) return;
 
-  const renderGrid = (filter = '') => {
-    const q = filter.trim().toLowerCase();
+  enableDialogLightDismissFallback(dialog);
+
+  const renderGrid = (query = '') => {
+    const q = query.trim().toLowerCase();
     const list = siteConfig.languages.filter(l =>
-      !q || l.label.toLowerCase().includes(q) || l.native.toLowerCase().includes(q) || l.code.toLowerCase().includes(q)
+      !q ||
+      l.name.toLowerCase().includes(q) ||
+      l.native.toLowerCase().includes(q) ||
+      l.code.toLowerCase().includes(q)
     );
     grid.innerHTML = list.map(l => `
-      <button type="button" class="lang-option ${l.code === currentLang ? 'active' : ''}" data-lang-code="${l.code}">
-        <span class="lang-native">${escapeHtml(l.native)}</span>
-        <span class="lang-en">${escapeHtml(l.label)} (${escapeHtml(l.code)})</span>
+      <button type="button" class="lang-option ${l.code === currentLang ? 'active' : ''}" data-lang="${escapeHtml(l.code)}">
+        <div>${escapeHtml(l.native)}</div>
+        <small style="color:var(--text-muted);font-size:0.76rem;">${escapeHtml(l.name)} · ${escapeHtml(l.code)}</small>
       </button>
     `).join('');
 
-    grid.querySelectorAll('.lang-option').forEach(btn => {
-      btn.addEventListener('click', async () => {
-        await loadLanguage(btn.dataset.langCode, true);
-        modal.classList.remove('open');
+    grid.querySelectorAll('.lang-option').forEach(opt => {
+      opt.addEventListener('click', async () => {
+        const code = opt.getAttribute('data-lang');
+        dialog.close();
+        await loadLanguage(code, true);
       });
     });
   };
 
-  openBtn.addEventListener('click', () => {
+  btn.addEventListener('click', () => {
     if (searchInput) searchInput.value = '';
     renderGrid('');
-    modal.classList.add('open');
-    setTimeout(() => searchInput?.focus(), 50);
+    dialog.showModal();
+    searchInput?.focus();
   });
 
-  closeBtn?.addEventListener('click', () => modal.classList.remove('open'));
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) modal.classList.remove('open');
-  });
-  searchInput?.addEventListener('input', (e) => renderGrid(e.target.value));
+  closeBtn?.addEventListener('click', () => dialog.close());
+  searchInput?.addEventListener('input', () => renderGrid(searchInput.value));
+}
+
+/* Modern two-state color-scheme toggle backed by <meta name="color-scheme"> */
+function getSystemScheme() {
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function getEffectiveScheme() {
+  const stored = safeGetItem('color-scheme');
+  if (stored === 'light' || stored === 'dark') return stored;
+  return getSystemScheme();
+}
+
+function applySchemeMeta(stored) {
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) meta.content = (stored === 'light' || stored === 'dark') ? stored : 'light dark';
+  const btn = document.getElementById('themeToggleBtn');
+  if (btn) btn.textContent = getEffectiveScheme() === 'dark' ? '☀️' : '🌙';
 }
 
 function initTheme() {
-  const saved = localStorage.getItem('hwd_theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const theme = saved || (prefersDark ? 'dark' : 'light');
-  document.documentElement.setAttribute('data-theme', theme);
+  applySchemeMeta(safeGetItem('color-scheme'));
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'color-scheme') applySchemeMeta(e.newValue);
+  });
 }
 
 function setupThemeToggle() {
   const btn = document.getElementById('themeToggleBtn');
   if (!btn) return;
-  const updateIcon = () => {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    btn.textContent = isDark ? '☀️' : '🌙';
-  };
-  updateIcon();
+  applySchemeMeta(safeGetItem('color-scheme'));
   btn.addEventListener('click', () => {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    const next = isDark ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('hwd_theme', next);
-    updateIcon();
+    const target = getEffectiveScheme() === 'dark' ? 'light' : 'dark';
+    if (target === getSystemScheme()) {
+      safeRemoveItem('color-scheme');
+      applySchemeMeta(null);
+    } else {
+      safeSetItem('color-scheme', target);
+      applySchemeMeta(target);
+    }
   });
 }
 
-function guessBrowserLang() {
-  const nav = navigator.language || 'en';
-  if (nav.toLowerCase().startsWith('zh')) {
-    return nav.includes('TW') ? 'zh-TW' : nav.includes('HK') ? 'zh-HK' : 'zh-CN';
-  }
-  return nav.split('-')[0].toLowerCase();
-}
-
-function detectBrowserLang(languages) {
-  const nav = navigator.language || 'en';
-  const exact = languages.find(l => l.code.toLowerCase() === nav.toLowerCase());
-  if (exact) return exact.code;
-  const base = nav.split('-')[0].toLowerCase();
-  if (base === 'zh') return nav.includes('TW') ? 'zh-TW' : nav.includes('HK') ? 'zh-HK' : 'zh-CN';
-  const match = languages.find(l => l.code.toLowerCase() === base);
-  return match ? match.code : 'en';
-}
-
-function resolveLang(code) {
-  if (!code || !siteConfig) return 'en';
-  const exact = siteConfig.languages.find(l => l.code.toLowerCase() === code.toLowerCase());
-  return exact ? exact.code : 'en';
-}
+function safeGetItem(k) { try { return localStorage.getItem(k); } catch { return null; } }
+function safeSetItem(k, v) { try { localStorage.setItem(k, v); } catch {} }
+function safeRemoveItem(k) { try { localStorage.removeItem(k); } catch {} }
 
 function getByPath(obj, path) {
-  return path.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
+  if (!obj || !path) return undefined;
+  return path.split('.').reduce((acc, k) => (acc && acc[k] !== undefined ? acc[k] : undefined), obj);
 }
 
-export async function fetchJson(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
-  return res.json();
-}
-
-export function escapeHtml(str = '') {
-  return String(str)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&#39;');
+export function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }

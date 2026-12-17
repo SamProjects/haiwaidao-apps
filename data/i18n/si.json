@@ -40,7 +40,8 @@
     "documents": "ලේඛන සහ PDF",
     "network": "ජාල මෙවලම්",
     "productivity": "ඵලදායිතාව",
-    "education": "අධ්‍යාපනය"
+    "education": "අධ්‍යාපනය",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← සියලුම යෙදුම් වෙත ආපසු යන්න",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "අභිරුචි FFmpeg CLI සහිත සියල්ල-එකේ දේශීය ශ්‍රව්‍ය සහ වීඩියෝ පරිවර්තකය.",
-      "description": "ffmpeg-kit-next මගින් බලගැන්වෙන මෙම බහුකාර්ය Android උපයෝගිතාව මගින් ඔබේ උපාංගයේ සම්පූර්ණයෙන්ම නොබැඳිව පරිවර්තනය කිරීමට, සම්පීඩනය කිරීමට, ශ්‍රව්‍ය උපුටා ගැනීමට, වේගය සීරුමාරු කිරීමට, ක්ලිප් ඒකාබද්ධ කිරීමට සහ අභිරුචි FFmpeg විධාන ක්‍රියාත්මක කිරීමට ඉඩ සලසයි.",
+      "name": "FFmpeg වීඩියෝ පරිවර්තකය",
+      "tagline": "වීඩියෝ පරිවර්තනය, සම්පීඩනය සහ ශ්‍රව්‍ය නිස්සාරණය.",
+      "description": "FFmpeg සමඟ වීඩියෝ පරිවර්තනය, සම්පීඩනය සහ ශ්‍රව්‍ය නිස්සාරණය සඳහා සරල මෙවලම්.\n\n• වීඩියෝ පරිවර්තනය: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• වීඩියෝ සම්පීඩනය: ගුණාත්මකභාවය රඳවා ගනිමින් ගොනු ප්‍රමාණය අඩු කරන්න\n• වීඩියෝවෙන් ශ්‍රව්‍ය: MP3, AAC, FLAC, WAV\n• වීඩියෝ එකතු කරන්න: වීඩියෝ කිහිපයක් එක් ගොනුවකට එකතු කරන්න\n• වේගය සකස් කිරීම: වේගය 0.25x සිට 4.0x දක්වා වෙනස් කරන්න\n• ශ්‍රව්‍යයෙන් වීඩියෝ: ශ්‍රව්‍ය සහ කවර රූපය භාවිතයෙන් වීඩියෝවක් සාදන්න\n• පසුබිම් සංගීතය වෙනස් කරන්න: වීඩියෝවේ ශ්‍රව්‍ය පථය වෙනස් කරන්න හෝ නව ශ්‍රව්‍ය සමඟ මිශ්‍ර කරන්න\n\nඅත්‍යවශ්‍ය මෙවලම් නොමිලේ භාවිත කරන්න. Pro Lifetime උසස් කාර්යප්‍රවාහ ලබා දී දැන්වීම් ඉවත් කරයි. ත්‍යාග දැන්වීමක් සම්පූර්ණයෙන් නැරඹීමෙන් ලකුණු ලබාගන්න. ලකුණු 30ක් එකතු කර පැයක විධාන-රේඛා ප්‍රවේශයකට හුවමාරු කරන්න.\n\nරහස්‍යතා ප්‍රතිපත්තිය\nමෙම යෙදුම ඔබ තෝරාගත් මාධ්‍ය ගොනු ඔබේ උපාංගයේම සකසන අතර මාධ්‍ය අන්තර්ගතය සංවර්ධකයාගේ සේවාදායක වෙත උඩුගත නොකරයි. යෙදුමේ Google Mobile Ads අඩංගු වේ; දැන්වීම් දත්ත සැකසීම Google ප්‍රතිපත්ති සහ ඔබේ කැමැත්ත තේරීම්වලට යටත් වේ. සම්පූර්ණ ප්‍රකාශය, දත්ත භාවිතය සහ සම්බන්ධතා තොරතුරු සඳහා මාර්ගගත ප්‍රතිපත්තිය බලන්න.\n\nවෙළඳ ලකුණු සහ අනුබද්ධ නොවීම පිළිබඳ දැනුම්දීම\nමෙම යෙදුම ස්වාධීනව සංවර්ධනය කර ඇති අතර නිල FFmpeg නිෂ්පාදනයක් නොවේ. එහි නඩත්තුකරුවන් එය අනුමත කිරීම හෝ අනුග්‍රහය දැක්වීම සිදු නොකරයි. FFmpeg යනු Fabrice Bellard ගේ වෙළඳ ලකුණකි. අනෙකුත් වෙළඳ ලකුණු ඒවායේ හිමිකරුවන්ට අයත් වේ.",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV සහ තවත් බොහෝ ආකෘති අතර පරිවර්තනය කරන්න",
-        "වීඩියෝ සම්පීඩනය, වේගය සීරුමාරු කිරීම, ඒකාබද්ධ කිරීම සහ පසුබිම් සංගීත මිශ්‍ර කිරීම",
-        "නැවත භාවිත කළ හැකි සැකිලි සහිත අභිරුචි FFmpeg විධාන රේඛා ප්‍රකාරය",
-        "100% දේශීය උපාංග සැකසීම — මාධ්‍ය ගොනු කිසි විටෙකත් ඔබේ දුරකථනයෙන් පිට නොවේ",
-        "සැකසුම් ඉතිහාසය සහ නම්‍යශීලී ප්‍රතිදාන ෆෝල්ඩර කළමනාකරණය"
+        "වීඩියෝ පරිවර්තනය: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "වීඩියෝ සම්පීඩනය: ගුණාත්මකභාවය රඳවා ගනිමින් ගොනු ප්‍රමාණය අඩු කරන්න",
+        "වීඩියෝවෙන් ශ්‍රව්‍ය: MP3, AAC, FLAC, WAV",
+        "වීඩියෝ එකතු කරන්න: වීඩියෝ කිහිපයක් එක් ගොනුවකට එකතු කරන්න",
+        "වේගය සකස් කිරීම: වේගය 0.25x සිට 4.0x දක්වා වෙනස් කරන්න",
+        "ශ්‍රව්‍යයෙන් වීඩියෝ: ශ්‍රව්‍ය සහ කවර රූපය භාවිතයෙන් වීඩියෝවක් සාදන්න",
+        "පසුබිම් සංගීතය වෙනස් කරන්න: වීඩියෝවේ ශ්‍රව්‍ය පථය වෙනස් කරන්න හෝ නව ශ්‍රව්‍ය සමඟ මිශ්‍ර කරන්න"
       ],
       "privacyNote": "සියලුම වීඩියෝ, ශ්‍රව්‍ය සහ රූප පරිවර්තන FFmpeg ගතික පුස්තකාල හරහා දේශීයව ක්‍රියාත්මක වේ. ස්වාධීන මෘදුකාංගයකි; නිල FFmpeg ව්‍යාපෘතියට සම්බන්ධ නොවේ."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "වෘත්තීය Android ජාල දෝෂ විනිශ්චය සහ දෝෂ නිරාකරණ මෙවලම් කට්ටලය.",
-      "description": "එක්-තට්ටු ස්ථර ස්වයං-විනිශ්චය, තත්‍ය කාලීන අඛණ්ඩ Ping ප්‍රස්ථාර, DNS සංසන්දනය, Traceroute, TCP පෝට් ස්කෑන් කිරීම, HTTP/TLS පරීක්ෂා කිරීම් සහ LAN උපාංග සොයා ගැනීම මගින් තත්පර කිහිපයකින් Wi-Fi සහ ජංගම ජාල ගැටළු හඳුනා ගන්න.",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "එක්-තට්ටු ස්ථර ස්වයංක්‍රීය ජාල දෝෂ හඳුනාගැනීම",
-        "අන්තර්ක්‍රියාකාරී ප්‍රමාද ප්‍රස්ථාර සහිත තත්‍ය කාලීන අඛණ්ඩ Ping",
-        "DNS විසඳුම් සංසන්දනය, Traceroute සහ TCP පෝට් ස්කෑනරය",
-        "HTTP/TLS සහතික පරීක්ෂාව සහ ප්‍රතිචාර කාලය",
-        "Wi-Fi සංඥා විශ්ලේෂණය සහ ප්‍රාදේශීය ජාල (LAN) උපාංග ස්කෑනරය"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "ජාල පරීක්ෂණ ආරම්භ කරනු ලබන්නේ ඔබ විසින් පමණක් වන අතර ඒවා ඔබේ උපාංගයෙන් සෘජුවම ක්‍රියාත්මක වේ. ඔබ අතින් අපනයනය හෝ බෙදා නොගන්නේ නම් විනිශ්චය ලොග ඔබේ උපාංගයේම පවතී."
     },
     "pdfcompressor": {
-      "name": "PDF සම්පීඩකය සහ මෙවලම් කට්ටලය",
-      "tagline": "පුද්ගලික, 100% උපාංගය තුළ ක්‍රියාත්මක PDF සම්පීඩකය සහ සම්පූර්ණ PDF සංස්කාරකය.",
-      "description": "ඉලක්කගත ගොනු ප්‍රමාණයට හෝ කණ්ඩායම් වශයෙන් PDF සම්පීඩනය කරන්න, පිටු ඒකාබද්ධ කරන්න, බෙදන්න, උපුටා ගන්න සහ සංවිධානය කරන්න, රූප PDF බවට හෝ PDF රූප බවට පරිවර්තනය කරන්න, මුරපද ආරක්ෂාව, අගුළු හැරීම, ජල සලකුණු හෝ පිටු අංක එක් කරන්න සහ පාරදත්ත ඉවත් කරන්න — සියල්ල නොබැඳිව.",
+      "name": "PDF සංකෝචකය & PDF මෙවලම්",
+      "tagline": "අකුරු පැහැදිලිව තබාගනිමින් PDF ගොනු ප්‍රමාණය අඩු කරන්න",
+      "description": "PDF සංකෝචකය & PDF මෙවලම්\nඅකුරු පැහැදිලිව තබාගනිමින් PDF ගොනු ප්‍රමාණය අඩු කරන්න\n\nඔබගේ PDF ගොනු ඔබගේ උපාංගය තුළම දේශීයව සකසනු ලබන අතර කිසිවිටෙක අපගේ සේවාදායකයන් වෙත උඩුගත නොකෙරේ.\n\n• PDF සංකෝචනය — PDF ප්‍රමාණය බුද්ධිමත්ව අඩු කරන්න\n• කාණ්ඩ සංකෝචනය — PDF කිහිපයක් අනුපිළිවෙළින් සංකෝචනය කරන්න\n• PDF ඒකාබද්ධ — PDF ගොනු කිහිපයක් එක් කරන්න\n• PDF බෙදන්න — පිටු පරාස අනුව බෙදන්න\n• පිටු උපුටා ගන්න — තෝරාගත් පිටු නව PDF එකකට\n• සංවිධානය කරන්න — නැවත සකසන්න, කරකවන්න, පිටපත් කරන්න\n• රූපය → PDF — ඡායාරූප PDF බවට පත් කරන්න\n• PDF → රූපය — පිටු JPG හෝ PNG ලෙස නිර්යාත කරන්න\n• රූප උපුටා ගන්න — PDF තුළ ඇති ඡායාරූප සුරකින්න\n• ආරක්ෂා කරන්න — මුරපදයකින් PDF සංකේතනය කරන්න\n• අගුලු හරින්න — දන්නා මුරපදය ඉවත් කරන්න\n• ජල සලකුණ — පෙළ හෝ රූප මුද්‍රාවක් එක් කරන්න\n• පිටු අංක — සෑම පිටුවකටම පිළිවෙළට අංක යොදන්න\n• පාරදත්ත ඉවත් කරන්න — PDF ටැග් පරීක්ෂා කර ඉවත් කරන්න\n\nඔබගේ ලේඛන ඔබගේ උපාංගයේම රැඳී පවතී. සියලුම PDF සහ රූප මෙවලම් අන්තර්ජාලය නොමැතිව ක්‍රියා කරයි.",
       "features": [
-        "ඉලක්කගත ගොනු ප්‍රමාණය සහ කණ්ඩායම් ප්‍රකාරය සහිත ස්මාර්ට් PDF සම්පීඩනය",
-        "PDF පිටු ඒකාබද්ධ කිරීම, බෙදීම, උපුටා ගැනීම, නැවත පෙළගැස්වීම සහ මකා දැමීම",
-        "රූපයෙන් PDF, PDF සිට රූපය සහ කාවැද්දූ රූප උපුටා ගැනීම",
-        "මුරපද ආරක්ෂාව, අගුළු හැරීම, ජල සලකුණු සහ පිටු අංක එක් කිරීම",
-        "100% දේශීය සැකසීම සමඟ සංවේදී PDF පාරදත්ත ඉවත් කරන්න"
+        "PDF සංකෝචනය — PDF ප්‍රමාණය බුද්ධිමත්ව අඩු කරන්න",
+        "කාණ්ඩ සංකෝචනය — PDF කිහිපයක් අනුපිළිවෙළින් සංකෝචනය කරන්න",
+        "PDF ඒකාබද්ධ — PDF ගොනු කිහිපයක් එක් කරන්න",
+        "PDF බෙදන්න — පිටු පරාස අනුව බෙදන්න",
+        "පිටු උපුටා ගන්න — තෝරාගත් පිටු නව PDF එකකට",
+        "සංවිධානය කරන්න — නැවත සකසන්න, කරකවන්න, පිටපත් කරන්න",
+        "රූපය → PDF — ඡායාරූප PDF බවට පත් කරන්න",
+        "PDF → රූපය — පිටු JPG හෝ PNG ලෙස නිර්යාත කරන්න"
       ],
       "privacyNote": "ඔබේ PDF සහ රූප සකසනු ලබන්නේ ඔබේ Android උපාංගයේ පමණක් වන අතර කිසි විටෙකත් කිසිදු සංවර්ධක සේවාදායකයකට උඩුගත නොකෙරේ."
     },
     "photocompressor": {
-      "name": "ඡායාරූප සම්පීඩකය",
-      "tagline": "උඩුගත කිරීම් නොමැතිව නොබැඳිව ඡායාරූප සම්පීඩනය, ප්‍රමාණය වෙනස් කිරීම සහ පරිවර්තනය කරන්න.",
-      "description": "දෘශ්‍ය ගුණාත්මකභාවය රැකගනිමින් ඡායාරූප ගොනු ප්‍රමාණය අඩු කරන්න, මානයන් වෙනස් කරන්න හෝ JPEG, PNG සහ WebP ආකෘති අතර සම්පූර්ණයෙන්ම නොබැඳිව පරිවර්තනය කරන්න.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "ගුණාත්මක පාලනය සහිත වේගවත් තනි සහ කණ්ඩායම් ඡායාරූප සම්පීඩනය",
-        "අභිරුචි මානයන් හෝ ප්‍රතිශතය අනුව ඡායාරූප ප්‍රමාණය වෙනස් කරන්න",
-        "JPEG, PNG සහ WebP අතර රූප ආකෘති පරිවර්තනය කරන්න",
-        "පෙර සහ පසු ගොනු ප්‍රමාණ පෙරදසුන",
-        "ශුන්‍ය වලාකුළු උඩුගත කිරීම් සහිත 100% නොබැඳි සැකසීම"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "තෝරාගත් ඡායාරූප ඔබේ උපාංගයේ දේශීයව සම්පීඩනය කර ප්‍රමාණය වෙනස් කරනු ලැබේ. ඔබ මකා දැමීමට තෝරා නොගන්නේ නම් මුල් ඡායාරූප නොවෙනස්ව පවතී."
     },
     "videocompressor": {
-      "name": "වීඩියෝ සම්පීඩකය",
-      "tagline": "ඔබේ වීඩියෝ පුද්ගලිකව තබා ගනිමින් දේශීයව වීඩියෝ ගොනු ප්‍රමාණය අඩු කරන්න.",
-      "description": "ගබඩා ඉඩ ඉතිරි කිරීමට හෝ පණිවිඩ යෙදුම්වල පහසුවෙන් බෙදා ගැනීමට විශාල වීඩියෝ ඉක්මනින් සම්පීඩනය කරන්න. වේගවත් උපාංග කේතීකරණය සමඟ විභේදනය, බිට් අනුපාතය සහ ගුණාත්මක පෙරසිටුවීම් සකසන්න.",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "පෙරසිටුවීම් සහ අභිරුචි විභේදන සහ බිට් අනුපාත සම්පීඩනය",
         "සම්පීඩනය කිරීමට පෙර ප්‍රතිදාන ගොනු ප්‍රමාණය ඇස්තමේන්තු කරන්න",
@@ -162,43 +167,22 @@
       "privacyNote": "වීඩියෝ සම්පීඩනය සම්පූර්ණයෙන්ම ඔබේ උපාංගයේ සිදු කෙරේ. කිසිදු වීඩියෝ ගොනුවක් හෝ සිඟිති රුවක් සංවර්ධක සේවාදායක වෙත උඩුගත නොකෙරේ."
     },
     "video2mp3": {
-      "name": "වීඩියෝ සිට MP3",
-      "tagline": "ඔබේ උපාංගයේ පුද්ගලිකව ඕනෑම වීඩියෝවකින් පැහැදිලි MP3 ශ්‍රව්‍ය උපුටා ගන්න.",
-      "description": "තත්පර කිහිපයකින් වීඩියෝ උසස් තත්ත්වයේ MP3 ශ්‍රව්‍ය ගොනු බවට පත් කරන්න. බිට් අනුපාතය තෝරන්න, ශ්‍රව්‍ය කොටස් කපා දමන්න සහ 100% දේශීය සැකසීම සමඟ ඔබේ උපාංගයට කෙලින්ම සුරකින්න.",
+      "name": "වීඩියෝවෙන් MP3 ශ්‍රව්‍ය",
+      "tagline": "වීඩියෝවෙන් ශ්‍රව්‍ය ගෙන, කපා, සකසා සුරකින්න හෝ බෙදාගන්න.",
+      "description": "ඔබගේ උපාංගයේ ඇති වීඩියෝවකින් සංගීතය, කථනය හෝ වෙනත් හඬ වෙන්කර ශ්‍රව්‍ය ගොනුවක් ලෙස සුරකින්න. වීඩියෝව තෝරා MP3, M4A, WAV, FLAC, OGG, OPUS හෝ MKA වෙත පරිවර්තනය කරන්න. පරිවර්තනය උපාංගය තුළ සිදුවන නිසා වීඩියෝව උඩුගත කිරීමට අවශ්‍ය නැත.\n\n• මුල් ශ්‍රව්‍යය: සහාය ඇති විට, නැවත කේතනය නොකර ශ්‍රව්‍ය පථය කෙලින්ම පිටපත් කරයි. පථයේ දත්ත එලෙසම තබා මූලාශ්‍ර කේතනයට ගැළපෙන ගොනු ආකෘතිය තෝරා ගනී.\n• නැවත කේතනය කරන විට බිට් අනුපාතය (උදාහරණයක් ලෙස 32, 48, 64 හෝ 96 kbps), නියැදි අනුපාතය සහ මොනෝ හෝ ස්ටීරියෝ තෝරන්න.\n• ආරම්භක සහ අවසන් වේලාව සකසා අවශ්‍ය කොටස කපන්න. ශබ්ද මට්ටම සකස් කිරීම සහ ෆේඩ්-ඉන්/ෆේඩ්-අවුට් ප්‍රයෝග නැවත කේතනය කරන විට යෙදේ.\n• ප්‍රතිඵල උපාංගයේ සුරකින්න හෝ බෙදාගන්න; පරිවර්තන ඉතිහාසයත් බලන්න.\n\nවීඩියෝව තෝරන්න → සැකසුම් තෝරන්න → සුරකින්න හෝ බෙදාගන්න. යෙදුමේ අතුරු මුහුණත භාෂා කිහිපයකින් ඇත, එබැවින් ඔබට පහසුවෙන් ගොනු පාලනය කළ හැකිය.",
       "features": [
-        "වේගවත් වීඩියෝ-සිට-MP3 ශ්‍රව්‍ය උපුටා ගැනීම",
-        "අභිරුචිකරණය කළ හැකි ශ්‍රව්‍ය බිට් අනුපාතය සහ ගුණාත්මක විකල්ප",
-        "MP4, MKV, AVI, MOV සහ තවත් වීඩියෝ ආකෘති සඳහා සහාය දක්වයි",
-        "ක්ෂණික සුරැකීම සහිත පිරිසිදු, සැහැල්ලු අතුරුමුහුණත",
-        "100% දේශීය සැකසීම — පරිවර්තනය සඳහා අන්තර්ජාලය අවශ්‍ය නොවේ"
+        "නැවත කේතනය කරන විට බිට් අනුපාතය (උදාහරණයක් ලෙස 32, 48, 64 හෝ 96 kbps), නියැදි අනුපාතය සහ මොනෝ හෝ ස්ටීරියෝ තෝරන්න.",
+        "ආරම්භක සහ අවසන් වේලාව සකසා අවශ්‍ය කොටස කපන්න. ශබ්ද මට්ටම සකස් කිරීම සහ ෆේඩ්-ඉන්/ෆේඩ්-අවුට් ප්‍රයෝග නැවත කේතනය කරන විට යෙදේ.",
+        "ප්‍රතිඵල උපාංගයේ සුරකින්න හෝ බෙදාගන්න; පරිවර්තන ඉතිහාසයත් බලන්න."
       ],
       "privacyNote": "ශ්‍රව්‍ය උපුටා ගැනීම ඔබේ උපාංගයේ සම්පූර්ණයෙන්ම නොබැඳිව ක්‍රියාත්මක වේ. ඔබේ වීඩියෝ සහ ශ්‍රව්‍ය ගොනු කිසි විටෙකත් ඔබේ දුරකථනයෙන් පිට නොවේ."
     },
-    "screentranslator": {
-      "name": "තිර පරිවර්තකය",
-      "tagline": "නොබැඳි, වලාකුළු සහ AI එන්ජින් සමඟ තත්‍ය කාලීන තිර පෙළ පරිවර්තනය.",
-      "description": "පාවෙන බුබුලක් මගින් ක්‍රීඩා, විකට චිත්‍ර, යෙදුම් සහ වෙබ් පිටුවල පෙළ කෙලින්ම ඔබේ තිරයේ පරිවර්තනය කරන්න. 100% නොබැඳි උපාංග OCR/පරිවර්තනය, වලාකුළු API සහ AI පරිවර්තන එන්ජින් අතර පහසුවෙන් මාරු වන්න.",
-      "features": [
-        "ක්ෂණික තත්‍ය කාලීන තිර පරිවර්තනය සඳහා පාවෙන ආවරණය",
-        "නම්‍යශීලී එන්ජින් තේරීම: නොබැඳි උපාංගය තුළ, වලාකුළු API හෝ AI",
-        "බහු අක්ෂර මාලාවල නිවැරදි උපාංග OCR පෙළ හඳුනාගැනීම",
-        "ප්‍රදේශ තේරීම සහ සම්පූර්ණ තිර පරිවර්තන ප්‍රකාර",
-        "යෙදුම්, ක්‍රීඩා සහ බ්‍රව්සර් හරහා බාධාවකින් තොරව ක්‍රියා කරයි"
-      ],
-      "privacyNote": "තිර ග්‍රහණය සිදුවන්නේ ඔබ සක්‍රීයව පරිවර්තනය ආරම්භ කරන විට පමණි. නොබැඳි ප්‍රකාරයේදී OCR සහ පරිවර්තනය 100% උපාංගය තුළ පවතී; ඔබ වලාකුළු හෝ AI එන්ජින් තෝරා ගන්නේ නම්, හඳුනාගත් පෙළ පමණක් ඔබ තෝරාගත් පරිවර්තන සැපයුම්කරු වෙත යවනු ලැබේ."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "ඉංග්‍රීසි ගෙදර වැඩ සහ පෙළ වචන-උද්දීපනය කළ Read-Along MP4 වීඩියෝ බවට පත් කරන්න.",
-      "description": "ඵලදායී භාෂා පුහුණුව සඳහා ඕනෑම පෙළකින් හෝ ගෙදර වැඩකින් වචනයෙන් වචනය උද්දීපනය සහ වාක්‍යයෙන් වාක්‍යය පුනරාවර්තනය සහිත ආකර්ෂණීය ඉංග්‍රීසි Read-Along ශ්‍රව්‍ය සහ MP4 වීඩියෝ සාදන්න.",
-      "features": [
-        "ඉංග්‍රීසි ඡේද සහ ගෙදර වැඩ Read-Along MP4 වීඩියෝ බවට පරිවර්තනය කරන්න",
-        "සමමුහුර්ත කළ වචනයෙන් වචනය කරෝකී-විලාසිතාවේ උද්දීපනය",
-        "අනුකරණ පුහුණුව සඳහා වාක්‍යයෙන් වාක්‍යය පුනරාවර්තන ප්‍රකාරය",
-        "අභිරුචිකරණය කළ හැකි කථන වේගය, විරාම සහ පැහැදිලි උපසිරැසි විලාසය",
-        "පහසු බෙදාගැනීම සහ නොබැඳි අධ්‍යයනය සඳහා දේශීයව MP4 වීඩියෝ අපනයනය කරන්න"
-      ],
-      "privacyNote": "පෙළ ආදානය සහ ජනනය කළ MP4 වීඩියෝ ඔබේ උපාංගයේ දේශීයව ගබඩා කෙරේ. කිසිදු ගෙදර වැඩ පෙළක් හෝ අපනයනය කළ වීඩියෝවක් සංවර්ධක සේවාදායක මගින් රැස් නොකෙරේ."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

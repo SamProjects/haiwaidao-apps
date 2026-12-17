@@ -40,7 +40,8 @@
     "documents": "Dokumenti i PDF",
     "network": "Mrežni alati",
     "productivity": "Produktivnost",
-    "education": "Obrazovanje"
+    "education": "Obrazovanje",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Nazad na sve aplikacije",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Sve-u-jednom lokalni audio i video transkoder sa prilagođenim FFmpeg CLI-jem.",
-      "description": "Pokretan putem ffmpeg-kit-next, ovaj svestrani Android alat vam omogućava da konvertujete, komprimujete, izdvajate zvuk, podešavate brzinu, spajate klipove i pokrećete prilagođene FFmpeg komande potpuno oflajn na vašem uređaju.",
+      "name": "Конвертор видеа и звука FFmpeg",
+      "tagline": "Конвертујте, компресујте и спајајте видео, издвојте звук и користите FFmpeg.",
+      "description": "Свакодневни послови са видеом и звуком у једном алату. Изаберите датотеку, подесите формат, резолуцију и брзину протока и пратите напредак и историју.\n\n• Конверзија видеа: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Компресија видеа: Смањите величину уз очување квалитета\n• Видео у звук: MP3, AAC, FLAC, WAV\n• Спајање видеа: Спојите више видео-снимака у једну датотеку\n• Подешавање брзине: Промените брзину од 0,25x до 4,0x\n• Звук у видео: Направите видео од звука и насловне слике\n• Замена позадинске музике: Замените или помешајте звучни запис видеа\n\nКористите основне алатке бесплатно. Pro доживотно откључава напредне токове рада и уклања огласе. Odgledajte oglas sa nagradom do kraja da biste dobili poene. Sakupite 30 poena i zamenite ih za 1 sat korišćenja režima komandne linije.\n\nПолитика приватности\nОва апликација обрађује медије које изаберете локално на вашем уређају и не отпрема њихов садржај на сервере програмера. Апликација садржи Google Mobile Ads; обрада података за оглашавање уређена је Google правилима и вашим изборима сагласности. Све детаље погледајте у политици приватности на интернету.\n\nОбавештење о жигу и непостојању повезаности\nОва независно развијена апликација није званични FFmpeg производ и његови одржаваоци је не подржавају нити спонзоришу. FFmpeg је жиг Фабриса Белара. Остали жигови припадају својим власницима.",
       "features": [
-        "Konvertovanje između MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV i drugih formata",
-        "Kompresija videa, podešavanje brzine, spajanje i miksovanje pozadinske muzike",
-        "Ugrađeni prilagođeni FFmpeg režim komandne linije sa šablonima za ponovnu upotrebu",
-        "100% lokalna obrada na uređaju — medijske datoteke nikada ne napuštaju vaš telefon",
-        "Istorija obrade i fleksibilno upravljanje izlaznim fasciklama"
+        "Конверзија видеа: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Компресија видеа: Смањите величину уз очување квалитета",
+        "Видео у звук: MP3, AAC, FLAC, WAV",
+        "Спајање видеа: Спојите више видео-снимака у једну датотеку",
+        "Подешавање брзине: Промените брзину од 0,25x до 4,0x",
+        "Звук у видео: Направите видео од звука и насловне слике",
+        "Замена позадинске музике: Замените или помешајте звучни запис видеа"
       ],
       "privacyNote": "Svo transkodiranje videa, zvuka i slika odvija se lokalno putem dinamičkih FFmpeg biblioteka. Nezavisni softver; nije povezan sa zvaničnim FFmpeg projektom."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Profesionalni Android paket alata za mrežnu dijagnostiku i rešavanje problema.",
-      "description": "Dijagnostikujte probleme sa Wi-Fi i mobilnom mrežom za nekoliko sekundi uz slojevitu autodijagnostiku jednim dodirom, kontinuirane Ping grafikone u realnom vremenu, poređenje DNS-a, Traceroute, skeniranje TCP portova, HTTP/TLS provere i otkrivanje LAN uređaja.",
+      "tagline": "Дијагностика једним додиром · Мрежни алати",
+      "description": "Дијагностика једним додиром\nАутоматски проверава физичку везу, квалитет Wi‑Fi сигнала, мрежни пролаз, DNS, IPv4/IPv6, успостављање TCP везе и HTTPS повезивост.\n\nМрежни алати\n• Пинг тест · DNS упит · Праћење путање · Непрекидно праћење путање (MTR)\n• Скенирање портова · HTTPS / TLS · Шифровани DNS: DoH / DoT · Откривање MTU вредности на путањи\n• Анализатор Wi‑Fi канала · Проналажење уређаја у локалној мрежи · Тест брзине\n\nПриказује оближње приступне тачке и заузетост канала. Резултати скенирања зависе од дозвола и ограничења скенирања у Android-у.\n\nИсторија и дневници · Унапред подешени циљеви дијагностике · Сакривање осетљивих података",
       "features": [
-        "Slojevita automatska dijagnostika mrežnih kvarova jednim dodirom",
-        "Kontinuirani Ping u realnom vremenu sa interaktivnim grafikonima latencije",
-        "Poređenje DNS razrešavanja, Traceroute i skener TCP portova",
-        "Inspekcija HTTP/TLS sertifikata i merenje vremena odziva",
-        "Analiza Wi-Fi signala i skener uređaja u lokalnoj mreži (LAN)"
+        "Пинг тест · DNS упит · Праћење путање · Непрекидно праћење путање (MTR)",
+        "Скенирање портова · HTTPS / TLS · Шифровани DNS: DoH / DoT · Откривање MTU вредности на путањи",
+        "Анализатор Wi‑Fi канала · Проналажење уређаја у локалној мрежи · Тест брзине"
       ],
       "privacyNote": "Mrežne testove pokrećete samo vi i oni se izvršavaju direktno sa vašeg uređaja. Dijagnostički zapisi ostaju na vašem uređaju osim ako ih ručno ne izvezete ili podelite."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privatni, 100% lokalni PDF kompresor i kompletan PDF uređivač.",
-      "description": "Komprimujte PDF-ove na ciljanu veličinu ili grupno, spajajte, delite, izdvajajte i organizujte stranice, konvertujte slike u PDF ili PDF u slike, zaštitite lozinkom, otključajte, dodajte vodene žigove ili brojeve stranica i uklonite metapodatke — sve oflajn.",
+      "name": "PDF Kompresor & PDF Alati",
+      "tagline": "Smanjite veličinu PDF datoteke dok tekst ostaje oštar",
+      "description": "PDF Kompresor & PDF Alati\nSmanjite veličinu PDF datoteke dok tekst ostaje oštar\n\nVaše PDF datoteke se obrađuju lokalno na vašem uređaju i nikada se ne šalju na naše servere.\n\n• Sažmi PDF — Pametno smanji veličinu PDF-a\n• Grupno sažimanje — Sažmi više PDF-ova redom\n• Spoji PDF — Spojite više PDF datoteka\n• Podeli PDF — Podeli po opsezima stranica\n• Izdvoji stranice — Izaberite stranice u novi PDF\n• Organizuj — Preuredi, rotiraj, dupliraj\n• Slika → PDF — Pretvori fotografije u PDF\n• PDF → Slika — Izvezi stranice kao JPG ili PNG\n• Izdvoji slike — Sačuvaj ugrađene fotografije iz PDF-a\n• Zaštiti — Šifruj PDF lozinkom\n• Otključaj — Ukloni poznatu lozinku\n• Vodeni žig — Dodaj tekstualni ili slikovni pečat\n• Brojevi stranica — Uredno numeriši svaku stranicu\n• Ukloni metapodatke — Pregledaj & ukloni PDF oznake\n\nVaši dokumenti ostaju na vašem uređaju. Svi alati za PDF i slike rade van mreže.",
       "features": [
-        "Pametna kompresija PDF-a sa ciljanom veličinom datoteke i grupnim režimom",
-        "Spajanje, deljenje, izdvajanje, preuređivanje i brisanje PDF stranica",
-        "Slika u PDF, PDF u sliku i izdvajanje ugrađenih slika",
-        "Zaštita lozinkom, otključavanje, vodeni žig i numerisanje stranica",
-        "Uklanjanje osetljivih PDF metapodataka uz 100% lokalnu obradu"
+        "Sažmi PDF — Pametno smanji veličinu PDF-a",
+        "Grupno sažimanje — Sažmi više PDF-ova redom",
+        "Spoji PDF — Spojite više PDF datoteka",
+        "Podeli PDF — Podeli po opsezima stranica",
+        "Izdvoji stranice — Izaberite stranice u novi PDF",
+        "Organizuj — Preuredi, rotiraj, dupliraj",
+        "Slika → PDF — Pretvori fotografije u PDF",
+        "PDF → Slika — Izvezi stranice kao JPG ili PNG"
       ],
       "privacyNote": "Vaši PDF-ovi i slike obrađuju se isključivo na vašem Android uređaju i nikada se ne otpremaju ni na jedan server programera."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Komprimujte, menjajte veličinu i konvertujte fotografije oflajn bez otpremanja.",
-      "description": "Smanjite veličinu fotografija uz očuvanje vizuelnog kvaliteta, promenite dimenzije ili konvertujte između JPEG, PNG i WebP formata potpuno oflajn kako vaše lične fotografije nikada ne bi napustile uređaj.",
+      "name": "Компресија и смањење слика",
+      "tagline": "Компресујте фотографије, мењајте величину и формат и уштедите простор.",
+      "description": "Лакше чувајте и делите фотографије уз Компресија и смањење слика.\n\n• Подесите квалитет компресије.\n• Изаберите циљну величину датотеке у KB или MB.\n• Промените димензије или размеру у процентима.\n• Обрадите више изабраних фотографија.\n• Претворите у JPEG, PNG, WebP и друге доступне формате.\n• Прегледајте резултате и историју компресије.\n\nФотографије се обрађују на уређају. За статичне слике; напредни формати зависе од верзије Android-а и уређаја. Циљна величина може смањити резолуцију. Резултати зависе од слике и подешавања.\n\nСадржи огласе, анализу коришћења и извештаје о падовима. Налог није потребан.\n\nКонтакт: anheiyouxia@gmail.com",
       "features": [
-        "Brza pojedinačna i grupna kompresija fotografija sa kontrolom kvaliteta",
-        "Promena veličine fotografija po prilagođenim dimenzijama ili procentu",
-        "Konvertovanje formata slika između JPEG, PNG i WebP",
-        "Pregled veličine datoteke pre i posle",
-        "100% oflajn obrada bez otpremanja u oblak"
+        "Подесите квалитет компресије.",
+        "Изаберите циљну величину датотеке у KB или MB.",
+        "Промените димензије или размеру у процентима.",
+        "Обрадите више изабраних фотографија.",
+        "Претворите у JPEG, PNG, WebP и друге доступне формате.",
+        "Прегледајте резултате и историју компресије."
       ],
       "privacyNote": "Izabrane fotografije se komprimuju i menjaju veličinu lokalno na vašem uređaju. Originalne fotografije ostaju netaknute osim ako ne odlučite da ih obrišete."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Smanjite veličinu video datoteka lokalno dok vaši video-zapisi ostaju privatni.",
-      "description": "Brzo komprimujte velike video-zapise da biste uštedeli prostor za skladištenje ili ih lako podelili u aplikacijama za razmenu poruka. Podesite rezoluciju, brzinu protoka i profile kvaliteta uz brzo kodiranje na uređaju.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Unapred podešena i prilagođena kompresija rezolucije i brzine protoka",
         "Procena veličine izlazne datoteke pre kompresije",
@@ -162,43 +167,22 @@
       "privacyNote": "Kompresija videa se obavlja u potpunosti na vašem uređaju. Nikakve video datoteke ili sličice se ne otpremaju na servere programera."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Izdvojite čist MP3 zvuk iz bilo kog videa privatno na svom uređaju.",
-      "description": "Pretvorite video-zapise u visokokvalitetne MP3 audio datoteke za nekoliko sekundi. Izaberite brzinu protoka, skratite audio segmente i sačuvajte direktno na uređaj uz 100% lokalnu obradu.",
+      "name": "Видео у MP3: издвајање звука",
+      "tagline": "Издвојте, исеците и конвертујте звук видеа на уређају.",
+      "description": "Издвојте звук из видео-снимака на уређају и сачувајте га у формату који вам одговара. Изаберите видео, подесите опције и направите аудио-датотеку у неколико корака.\n\n• Излазни формати: MP3, M4A, WAV, FLAC, OGG, OPUS и MKA. Оригиналну аудио-нумеру можете и директно да копирате без поновног кодирања. Подаци нумере се чувају, а излазни контејнер зависи од изворног кодирања.\n\n• При конверзији уз поновно кодирање изаберите битрејт (укључујући 32, 48, 64 и 96 kb/s), фреквенцију узорковања и моно или стерео звук.\n\n• Изаберите и исеците жељени део. При поновном кодирању можете да подесите јачину звука и додате постепено појачавање или утишавање.\n\n• Прегледајте историју конверзија и сачувајте или поделите готове датотеке.\n\nВидео се конвертује на вашем уређају, па не морате да га отпремате ради конверзије. Интерфейс је доступан на више језика.\n\nЗа почетак изаберите видео, формат и жељена подешавања, а затим сачувајте аудио-датотеку када се конверзија заврши.",
       "features": [
-        "Brzo izdvajanje zvuka iz videa u MP3",
-        "Prilagodljiva brzina protoka zvuka i opcije kvaliteta",
-        "Podržava MP4, MKV, AVI, MOV i druge video kontejnere",
-        "Čist, lagan interfejs sa trenutnim čuvanjem",
-        "100% lokalna obrada — internet nije potreban za konverziju"
+        "При конверзији уз поновно кодирање изаберите битрејт (укључујући 32, 48, 64 и 96 kb/s), фреквенцију узорковања и моно или стерео звук.",
+        "Изаберите и исеците жељени део. При поновном кодирању можете да подесите јачину звука и додате постепено појачавање или утишавање.",
+        "Прегледајте историју конверзија и сачувајте или поделите готове датотеке."
       ],
       "privacyNote": "Izdvajanje zvuka radi potpuno oflajn na vašem uređaju. Vaše video i audio datoteke nikada ne napuštaju vaš telefon."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Prevođenje teksta na ekranu u realnom vremenu sa Oflajn, Klaud i AI motorima.",
-      "description": "Prevodite tekst direktno na ekranu u igrama, stripovima, aplikacijama i na veb-stranicama pomoću plutajućeg oblačića. Fleksibilno prebacujte između 100% oflajn OCR-a/prevođenja na uređaju, Klaud API-ja i AI prevodilačkih motora.",
-      "features": [
-        "Plutajući sloj za trenutno prevođenje ekrana u realnom vremenu",
-        "Fleksibilan izbor motora: Oflajn na uređaju, Cloud API ili AI",
-        "Precizno OCR prepoznavanje teksta na uređaju za više pisama",
-        "Režimi izbora oblasti i prevođenja celog ekrana",
-        "Radi besprekorno u aplikacijama, igrama i pregledačima"
-      ],
-      "privacyNote": "Snimanje ekrana se dešava samo kada aktivno pokrenete prevod. U oflajn režimu OCR i prevod ostaju 100% na uređaju; ako izaberete Klaud ili AI motore, samo prepoznati tekst se šalje vašem izabranom provajderu prevoda."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Pretvorite engleske domaće zadatke i tekstove u MP4 video-zapise za zajedničko čitanje sa isticanjem reči.",
-      "description": "Kreirajte zanimljiv engleski zvuk i MP4 video-zapise za zajedničko čitanje iz bilo kog teksta ili domaćeg zadatka, uz isticanje reč po reč i ponavljanje rečenicu po rečenicu za efikasnu jezičku vežbu.",
-      "features": [
-        "Pretvorite engleske tekstove i domaće zadatke u MP4 video-zapise za zajedničko čitanje",
-        "Sinhronizovano isticanje reč po reč u karaoke stilu",
-        "Režim ponavljanja rečenicu po rečenicu za vežbanje shadowing metode",
-        "Prilagodljiva brzina govora, pauze i jasan stil titlova",
-        "Izvezite MP4 video-zapise lokalno za lako deljenje i oflajn učenje"
-      ],
-      "privacyNote": "Uneti tekst i generisani MP4 video-zapisi čuvaju se lokalno na vašem uređaju. Serveri programera ne prikupljaju tekstove zadataka niti izvezene video-zapise."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

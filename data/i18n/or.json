@@ -40,7 +40,8 @@
     "documents": "ଡକ୍ୟୁମେଣ୍ଟ୍ ଏବଂ PDF",
     "network": "ନେଟୱର୍କ ଟୁଲ୍",
     "productivity": "ଉତ୍ପାଦକତା",
-    "education": "ଶିକ୍ଷା"
+    "education": "ଶିକ୍ଷା",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← ସମସ୍ତ ଆପ୍ସକୁ ଫେରନ୍ତୁ",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "କଷ୍ଟମ୍ FFmpeg CLI ସହିତ ଅଲ୍-ଇନ୍-ୱାନ୍ ସ୍ଥାନୀୟ ଅଡିଓ ଏବଂ ଭିଡିଓ ଟ୍ରାନ୍ସକୋଡର୍।",
-      "description": "ffmpeg-kit-next ଦ୍ୱାରା ଚାଳିତ ଏହି ବହୁମୁଖୀ Android ଉପଯୋଗିତା ଆପଣଙ୍କୁ ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନରେ ଆପଣଙ୍କ ଡିଭାଇସରେ କନଭର୍ଟ, କମ୍ପ୍ରେସ୍, ଅଡିଓ ବାହାର କରିବା, ବେଗ ନିୟନ୍ତ୍ରଣ, କ୍ଲିପ୍ ମିଶ୍ରଣ ଏବଂ କଷ୍ଟମ୍ FFmpeg କମାଣ୍ଡ ଚଳାଇବାକୁ ଦିଏ।",
+      "name": "Media Transcoder (Uses FFmpeg)",
+      "tagline": "Convert, compress and merge videos, extract audio and run FFmpeg commands.",
+      "description": "Bring everyday video and audio tasks into one toolkit. Choose a file on your device, set its output format, resolution and bitrate, and follow progress and processing history.\n\n• Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video compression: Reduce size while retaining quality\n• Video to audio: MP3, AAC, FLAC, WAV\n• Merge videos: Combine multiple videos into one file\n• Speed adjustment: Change speed from 0.25x to 4.0x\n• Audio to video: Create a video from audio and cover art\n• Replace background music: Replace or mix a video audio track\n\nUse the essential tools for free. Pro Lifetime unlocks advanced workflows and removes ads. Earn points by fully watching rewarded ads. Accumulate 30 points to redeem one hour of command-line access.\n\nPrivacy policy\nThis app processes media files selected by you locally on your device and does not upload media content to the developer’s servers. The app includes Google Mobile Ads; advertising data processing is subject to Google’s policies and your consent choices. See the online policy for the full statement, data practices, and contact details.\n\nTrademark and non-affiliation notice\nThis independently developed app is not an official FFmpeg product and is not endorsed or sponsored by its maintainers. FFmpeg is a trademark of Fabrice Bellard. Other trademarks belong to their respective owners.",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ଏବଂ ଅଧିକ ମଧ୍ୟରେ କନଭର୍ଟ କରନ୍ତୁ",
-        "ଭିଡିଓ କମ୍ପ୍ରେସନ୍, ବେଗ ନିୟନ୍ତ୍ରଣ, ମିଶ୍ରଣ ଏବଂ ପୃଷ୍ଠଭୂମି ସଙ୍ଗୀତ ମିକ୍ସିଂ",
-        "ପୁନଃବ୍ୟବହାରଯୋଗ୍ୟ ଟେମ୍ପଲେଟ୍ ସହିତ ବିଲ୍ଟ-ଇନ୍ କଷ୍ଟମ୍ FFmpeg କମାଣ୍ଡ-ଲାଇନ୍ ମୋଡ୍",
-        "100% ସ୍ଥାନୀୟ ଅନ୍-ଡିଭାଇସ୍ ପ୍ରୋସେସିଂ — ମିଡିଆ ଫାଇଲ୍ କେବେବି ଆପଣଙ୍କ ଫୋନ୍ ଛାଡ଼େ ନାହିଁ",
-        "ପ୍ରୋସେସିଂ ଇତିହାସ ଏବଂ ନମନୀୟ ଆଉଟପୁଟ୍ ଫୋଲ୍ଡର୍ ପରିଚାଳନା"
+        "Video conversion: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video compression: Reduce size while retaining quality",
+        "Video to audio: MP3, AAC, FLAC, WAV",
+        "Merge videos: Combine multiple videos into one file",
+        "Speed adjustment: Change speed from 0.25x to 4.0x",
+        "Audio to video: Create a video from audio and cover art",
+        "Replace background music: Replace or mix a video audio track"
       ],
       "privacyNote": "ସମସ୍ତ ଭିଡିଓ, ଅଡିଓ ଏବଂ ଛବି ଟ୍ରାନ୍ସକୋଡିଂ FFmpeg ଡାଇନାମିକ୍ ଲାଇବ୍ରେରୀ ମାଧ୍ୟମରେ ସ୍ଥାନୀୟ ଭାବେ ଚାଲେ। ସ୍ୱାଧୀନ ସଫ୍ଟୱେର୍; ଅଫିସିଆଲ୍ FFmpeg ପ୍ରୋଜେକ୍ଟ ସହିତ ସମ୍ପୃକ୍ତ ନୁହେଁ।"
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "ବୃତ୍ତିଗତ Android ନେଟୱର୍କ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ସ ଏବଂ ସମସ୍ୟା ସମାଧାନ ଟୁଲକିଟ୍।",
-      "description": "ୱାନ୍-ଟ୍ୟାପ୍ ଲେୟାର୍ଡ ଅଟୋ-ଡାଏଗ୍ନୋସିସ୍, ରିଅଲ୍-ଟାଇମ୍ ନିରନ୍ତର Ping ଚାର୍ଟ, DNS ଲୁକଅପ୍ ତୁଳନା, Traceroute, TCP ପୋର୍ଟ ସ୍କାନିଂ, HTTP/TLS ଯାଞ୍ଚ ଏବଂ LAN ଡିଭାଇସ୍ ସନ୍ଧାନ ସହିତ ସେକେଣ୍ଡରେ Wi-Fi ଏବଂ ମୋବାଇଲ୍ ନେଟୱର୍କ ସମସ୍ୟା ଚିହ୍ନଟ କରନ୍ତୁ।",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "ୱାନ୍-ଟ୍ୟାପ୍ ଲେୟାର୍ଡ ସ୍ୱୟଂଚାଳିତ ନେଟୱର୍କ ତ୍ରୁଟି ନିର୍ଣ୍ଣୟ",
-        "ଇଣ୍ଟରାକ୍ଟିଭ୍ ଲେଟେନ୍ସି ଚାର୍ଟ ସହିତ ରିଅଲ୍-ଟାଇମ୍ ନିରନ୍ତର Ping",
-        "DNS ରେଜୋଲ୍ୟୁସନ୍ ତୁଳନା, Traceroute ଏବଂ TCP ପୋର୍ଟ ସ୍କାନର୍",
-        "HTTP/TLS ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ ଏବଂ ପ୍ରତିକ୍ରିୟା ସମୟ",
-        "Wi-Fi ସିଗନାଲ୍ ବିଶ୍ଳେଷଣ ଏବଂ ଲୋକାଲ୍ ଏରିଆ ନେଟୱର୍କ (LAN) ଡିଭାଇସ୍ ସ୍କାନର୍"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "ନେଟୱର୍କ ପରୀକ୍ଷା କେବଳ ଆପଣଙ୍କ ଦ୍ୱାରା ଆରମ୍ଭ ହୁଏ ଏବଂ ସିଧାସଳଖ ଆପଣଙ୍କ ଡିଭାଇସରୁ ଚାଲେ। ଆପଣ ନିଜେ ଏକ୍ସପୋର୍ଟ କିମ୍ବା ସେୟାର ନକରିବା ପର୍ଯ୍ୟନ୍ତ ଡାଏଗ୍ନୋଷ୍ଟିକ୍ ଲଗ୍ ଆପଣଙ୍କ ଡିଭାଇସରେ ହିଁ ରହେ।"
     },
     "pdfcompressor": {
-      "name": "PDF କମ୍ପ୍ରେସର୍ ଏବଂ ଟୁଲକିଟ୍",
-      "tagline": "ବ୍ୟକ୍ତିଗତ, 100% ଅନ୍-ଡିଭାଇସ୍ PDF କମ୍ପ୍ରେସର୍ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ PDF ଏଡିଟର୍।",
-      "description": "ଲକ୍ଷ୍ୟ ଫାଇଲ୍ ଆକାରକୁ କିମ୍ବା ବ୍ୟାଚରେ PDF କମ୍ପ୍ରେସ୍ କରନ୍ତୁ, ପୃଷ୍ଠା ମିଶାନ୍ତୁ, ବିଭକ୍ତ କରନ୍ତୁ, ବାହାର କରନ୍ତୁ ଏବଂ ସଜାନ୍ତୁ, ଛବିରୁ PDF କିମ୍ବା PDF ରୁ ଛବି କରନ୍ତୁ, ପାସୱାର୍ଡ ସୁରକ୍ଷା, ଅନଲକ୍, ୱାଟରମାର୍କ କିମ୍ବା ପୃଷ୍ଠା ସଂଖ୍ୟା ଯୋଡ଼ନ୍ତୁ ଏବଂ ମେଟାଡାଟା ହଟାନ୍ତୁ — ସବୁ ଅଫଲାଇନରେ।",
+      "name": "PDF Compressor & PDF Tools",
+      "tagline": "Reduce PDF file size while keeping text sharp",
+      "description": "PDF Compressor & PDF Tools\nReduce PDF file size while keeping text sharp\n\nYour PDF files are processed locally on your device and are never uploaded to our servers.\n\n• Compress PDF — Shrink PDF size smartly\n• Batch Compress — Compress multiple PDFs in sequence\n• Merge PDF — Combine multiple PDFs\n• Split PDF — Split by page ranges\n• Extract Pages — Pick pages into a new PDF\n• Organize — Reorder, rotate, duplicate\n• Image → PDF — Convert photos to PDF\n• PDF → Image — Export pages as JPG or PNG\n• Extract Images — Save embedded photos from PDF\n• Protect — Encrypt PDF with password\n• Unlock — Remove known password\n• Watermark — Add text or image stamp\n• Page Numbers — Number every page neatly\n• Remove Metadata — Inspect & strip PDF tags\n\nYour documents stay on your device. All PDF and image tools work offline.",
       "features": [
-        "ଲକ୍ଷ୍ୟ ଫାଇଲ୍ ଆକାର ଏବଂ ବ୍ୟାଚ୍ ମୋଡ୍ ସହିତ ସ୍ମାର୍ଟ PDF କମ୍ପ୍ରେସନ୍",
-        "PDF ପୃଷ୍ଠା ମିଶାନ୍ତୁ, ବିଭକ୍ତ କରନ୍ତୁ, ବାହାର କରନ୍ତୁ, ପୁନଃକ୍ରମ କରନ୍ତୁ ଏବଂ ବିଲୋପ କରନ୍ତୁ",
-        "ଛବିରୁ PDF, PDF ରୁ ଛବି ଏବଂ ଏମ୍ବେଡେଡ୍ ଛବି ବାହାର କରିବା",
-        "ପାସୱାର୍ଡ ସୁରକ୍ଷା, ଅନଲକ୍, ୱାଟରମାର୍କ ଏବଂ ପୃଷ୍ଠା ସଂଖ୍ୟା ଯୋଡ଼ିବା",
-        "100% ସ୍ଥାନୀୟ ପ୍ରୋସେସିଂ ସହିତ ସମ୍ବେଦନଶୀଳ PDF ମେଟାଡାଟା ହଟାନ୍ତୁ"
+        "Compress PDF — Shrink PDF size smartly",
+        "Batch Compress — Compress multiple PDFs in sequence",
+        "Merge PDF — Combine multiple PDFs",
+        "Split PDF — Split by page ranges",
+        "Extract Pages — Pick pages into a new PDF",
+        "Organize — Reorder, rotate, duplicate",
+        "Image → PDF — Convert photos to PDF",
+        "PDF → Image — Export pages as JPG or PNG"
       ],
       "privacyNote": "ଆପଣଙ୍କ PDF ଏବଂ ଛବି କେବଳ ଆପଣଙ୍କ Android ଡିଭାଇସରେ ପ୍ରୋସେସ୍ ହୁଏ ଏବଂ କେବେବି କୌଣସି ଡେଭଲପର୍ ସର୍ଭରକୁ ଅପଲୋଡ୍ ହୁଏ ନାହିଁ।"
     },
     "photocompressor": {
-      "name": "ଫଟୋ କମ୍ପ୍ରେସର୍",
-      "tagline": "କୌଣସି ଅପଲୋଡ୍ ବିନା ଅଫଲାଇନରେ ଫଟୋ କମ୍ପ୍ରେସ୍, ରିସାଇଜ୍ ଏବଂ କନଭର୍ଟ କରନ୍ତୁ।",
-      "description": "ଦୃଶ୍ୟ ଗୁଣବତ୍ତା ବଜାୟ ରଖି ଫଟୋ ଫାଇଲ୍ ଆକାର କମ୍ କରନ୍ତୁ, ମାପ ବଦଳାନ୍ତୁ କିମ୍ବା JPEG, PNG ଏବଂ WebP ଫର୍ମାଟ୍ ମଧ୍ୟରେ ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନରେ କନଭର୍ଟ କରନ୍ତୁ।",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "ଗୁଣବତ୍ତା ନିୟନ୍ତ୍ରଣ ସହିତ ଦ୍ରୁତ ସିଙ୍ଗଲ୍ ଏବଂ ବ୍ୟାଚ୍ ଫଟୋ କମ୍ପ୍ରେସନ୍",
-        "କଷ୍ଟମ୍ ମାପ କିମ୍ବା ପ୍ରତିଶତ ଅନୁଯାୟୀ ଫଟୋ ରିସାଇଜ୍ କରନ୍ତୁ",
-        "JPEG, PNG ଏବଂ WebP ମଧ୍ୟରେ ଛବି ଫର୍ମାଟ୍ ବଦଳାନ୍ତୁ",
-        "ପୂର୍ବ ଏବଂ ପରର ଫାଇଲ୍ ଆକାର ପ୍ରିଭ୍ୟୁ",
-        "ଶୂନ୍ୟ କ୍ଲାଉଡ୍ ଅପଲୋଡ୍ ସହିତ 100% ଅଫଲାଇନ୍ ପ୍ରୋସେସିଂ"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "ଚୟନ କରାଯାଇଥିବା ଫଟୋ ଆପଣଙ୍କ ଡିଭାଇସରେ ସ୍ଥାନୀୟ ଭାବେ କମ୍ପ୍ରେସ୍ ଏବଂ ରିସାଇଜ୍ ହୁଏ। ଆପଣ ବିଲୋପ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ମୂଳ ଫଟୋ ଅକ୍ଷୁଣ୍ଣ ରହେ।"
     },
     "videocompressor": {
-      "name": "ଭିଡିଓ କମ୍ପ୍ରେସର୍",
-      "tagline": "ଆପଣଙ୍କ ଭିଡିଓକୁ ବ୍ୟକ୍ତିଗତ ରଖି ସ୍ଥାନୀୟ ଭାବେ ଭିଡିଓ ଫାଇଲ୍ ଆକାର କମ୍ କରନ୍ତୁ।",
-      "description": "ଷ୍ଟୋରେଜ୍ ସ୍ଥାନ ବଞ୍ଚାଇବା କିମ୍ବା ମେସେଜିଂ ଆପରେ ସହଜରେ ସେୟାର କରିବା ପାଇଁ ବଡ଼ ଭିଡିଓକୁ ଶୀଘ୍ର କମ୍ପ୍ରେସ୍ କରନ୍ତୁ। ଦ୍ରୁତ ଅନ୍-ଡିଭାଇସ୍ ଏନକୋଡିଂ ସହିତ ରେଜୋଲ୍ୟୁସନ୍, ବିଟରେଟ୍ ଏବଂ ଗୁଣବତ୍ତା ପ୍ରିସେଟ୍ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ।",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "ପ୍ରିସେଟ୍ ଏବଂ କଷ୍ଟମ୍ ରେଜୋଲ୍ୟୁସନ୍ ଓ ବିଟରେଟ୍ କମ୍ପ୍ରେସନ୍",
         "କମ୍ପ୍ରେସ୍ କରିବା ପୂର୍ବରୁ ଆଉଟପୁଟ୍ ଫାଇଲ୍ ଆକାର ଅନୁମାନ କରନ୍ତୁ",
@@ -162,9 +167,9 @@
       "privacyNote": "ଭିଡିଓ କମ୍ପ୍ରେସନ୍ ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ଆପଣଙ୍କ ଡିଭାଇସରେ ହୁଏ। କୌଣସି ଭିଡିଓ ଫାଇଲ୍ କିମ୍ବା ଥମ୍ବନେଲ୍ ଡେଭଲପର୍ ସର୍ଭରକୁ ଅପଲୋଡ୍ ହୁଏ ନାହିଁ।"
     },
     "video2mp3": {
-      "name": "ଭିଡିଓରୁ MP3",
-      "tagline": "ଆପଣଙ୍କ ଡିଭାଇସରେ ବ୍ୟକ୍ତିଗତ ଭାବେ ଯେକୌଣସି ଭିଡିଓରୁ ସ୍ପଷ୍ଟ MP3 ଅଡିଓ ବାହାର କରନ୍ତୁ।",
-      "description": "ସେକେଣ୍ଡରେ ଭିଡିଓକୁ ଉଚ୍ଚ-ଗୁଣବତ୍ତା MP3 ଅଡିଓ ଫାଇଲରେ ପରିଣତ କରନ୍ତୁ। ବିଟରେଟ୍ ବାଛନ୍ତୁ, ଅଡିଓ ଅଂଶ ଟ୍ରିମ୍ କରନ୍ତୁ ଏବଂ 100% ସ୍ଥାନୀୟ ପ୍ରୋସେସିଂ ସହିତ ସିଧାସଳଖ ଆପଣଙ୍କ ଡିଭାଇସରେ ସେଭ୍ କରନ୍ତୁ।",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "ଦ୍ରୁତ ଭିଡିଓ-ଟୁ-MP3 ଅଡିଓ ବାହାର କରିବା",
         "କଷ୍ଟମାଇଜ୍ ଯୋଗ୍ୟ ଅଡିଓ ବିଟରେଟ୍ ଏବଂ ଗୁଣବତ୍ତା ବିକଳ୍ପ",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "ଅଡିଓ ବାହାର କରିବା ଆପଣଙ୍କ ଡିଭାଇସରେ ସମ୍ପୂର୍ଣ୍ଣ ଅଫଲାଇନରେ ଚାଲେ। ଆପଣଙ୍କ ଭିଡିଓ ଏବଂ ଅଡିଓ ଫାଇଲ୍ କେବେବି ଆପଣଙ୍କ ଫୋନ୍ ଛାଡ଼େ ନାହିଁ।"
     },
-    "screentranslator": {
-      "name": "ସ୍କ୍ରିନ୍ ଅନୁବାଦକ",
-      "tagline": "ଅଫଲାଇନ୍, କ୍ଲାଉଡ୍ ଏବଂ AI ଇଞ୍ଜିନ୍ ସହିତ ରିଅଲ୍-ଟାଇମ୍ ଅନ୍-ସ୍କ୍ରିନ୍ ଟେକ୍ସଟ୍ ଅନୁବାଦ।",
-      "description": "ଫ୍ଲୋଟିଂ ବବଲ୍ ସହିତ ଗେମ୍, କମିକ୍ସ, ଆପ୍ସ ଏବଂ ୱେବ୍ ପୃଷ୍ଠାରେ ସିଧାସଳଖ ଆପଣଙ୍କ ସ୍କ୍ରିନରେ ଟେକ୍ସଟ୍ ଅନୁବାଦ କରନ୍ତୁ। 100% ଅଫଲାଇନ୍ ଅନ୍-ଡିଭାଇସ୍ OCR/ଅନୁବାଦ, କ୍ଲାଉଡ୍ API ଏବଂ AI ଅନୁବାଦ ଇଞ୍ଜିନ୍ ମଧ୍ୟରେ ସହଜରେ ବଦଳାନ୍ତୁ।",
-      "features": [
-        "ତୁରନ୍ତ ରିଅଲ୍-ଟାଇମ୍ ସ୍କ୍ରିନ୍ ଅନୁବାଦ ପାଇଁ ଫ୍ଲୋଟିଂ ଓଭରଲେ",
-        "ନମନୀୟ ଇଞ୍ଜିନ୍ ପସନ୍ଦ: ଅଫଲାଇନ୍ ଅନ୍-ଡିଭାଇସ୍, କ୍ଲାଉଡ୍ API କିମ୍ବା AI",
-        "ଏକାଧିକ ଲିପିରେ ସଠିକ୍ ଅନ୍-ଡିଭାଇସ୍ OCR ଟେକ୍ସଟ୍ ଚିହ୍ନଟ",
-        "ଅଞ୍ଚଳ ଚୟନ ଏବଂ ଫୁଲ୍-ସ୍କ୍ରିନ୍ ଅନୁବାଦ ମୋଡ୍",
-        "ଆପ୍ସ, ଗେମ୍ ଏବଂ ବ୍ରାଉଜରରେ ସହଜରେ କାମ କରେ"
-      ],
-      "privacyNote": "ଆପଣ ସକ୍ରିୟ ଭାବେ ଅନୁବାଦ ଆରମ୍ଭ କଲେ ହିଁ ସ୍କ୍ରିନ୍ କ୍ୟାପଚର୍ ହୁଏ। ଅଫଲାଇନ୍ ମୋଡରେ, OCR ଏବଂ ଅନୁବାଦ 100% ଅନ୍-ଡିଭାଇସରେ ରହେ; ଯଦି ଆପଣ କ୍ଲାଉଡ୍ କିମ୍ବା AI ଇଞ୍ଜିନ୍ ବାଛନ୍ତି, ତେବେ କେବଳ ଚିହ୍ନଟ ହୋଇଥିବା ଟେକ୍ସଟ୍ ଆପଣଙ୍କ ମନୋନୀତ ଅନୁବାଦ ପ୍ରଦାନକାରୀଙ୍କୁ ପଠାଯାଏ।"
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "ଇଂରାଜୀ ହୋମୱାର୍କ ଏବଂ ଟେକ୍ସଟକୁ ଶବ୍ଦ-ହାଇଲାଇଟ୍ ହୋଇଥିବା ରିଡ୍-ଅଲଙ୍ଗ୍ MP4 ଭିଡିଓରେ ପରିଣତ କରନ୍ତୁ।",
-      "description": "ପ୍ରଭାବଶାଳୀ ଭାଷା ଅଭ୍ୟାସ ପାଇଁ ଯେକୌଣସି ଟେକ୍ସଟ୍ କିମ୍ବା ହୋମୱାର୍କରୁ ଶବ୍ଦ-ପ୍ରତି-ଶବ୍ଦ ହାଇଲାଇଟିଂ ଏବଂ ବାକ୍ୟ-ପ୍ରତି-ବାକ୍ୟ ପୁନରାବୃତ୍ତି ସହିତ ଆକର୍ଷଣୀୟ ଇଂରାଜୀ ରିଡ୍-ଅଲଙ୍ଗ୍ ଅଡିଓ ଏବଂ MP4 ଭିଡିଓ ତିଆରି କରନ୍ତୁ।",
-      "features": [
-        "ଇଂରାଜୀ ଅନୁଚ୍ଛେଦ ଏବଂ ହୋମୱାର୍କକୁ ରିଡ୍-ଅଲଙ୍ଗ୍ MP4 ଭିଡିଓରେ ପରିଣତ କରନ୍ତୁ",
-        "ସିଙ୍କ୍ରୋନାଇଜଡ୍ ଶବ୍ଦ-ପ୍ରତି-ଶବ୍ଦ କରାଓକେ-ଶୈଳୀ ହାଇଲାଇଟିଂ",
-        "ସ୍ୟାଡୋଇଂ ଅଭ୍ୟାସ ପାଇଁ ବାକ୍ୟ-ପ୍ରତି-ବାକ୍ୟ ପୁନରାବୃତ୍ତି ମୋଡ୍",
-        "କଷ୍ଟମାଇଜ୍ ଯୋଗ୍ୟ କହିବା ବେଗ, ବିରାମ ଏବଂ ସ୍ପଷ୍ଟ ସବଟାଇଟଲ୍ ଶୈଳୀ",
-        "ସହଜ ସେୟାରିଂ ଏବଂ ଅଫଲାଇନ୍ ଅଧ୍ୟୟନ ପାଇଁ ସ୍ଥାନୀୟ ଭାବେ MP4 ଭିଡିଓ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ"
-      ],
-      "privacyNote": "ଟେକ୍ସଟ୍ ଇନପୁଟ୍ ଏବଂ ତିଆରି ହୋଇଥିବା MP4 ଭିଡିଓ ଆପଣଙ୍କ ଡିଭାଇସରେ ସ୍ଥାନୀୟ ଭାବେ ସଂରକ୍ଷିତ ରହେ। କୌଣସି ହୋମୱାର୍କ ଟେକ୍ସଟ୍ କିମ୍ବା ଏକ୍ସପୋର୍ଟ ହୋଇଥିବା ଭିଡିଓ ଡେଭଲପର୍ ସର୍ଭର୍ ଦ୍ୱାରା ସଂଗ୍ରହ କରାଯାଏ ନାହିଁ।"
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

@@ -47,14 +47,13 @@ website/
 
 Each app automatically gets a permanent, multilingual privacy policy URL:
 
-- **Media Transcoder (FFmpeg)**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=ffmpegconver`
+- **Media Transcoder (Uses FFmpeg)**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=ffmpegconver`
 - **NetDoctor**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=netdoctor`
-- **PDF Compressor**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=pdfcompressor`
-- **Photo Compressor**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=photocompressor`
+- **PDF Compressor & PDF Tools**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=pdfcompressor`
+- **Photo Compressor & Resize**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=photocompressor`
+- **Video to MP3: Audio Extractor**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=video2mp3`
 - **Video Compressor**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=videocompressor`
-- **Video to MP3**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=video2mp3`
-- **Screen Translator**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=screentranslator`
-- **ReadAlong Video**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=readalongvideo`
+- **Hub Geek Client for Mijia (米家中枢助手)**: `https://samprojects.github.io/haiwaidao-apps/privacy.html?app=mijiajikehub`
 
 ## Adding a Future App
 

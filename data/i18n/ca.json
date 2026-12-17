@@ -40,7 +40,8 @@
     "documents": "Documents i PDF",
     "network": "Eines de xarxa",
     "productivity": "Productivitat",
-    "education": "Educació"
+    "education": "Educació",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Torna a totes les aplicacions",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Transcodificador local d'àudio i vídeo tot en un amb CLI personalitzada de FFmpeg.",
-      "description": "Impulsada per ffmpeg-kit-next, aquesta utilitat Android versàtil et permet convertir, comprimir, extreure àudio, ajustar la velocitat, combinar clips i executar ordres FFmpeg personalitzades totalment fora de línia al teu dispositiu.",
+      "name": "Conversor multimèdia FFmpeg",
+      "tagline": "Converteix, comprimeix i uneix vídeos, extreu àudio i utilitza ordres FFmpeg.",
+      "description": "Reuneix les tasques de vídeo i àudio en una eina. Tria un fitxer, ajusta el format, la resolució i la taxa de bits i consulta el progrés i l’historial.\n\n• Conversió de vídeo: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Compressió de vídeo: Reduïu la mida mantenint la qualitat\n• Vídeo a àudio: MP3, AAC, FLAC, WAV\n• Uneix vídeos: Combineu diversos vídeos en un sol fitxer\n• Ajust de velocitat: Canvieu la velocitat de 0,25x a 4,0x\n• Àudio a vídeo: Creeu un vídeo a partir d’àudio i una imatge de portada\n• Substitueix la música de fons: Substituïu o mescleu la pista d’àudio d’un vídeo\n\nFes servir les eines essencials de franc. Pro permanent desbloqueja fluxos de treball avançats i elimina els anuncis. Mira un anunci amb recompensa fins al final per obtenir punts. Acumula 30 punts i bescanvia’ls per 1 hora d’ús del mode de línia d’ordres.\n\nPolítica de privadesa\nAquesta aplicació processa localment al dispositiu els continguts multimèdia que seleccioneu i no els puja als servidors del desenvolupador. L’aplicació inclou Google Mobile Ads; el tractament de les dades publicitàries es regeix per les polítiques de Google i les vostres opcions de consentiment. Consulteu la política de privadesa en línia per obtenir-ne tots els detalls.\n\nAvís de marca comercial i absència d’afiliació\nAquesta aplicació desenvolupada de manera independent no és un producte oficial de l’FFmpeg ni està avalada o patrocinada pels seus mantenidors. FFmpeg és una marca comercial de Fabrice Bellard. Les altres marques comercials pertanyen als seus propietaris respectius.",
       "features": [
-        "Converteix entre MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV i més",
-        "Compressió de vídeo, ajust de velocitat, combinació i mescla de música de fons",
-        "Mode de línia d'ordres FFmpeg personalitzat amb plantilles reutilitzables",
-        "Processament 100% local al dispositiu — els fitxers multimèdia mai surten del telèfon",
-        "Historial de processament i gestió flexible de carpetes de sortida"
+        "Conversió de vídeo: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Compressió de vídeo: Reduïu la mida mantenint la qualitat",
+        "Vídeo a àudio: MP3, AAC, FLAC, WAV",
+        "Uneix vídeos: Combineu diversos vídeos en un sol fitxer",
+        "Ajust de velocitat: Canvieu la velocitat de 0,25x a 4,0x",
+        "Àudio a vídeo: Creeu un vídeo a partir d’àudio i una imatge de portada",
+        "Substitueix la música de fons: Substituïu o mescleu la pista d’àudio d’un vídeo"
       ],
       "privacyNote": "Tota la transcodificació de vídeo, àudio i imatges s'executa localment mitjançant biblioteques dinàmiques FFmpeg. Programari independent; no afiliat al projecte oficial FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Conjunt professional d'eines de diagnòstic i resolució de problemes de xarxa per a Android.",
-      "description": "Diagnostica problemes de Wi-Fi i xarxa mòbil en segons amb autodiagnòstic per capes en un toc, gràfics de Ping continus en temps real, comparació DNS, Traceroute, escaneig de ports TCP, comprovacions HTTP/TLS i descobriment de dispositius LAN.",
+      "tagline": "Diagnòstic amb un sol toc · Eines de xarxa",
+      "description": "Diagnòstic amb un sol toc\nProva automàticament l'enllaç físic, la qualitat de la Wi-Fi, la passarel·la, el DNS, IPv4/IPv6, l'establiment de la connexió TCP i la connectivitat HTTPS.\n\nEines de xarxa\n• Prova de ping · Consulta DNS · Traçat de ruta · Supervisió contínua de la ruta (MTR)\n• Escaneig de ports · HTTPS / TLS · DNS xifrat: DoH / DoT · Detecció de la MTU de la ruta\n• Analitzador de canals Wi-Fi · Detecció de dispositius de la LAN · Prova de velocitat\n\nExamina els punts d'accés propers i l'ús dels canals. Els resultats de l'escaneig depenen dels permisos i dels límits d'escaneig d'Android.\n\nHistorial i registres · Destinacions de diagnòstic predefinides · Protecció de la privadesa",
       "features": [
-        "Autodiagnòstic automàtic de fallades de xarxa per capes en un toc",
-        "Ping continu en temps real amb gràfics interactius de latència",
-        "Comparació de resolució DNS, Traceroute i escàner de ports TCP",
-        "Inspecció de certificats HTTP/TLS i temps de resposta",
-        "Anàlisi de senyal Wi-Fi i escàner de dispositius de xarxa local (LAN)"
+        "Prova de ping · Consulta DNS · Traçat de ruta · Supervisió contínua de la ruta (MTR)",
+        "Escaneig de ports · HTTPS / TLS · DNS xifrat: DoH / DoT · Detecció de la MTU de la ruta",
+        "Analitzador de canals Wi-Fi · Detecció de dispositius de la LAN · Prova de velocitat"
       ],
       "privacyNote": "Les proves de xarxa només les inicies tu i s'executen directament des del teu dispositiu. Els registres de diagnòstic romanen al dispositiu tret que els exportis o comparteixis manualment."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Compressor de PDF privat, 100% local, i editor de PDF complet.",
-      "description": "Comprimeix PDF a una mida objectiu o per lots, combina, divideix, extreu i organitza pàgines, converteix imatge a PDF o PDF a imatge, protegeix, desbloqueja, afegeix marques d'aigua o números de pàgina i elimina metadades — tot fora de línia.",
+      "name": "Compressor PDF i eines PDF",
+      "tagline": "Redueix la mida del PDF mantenint el text nítid",
+      "description": "Compressor PDF i eines PDF\nRedueix la mida del PDF mantenint el text nítid\n\nEls teus fitxers PDF es processen localment al dispositiu i no es pengen mai als nostres servidors.\n\n• Comprimir PDF — Redueix la mida del PDF de forma intel·ligent\n• Compressió per lots — Comprimeix diversos PDF en seqüència\n• Combinar PDF — Uneix diversos fitxers PDF\n• Dividir PDF — Divideix per intervals de pàgines\n• Extreure pàgines — Tria pàgines per a un PDF nou\n• Organitzar — Reordena, gira, duplica\n• Imatge → PDF — Converteix fotos en PDF\n• PDF → Imatge — Exporta pàgines com a JPG o PNG\n• Extreure imatges — Desa les fotos incrustades del PDF\n• Protegir — Xifra el PDF amb contrasenya\n• Desblocar — Elimina una contrasenya coneguda\n• Marca d'aigua — Afegeix un segell de text o imatge\n• Números de pàgina — Numera cada pàgina amb precisió\n• Eliminar metadades — Inspecciona i neteja etiquetes PDF\n\nEls teus documents es queden al dispositiu. Totes les eines de PDF i imatge funcionen sense connexió.",
       "features": [
-        "Compressió intel·ligent de PDF amb mida objectiu i mode per lots",
-        "Combina, divideix, extreu, reordena i elimina pàgines PDF",
-        "Imatge a PDF, PDF a imatge i extracció d'imatges incrustades",
-        "Protecció amb contrasenya, desbloqueig, marques d'aigua i numeració de pàgines",
-        "Elimina metadades sensibles de PDF amb processament 100% local"
+        "Comprimir PDF — Redueix la mida del PDF de forma intel·ligent",
+        "Compressió per lots — Comprimeix diversos PDF en seqüència",
+        "Combinar PDF — Uneix diversos fitxers PDF",
+        "Dividir PDF — Divideix per intervals de pàgines",
+        "Extreure pàgines — Tria pàgines per a un PDF nou",
+        "Organitzar — Reordena, gira, duplica",
+        "Imatge → PDF — Converteix fotos en PDF",
+        "PDF → Imatge — Exporta pàgines com a JPG o PNG"
       ],
       "privacyNote": "Els teus PDF i imatges es processen exclusivament al teu dispositiu Android i mai es pugen a cap servidor de desenvolupador."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Comprimeix, redimensiona i converteix fotos fora de línia sense pujades.",
-      "description": "Redueix la mida dels fitxers de fotos mantenint la qualitat visual, redimensiona o converteix entre JPEG, PNG i WebP completament fora de línia perquè les teves fotos personals no surtin mai del dispositiu.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "Compressió ràpida individual i per lots amb control de qualitat",
-        "Redimensiona fotos per dimensions personalitzades o percentatge",
-        "Converteix formats d'imatge entre JPEG, PNG i WebP",
-        "Previsualització de la mida del fitxer abans i després",
-        "Processament 100% fora de línia sense cap pujada al núvol"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "Les fotos seleccionades es comprimeixen i redimensionen localment al teu dispositiu. Les fotos originals romanen intactes tret que decideixis eliminar-les."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Redueix la mida dels vídeos localment mantenint la teva privadesa.",
-      "description": "Comprimeix ràpidament vídeos grans per estalviar espai d'emmagatzematge o compartir-los fàcilment en aplicacions de missatgeria. Ajusta la resolució, la taxa de bits i els valors predefinits de qualitat amb codificació local ràpida.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Compressió de resolució i taxa de bits predefinida o personalitzada",
         "Estimació de la mida del fitxer de sortida abans de comprimir",
@@ -162,9 +167,9 @@
       "privacyNote": "La compressió de vídeo es realitza íntegrament al teu dispositiu. No es puja cap fitxer de vídeo ni miniatura als servidors del desenvolupador."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Extreu àudio MP3 nítid de qualsevol vídeo de manera privada al teu dispositiu.",
-      "description": "Converteix vídeos en fitxers d'àudio MP3 d'alta qualitat en segons. Tria la taxa de bits, retalla segments d'àudio i desa'ls directament al dispositiu amb processament 100% local.",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "Extracció ràpida d'àudio de vídeo a MP3",
         "Opcions personalitzables de taxa de bits i qualitat d'àudio",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "L'extracció d'àudio funciona completament fora de línia al teu dispositiu. Els teus fitxers de vídeo i àudio no surten mai del telèfon."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Traducció de text en pantalla en temps real amb motors fora de línia, al núvol i d'IA.",
-      "description": "Tradueix text directament a la pantalla en jocs, còmics, aplicacions i pàgines web amb una bombolla flotant. Canvia amb flexibilitat entre OCR/traducció 100% fora de línia al dispositiu, API al núvol i motors de traducció d'IA.",
-      "features": [
-        "Superposició flotant per a traducció de pantalla instantània en temps real",
-        "Elecció flexible de motor: fora de línia al dispositiu, API al núvol o IA",
-        "Reconeixement de text OCR precís al dispositiu en múltiples escriptures",
-        "Modes de traducció d'àrea seleccionada i de pantalla completa",
-        "Funciona sense problemes en aplicacions, jocs i navegadors"
-      ],
-      "privacyNote": "La captura de pantalla només es produeix quan actives la traducció. En mode fora de línia, l'OCR i la traducció romanen 100% al dispositiu; si tries motors al núvol o d'IA, només s'envia el text reconegut al proveïdor de traducció escollit."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Converteix deures i textos en anglès en vídeos MP4 de lectura amb ressaltat de paraules.",
-      "description": "Crea àudios i vídeos MP4 atractius de lectura en anglès a partir de qualsevol text o deure, amb ressaltat paraula per paraula i repetició frase per frase per a una pràctica lingüística efectiva.",
-      "features": [
-        "Converteix textos i deures en anglès en vídeos MP4 de lectura",
-        "Ressaltat sincronitzat paraula per paraula estil karaoke",
-        "Mode de repetició frase per frase per practicar la pronunciació",
-        "Velocitat de parla, pauses i estil de subtítols personalitzables",
-        "Exporta vídeos MP4 localment per compartir fàcilment i estudiar fora de línia"
-      ],
-      "privacyNote": "El text introduït i els vídeos MP4 generats s'emmagatzemen localment al teu dispositiu. Els servidors del desenvolupador no recullen textos de deures ni vídeos exportats."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

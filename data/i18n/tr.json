@@ -40,7 +40,8 @@
     "documents": "Belgeler ve PDF",
     "network": "Ağ Araçları",
     "productivity": "Üretkenlik",
-    "education": "Eğitim"
+    "education": "Eğitim",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Tüm Uygulamalara Dön",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Özel FFmpeg CLI destekli hepsi bir arada yerel ses ve video dönüştürücü.",
-      "description": "ffmpeg-kit-next ile güçlendirilen bu çok yönlü Android aracı; dönüştürme, sıkıştırma, ses çıkarma, hız ayarlama, klipleri birleştirme ve özel FFmpeg komutlarını cihazınızda tamamen çevrimdışı çalıştırmanıza olanak tanır.",
+      "name": "Medya Dönüştürücü FFmpeg",
+      "tagline": "Videoları dönüştürün, sıkıştırın ve birleştirin; ses çıkarın, FFmpeg kullanın.",
+      "description": "Günlük video ve ses işlerinizi tek araçta yapın. Dosyanızı seçin, biçimi, çözünürlüğü ve bit hızını ayarlayın; ilerlemeyi ve geçmişi izleyin.\n\n• Video dönüştürme: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video sıkıştırma: Kaliteyi koruyarak boyutu küçültün\n• Videodan sese: MP3, AAC, FLAC, WAV\n• Videoları birleştirme: Birden çok videoyu tek dosyada birleştirin\n• Hız ayarı: Hızı 0,25x ile 4,0x arasında değiştirin\n• Sesten videoya: Ses ve kapak görselinden video oluşturun\n• Arka plan müziğini değiştirme: Videonun ses parçasını değiştirin veya karıştırın\n\nTemel araçları ücretsiz kullanın. Süresiz Pro, gelişmiş iş akışlarının kilidini açar ve reklamları kaldırır. Ödüllü reklamı tamamını izleyerek puan kazanın. 30 puan biriktirip 1 saatlik komut satırı erişimiyle değiştirin.\n\nGizlilik politikası\nBu uygulama seçtiğiniz medyayı cihazınızda yerel olarak işler ve medya içeriğini geliştiricinin sunucularına yüklemez. Uygulama Google Mobile Ads içerir; reklam verilerinin işlenmesi Google politikalarına ve onay tercihlerinize tabidir. Tüm ayrıntılar için çevrimiçi gizlilik politikasını inceleyin.\n\nTicari marka ve bağlantısızlık bildirimi\nBağımsız olarak geliştirilen bu uygulama resmi bir FFmpeg ürünü değildir ve FFmpeg bakımcıları tarafından desteklenmez veya sponsor olunmaz. FFmpeg, Fabrice Bellard’ın ticari markasıdır. Diğer ticari markalar ilgili sahiplerine aittir.",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ve daha fazlası arasında dönüştürme",
-        "Video sıkıştırma, hız ayarlama, birleştirme ve arka plan müziği miksleme",
-        "Yeniden kullanılabilir şablonlarla yerleşik özel FFmpeg komut satırı modu",
-        "%100 yerel cihaz içi işleme — medya dosyaları telefonunuzdan asla çıkmaz",
-        "İşlem geçmişi ve esnek çıktı klasörü yönetimi"
+        "Video dönüştürme: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video sıkıştırma: Kaliteyi koruyarak boyutu küçültün",
+        "Videodan sese: MP3, AAC, FLAC, WAV",
+        "Videoları birleştirme: Birden çok videoyu tek dosyada birleştirin",
+        "Hız ayarı: Hızı 0,25x ile 4,0x arasında değiştirin",
+        "Sesten videoya: Ses ve kapak görselinden video oluşturun",
+        "Arka plan müziğini değiştirme: Videonun ses parçasını değiştirin veya karıştırın"
       ],
       "privacyNote": "Tüm video, ses ve görüntü dönüştürme işlemleri FFmpeg dinamik kitaplıkları aracılığıyla yerel olarak çalışır. Bağımsız yazılımdır; resmi FFmpeg projesiyle bağlantılı değildir."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Profesyonel Android ağ tanılama ve sorun giderme araç takımı.",
-      "description": "Tek dokunuşla katmanlı otomatik tanılama, gerçek zamanlı kesintisiz Ping grafikleri, DNS sorgu karşılaştırması, Traceroute, TCP bağlantı noktası taraması, HTTP/TLS kontrolleri ve LAN cihaz keşfi ile Wi-Fi ve mobil ağ sorunlarını saniyeler içinde teşhis edin.",
+      "tagline": "Tek dokunuşla ağ tanılaması · Ağ araçları",
+      "description": "Tek dokunuşla ağ tanılaması\nFiziksel bağlantıyı, Wi-Fi kalitesini, ağ geçidini, DNS'yi, IPv4/IPv6 bağlantısını, TCP el sıkışmasını ve HTTPS erişimini otomatik olarak test eder.\n\nAğ araçları\n• Ping testi · DNS sorgusu · Traceroute · Sürekli rota izleme (MTR)\n• Port taraması · HTTPS / TLS · Şifreli DNS: DoH / DoT · Yol MTU keşfi\n• Wi-Fi kanal analiz aracı · Yerel ağ taraması · Hız testi\n\nYakındaki erişim noktalarını ve kanal kullanımını inceleyin. Tarama sonuçları izinlere ve Android'in tarama sınırlarına bağlıdır.\n\nGeçmiş ve kayıtlar · Tanılama hedefi şablonları · Gizlilik için verileri maskele",
       "features": [
-        "Tek dokunuşla katmanlı otomatik ağ arıza tanılaması",
-        "Etkileşimli gecikme grafikleriyle gerçek zamanlı kesintisiz Ping",
-        "DNS çözümleme karşılaştırması, Traceroute ve TCP bağlantı noktası tarayıcısı",
-        "HTTP/TLS sertifika denetimi ve yanıt süresi ölçümü",
-        "Wi-Fi sinyal analizi ve yerel alan ağı (LAN) cihaz tarayıcısı"
+        "Ping testi · DNS sorgusu · Traceroute · Sürekli rota izleme (MTR)",
+        "Port taraması · HTTPS / TLS · Şifreli DNS: DoH / DoT · Yol MTU keşfi",
+        "Wi-Fi kanal analiz aracı · Yerel ağ taraması · Hız testi"
       ],
       "privacyNote": "Ağ testleri yalnızca sizin tarafınızdan başlatılır ve doğrudan cihazınızdan çalışır. Tanılama günlükleri, siz manuel olarak dışa aktarmadıkça veya paylaşmadıkça cihazınızda kalır."
     },
     "pdfcompressor": {
-      "name": "PDF Sıkıştırıcı ve Araç Takımı",
-      "tagline": "Gizli, %100 cihaz üzerinde çalışan PDF sıkıştırıcı ve eksiksiz PDF düzenleyici.",
-      "description": "PDF'leri hedef dosya boyutuna göre veya toplu olarak sıkıştırın, sayfaları birleştirin, bölün, çıkarın ve düzenleyin, Görüntüyü PDF'ye veya PDF'yi Görüntüye dönüştürün, şifreleyin, kilidi açın, filigran veya sayfa numarası ekleyin ve meta verileri temizleyin — hepsi çevrimdışı.",
+      "name": "PDF Sıkıştırıcı & PDF Araçları",
+      "tagline": "Metin netliğini koruyarak PDF dosya boyutunu küçültün",
+      "description": "PDF Sıkıştırıcı & PDF Araçları\nMetin netliğini koruyarak PDF dosya boyutunu küçültün\n\nPDF dosyalarınız yalnızca cihazınızda yerel olarak işlenir ve asla sunucularımıza yüklenmez.\n\n• PDF Sıkıştır — PDF boyutunu akıllıca küçültün\n• Toplu Sıkıştırma — Birden çok PDF'yi sırayla sıkıştırın\n• PDF Birleştir — Birden fazla PDF'yi tek dosyada toplayın\n• PDF Böl — Sayfa aralıklarına göre ayırın\n• Sayfa Çıkar — Seçili sayfalardan yeni PDF oluşturun\n• Düzenle — Sırala, döndür, çoğalt, sil\n• Görsel → PDF — Fotoğrafları PDF'ye dönüştürün\n• PDF → Görsel — Sayfaları JPG veya PNG olarak dışa aktarın\n• Görsel Çıkar — PDF'deki gömülü fotoğrafları kaydedin\n• Koru — PDF'yi parola ile şifreleyin\n• Kilidi Aç — Bilinen parolayı kaldırın\n• Filigran — Metin veya görsel damga ekleyin\n• Sayfa Numarası — Her sayfayı düzenli numaralandırın\n• Üst Veriyi Sil — PDF etiketlerini inceleyin ve temizleyin\n\nBelgeleriniz cihazınızda kalır. Tüm PDF ve görsel araçları çevrimdışı çalışır.",
       "features": [
-        "Hedef dosya boyutu ve toplu mod ile akıllı PDF sıkıştırma",
-        "PDF sayfalarını birleştirme, bölme, çıkarma, yeniden sıralama ve silme",
-        "Görüntüden PDF'ye, PDF'den Görüntüye dönüştürme ve gömülü görüntü çıkarma",
-        "Parola koruması, kilit açma, filigran ve sayfa numarası ekleme",
-        "%100 yerel işleme ile hassas PDF meta verilerini kaldırma"
+        "PDF Sıkıştır — PDF boyutunu akıllıca küçültün",
+        "Toplu Sıkıştırma — Birden çok PDF'yi sırayla sıkıştırın",
+        "PDF Birleştir — Birden fazla PDF'yi tek dosyada toplayın",
+        "PDF Böl — Sayfa aralıklarına göre ayırın",
+        "Sayfa Çıkar — Seçili sayfalardan yeni PDF oluşturun",
+        "Düzenle — Sırala, döndür, çoğalt, sil",
+        "Görsel → PDF — Fotoğrafları PDF'ye dönüştürün",
+        "PDF → Görsel — Sayfaları JPG veya PNG olarak dışa aktarın"
       ],
       "privacyNote": "PDF'leriniz ve görüntüleriniz yalnızca Android cihazınızda işlenir ve hiçbir zaman herhangi bir geliştirici sunucusuna yüklenmez."
     },
     "photocompressor": {
-      "name": "Fotoğraf Sıkıştırıcı",
-      "tagline": "Hiçbir yükleme yapmadan fotoğrafları çevrimdışı sıkıştırın, yeniden boyutlandırın ve dönüştürün.",
-      "description": "Görsel kaliteyi koruyarak fotoğraf dosya boyutlarını küçültün, boyutları değiştirin veya JPEG, PNG ve WebP formatları arasında tamamen çevrimdışı dönüştürme yapın; böylece kişisel fotoğraflarınız cihazınızdan asla çıkmasın.",
+      "name": "Fotoğraf Sıkıştır ve Küçült",
+      "tagline": "Fotoğrafları sıkıştırın, boyutlandırın ve dönüştürerek yer kazanın.",
+      "description": "Fotoğraf Sıkıştır ve Küçült ile fotoğraflarınızı daha kolay kaydedin ve paylaşın.\n\n• Sıkıştırma kalitesini ayarlayın.\n• KB veya MB cinsinden hedef dosya boyutu seçin.\n• Ölçülere veya yüzdeye göre yeniden boyutlandırın.\n• Seçili birden çok fotoğrafı işleyin.\n• JPEG, PNG, WebP ve kullanılabilir diğer biçimlere dönüştürün.\n• Sonuçları önizleyin ve sıkıştırma geçmişini görüntüleyin.\n\nFotoğraflar cihazınızda işlenir. Sabit görüntüler içindir; gelişmiş biçim desteği Android sürümüne ve cihaza bağlıdır. Hedef boyut çözünürlüğü düşürebilir. Sonuçlar görüntüye ve ayarlara göre değişir.\n\nReklam, kullanım analizi ve çökme raporlaması içerir. Hesap gerekmez.\n\nİletişim: anheiyouxia@gmail.com",
       "features": [
-        "Kalite kontrolüyle hızlı tekli ve toplu fotoğraf sıkıştırma",
-        "Fotoğrafları özel boyutlara veya yüzdeye göre yeniden boyutlandırma",
-        "Görüntü formatlarını JPEG, PNG ve WebP arasında dönüştürme",
-        "Öncesi ve sonrası dosya boyutu önizlemesi",
-        "Sıfır bulut yüklemesiyle %100 çevrimdışı işleme"
+        "Sıkıştırma kalitesini ayarlayın.",
+        "KB veya MB cinsinden hedef dosya boyutu seçin.",
+        "Ölçülere veya yüzdeye göre yeniden boyutlandırın.",
+        "Seçili birden çok fotoğrafı işleyin.",
+        "JPEG, PNG, WebP ve kullanılabilir diğer biçimlere dönüştürün.",
+        "Sonuçları önizleyin ve sıkıştırma geçmişini görüntüleyin."
       ],
       "privacyNote": "Seçilen fotoğraflar cihazınızda yerel olarak sıkıştırılır ve yeniden boyutlandırılır. Siz silmeyi seçmedikçe orijinal fotoğraflara dokunulmaz."
     },
     "videocompressor": {
       "name": "Video Sıkıştırıcı",
-      "tagline": "Videolarınızı gizli tutarken video dosya boyutlarını yerel olarak küçültün.",
-      "description": "Depolama alanından tasarruf etmek veya mesajlaşma uygulamalarında kolayca paylaşmak için büyük videoları hızla sıkıştırın. Hızlı cihaz içi kodlama ile çözünürlük, bit hızı ve kalite ön ayarlarını düzenleyin.",
+      "tagline": "Videoları cihazında sıkıştır, boyut ve çözünürlüğü ayarla, kolayca paylaş.",
+      "description": "Video Sıkıştırıcı, video dosyalarının boyutunu doğrudan Android cihazında küçültmene yardımcı olur. Analiz ve dönüştürme cihaz üzerinde yapılır; seçtiğin videolar geliştiricinin sunucusuna yüklenmez. Hızlı modda Yüksek kalite, Dengeli veya Küçük boyut seçeneklerinden birini ve Orijinal, 1080P, 720P ya da 480P çözünürlüğünü seç. Hedef dosya boyutu belirleyerek tahmini çıktı boyutunu, beklenen küçülmeyi ve kalite önerilerini gör. WhatsApp, Discord, Gmail veya Outlook, Instagram, TikTok, X ve WeChat için platform ön ayarlarını kullan. Videonun başını veya sonunu kırp, oynatma hızını değiştir ya da AAC sesini M4A dosyası olarak çıkar. Orijinal sesi koruyabilir, AAC olarak yeniden kodlayabilir veya kaldırabilirsin. Toplu sıkıştırma ile birden fazla video seçip aynı ön ayarı uygulayabilirsin. Gelişmiş ayarlar kare hızını, video ve ses bit hızını, cihaz destekliyorsa H.264 veya H.265/HEVC kodlamasını seçmene izin verir. Görevler arka planda devam edebilir; ilerleme, iptal, güvenli temizlik, oynatma, paylaşma ve yerel geçmiş sunulur. Ücretsiz sürüm temel sıkıştırma özelliklerini içerir ve reklam gösterebilir. Video Compressor Pro abonelik gerektirmeyen tek seferlik bir satın almadır; reklamları kaldırır ve gelişmiş kontrolleri açar. Video işleme için internet bağlantısı gerekmez. Reklamlar, analizler, kilitlenme raporları ve Google Play faturalandırması hakkında ayrıntılar için gizlilik politikasına bak.",
       "features": [
         "Ön ayarlı ve özel çözünürlük ve bit hızı sıkıştırması",
         "Sıkıştırmadan önce çıktı dosya boyutunu tahmin etme",
@@ -162,9 +167,9 @@
       "privacyNote": "Video sıkıştırma işlemi tamamen cihazınızda gerçekleştirilir. Hiçbir video dosyası veya küçük resim geliştirici sunucularına yüklenmez."
     },
     "video2mp3": {
-      "name": "Videodan MP3'e",
-      "tagline": "Cihazınızda gizli bir şekilde herhangi bir videodan net MP3 sesi çıkarın.",
-      "description": "Videoları saniyeler içinde yüksek kaliteli MP3 ses dosyalarına dönüştürün. %100 yerel işleme ile bit hızını seçin, ses bölümlerini kırpın ve doğrudan cihazınıza kaydedin.",
+      "name": "Videodan MP3'e: Ses Çıkarıcı",
+      "tagline": "Videolardan ses çıkarın, ayarlayın ve istediğiniz biçimde kaydedin.",
+      "description": "Cihazınızdaki videolardan ses çıkarın ve uygun bir biçimde kaydedin. Orijinal ses parçasını seçebilir veya dönüştürme ayarlarını belirleyebilirsiniz. Ardından dosyayı kaydedin ya da paylaşın. Dönüştürme cihazınızda yapılır; videoyu dönüştürmek için yüklemeniz gerekmez.\n\nBİÇİMİ SEÇİN\nSesi MP3, M4A, WAV, FLAC, OGG, OPUS veya MKA olarak dışa aktarın. Orijinal parçayı korumak için kopyalama modunu seçin; ses yeniden kodlanmadan aktarılır. Çıktı dosyasının biçimi kaynak ses codec'ine bağlıdır.\n\nAYARLARI DÜZENLEYİN\nYeniden kodlama modunda 32, 48, 64 veya 96 kb/sn dahil bit hızını, örnekleme hızını ve mono ya da stereo sesi seçin. Böylece dosya ayarlarını boyutuna ve kullanım amacına göre belirleyebilirsiniz.\n\nKESİTİ VE SESİ DÜZENLEYİN\nVideoda istediğiniz bölümün başlangıç ve bitişini belirleyin. Kırpma, orijinal ses parçası kopyalanırken de kullanılabilir. Ses düzeyini değiştirmek ve yumuşak giriş veya çıkış efektleri eklemek için yeniden kodlama gerekir.\n\nKAYDEDİN VE PAYLAŞIN\nHazır dosyayı cihazınıza kaydedin veya başka bir uygulamayla paylaşın. Dönüştürme geçmişini uygulamada görüntüleyebilirsiniz. Arayüz birden fazla dilde kullanılabilir.\n\nNASIL BAŞLANIR\nBir video seçip istediğiniz ayarları belirleyin, ardından sesi dışa aktarın. Hazır dosyayı cihazınıza kaydedebilir veya başka bir uygulamayla paylaşabilirsiniz.",
       "features": [
         "Hızlı videodan MP3'e ses çıkarma",
         "Özelleştirilebilir ses bit hızı ve kalite seçenekleri",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Ses çıkarma işlemi cihazınızda tamamen çevrimdışı çalışır. Video ve ses dosyalarınız telefonunuzdan asla çıkmaz."
     },
-    "screentranslator": {
-      "name": "Ekran Çevirmeni",
-      "tagline": "Çevrimdışı, Bulut ve Yapay Zeka motorlarıyla gerçek zamanlı ekran içi metin çevirisi.",
-      "description": "Kayan bir baloncuk kullanarak oyunlardaki, çizgi romanlardaki, uygulamalardaki ve web sayfalarındaki metinleri doğrudan ekranınızda çevirin. %100 çevrimdışı cihaz içi OCR/çeviri, Bulut API'leri ve Yapay Zeka çeviri motorları arasında esnek geçiş yapın.",
-      "features": [
-        "Anında gerçek zamanlı ekran çevirisi için kayan katman",
-        "Esnek motor seçimi: Çevrimdışı cihaz içi, Bulut API veya Yapay Zeka",
-        "Birden fazla yazı sisteminde doğru cihaz içi OCR metin tanıma",
-        "Alan seçimi ve tam ekran çeviri modları",
-        "Uygulamalar, oyunlar ve tarayıcılarda sorunsuz çalışır"
-      ],
-      "privacyNote": "Ekran yakalama yalnızca siz çeviriyi aktif olarak tetiklediğinizde gerçekleşir. Çevrimdışı modda OCR ve çeviri %100 cihaz üzerinde kalır; Bulut veya Yapay Zeka motorlarını seçerseniz yalnızca tanınan metin seçtiğiniz çeviri sağlayıcısına gönderilir."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "İngilizce ödevleri ve metinleri kelime vurgulu birlikte okuma MP4 videolarına dönüştürün.",
-      "description": "Etkili dil pratiği için kelime kelime vurgulama ve cümle cümle tekrar özellikleriyle herhangi bir metin veya ödevden ilgi çekici İngilizce birlikte okuma sesleri ve MP4 videoları oluşturun.",
-      "features": [
-        "İngilizce metinleri ve ödevleri birlikte okuma MP4 videolarına dönüştürün",
-        "Senkronize kelime kelime karaoke tarzı vurgulama",
-        "Gölgeleme (shadowing) pratiği için cümle cümle tekrar modu",
-        "Özelleştirilebilir konuşma hızı, duraklamalar ve net altyazı stili",
-        "Kolay paylaşım ve çevrimdışı çalışma için MP4 videolarını yerel olarak dışa aktarın"
-      ],
-      "privacyNote": "Metin girişi ve oluşturulan MP4 videoları cihazınızda yerel olarak saklanır. Hiçbir ödev metni veya dışa aktarılan video geliştirici sunucuları tarafından toplanmaz."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

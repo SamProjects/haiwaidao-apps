@@ -40,7 +40,8 @@
     "documents": "문서 및 PDF",
     "network": "네트워크 도구",
     "productivity": "생산성",
-    "education": "교육"
+    "education": "교육",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← 전체 앱으로 돌아가기",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "미디어 변환기 (FFmpeg)",
-      "tagline": "커스텀 FFmpeg CLI를 지원하는 올인원 로컬 오디오 및 동영상 변환기.",
-      "description": "ffmpeg-kit-next 기반으로 구동되는 다재다능한 Android 유틸리티로, 기기에서 완전히 오프라인 상태로 변환, 압축, 오디오 추출, 속도 조절, 클립 병합 및 커스텀 FFmpeg 명령 실행을 수행할 수 있습니다.",
+      "name": "동영상·오디오 변환 도구 FFmpeg",
+      "tagline": "기기에서 동영상 변환·압축·병합과 오디오 추출을 하고 FFmpeg 명령을 사용하세요.",
+      "description": "일상적인 동영상과 오디오 작업을 한 도구에서 처리하세요. 파일을 선택하고 출력 형식, 해상도, 비트 전송률을 설정한 뒤 진행 상황과 기록을 확인할 수 있습니다.\n\n• 동영상 변환: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• 동영상 압축: 품질을 유지하면서 크기 축소\n• 동영상에서 오디오로: MP3, AAC, FLAC, WAV\n• 동영상 병합: 여러 동영상을 하나의 파일로 결합\n• 속도 조절: 속도를 0.25x에서 4.0x까지 변경\n• 오디오에서 동영상으로: 오디오와 표지 이미지로 동영상 만들기\n• 배경 음악 교체: 동영상 오디오 트랙 교체 또는 믹싱\n\n필수 도구는 무료로 사용할 수 있습니다. Pro 영구 이용권을 구매하면 고급 작업 흐름이 잠금 해제되고 광고가 제거됩니다. 보상형 광고를 끝까지 시청하면 포인트를 받을 수 있으며, 30포인트를 모으면 명령줄 모드를 1시간 이용할 수 있습니다.\n\n개인정보처리방침\n이 앱은 사용자가 선택한 미디어를 기기에서 로컬로 처리하며, 미디어 콘텐츠를 개발자 서버에 업로드하지 않습니다. 앱에는 Google Mobile Ads가 포함되어 있으며, 광고 데이터 처리는 Google 정책과 사용자의 동의 선택에 따릅니다. 자세한 내용은 온라인 개인정보처리방침을 확인하세요.\n\n상표 및 비제휴 고지\n독립적으로 개발된 이 앱은 공식 FFmpeg 제품이 아니며 유지관리자의 보증이나 후원을 받지 않습니다. FFmpeg는 Fabrice Bellard의 상표입니다. 기타 상표는 해당 소유자에게 귀속됩니다.",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV 등 다양한 포맷 간 변환",
-        "동영상 압축, 속도 조절, 병합 및 배경음악 믹싱",
-        "재사용 가능한 템플릿이 포함된 내장 커스텀 FFmpeg 명령줄 모드",
-        "100% 기기 내 로컬 처리 — 미디어 파일이 휴대폰 외부로 전송되지 않음",
-        "처리 기록 및 유연한 출력 폴더 관리"
+        "동영상 변환: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "동영상 압축: 품질을 유지하면서 크기 축소",
+        "동영상에서 오디오로: MP3, AAC, FLAC, WAV",
+        "동영상 병합: 여러 동영상을 하나의 파일로 결합",
+        "속도 조절: 속도를 0.25x에서 4.0x까지 변경",
+        "오디오에서 동영상으로: 오디오와 표지 이미지로 동영상 만들기",
+        "배경 음악 교체: 동영상 오디오 트랙 교체 또는 믹싱"
       ],
       "privacyNote": "모든 동영상, 오디오 및 이미지 변환은 FFmpeg 동적 라이브러리를 통해 로컬에서 실행됩니다. 독립 소프트웨어이며 공식 FFmpeg 프로젝트와 제휴되어 있지 않습니다."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "전문적인 Android 네트워크 진단 및 문제 해결 툴킷.",
-      "description": "원탭 계층별 자동 진단, 실시간 연속 Ping 차트, DNS 조회 비교, Traceroute, TCP 포트 스캔, HTTP/TLS 검사 및 LAN 기기 검색으로 Wi-Fi 및 모바일 네트워크 문제를 몇 초 만에 진단하세요.",
+      "tagline": "원클릭 진단 · 네트워크 도구 모음",
+      "description": "원클릭 진단\n물리 링크, Wi‑Fi 품질, 게이트웨이, DNS, IPv4/IPv6, TCP 핸드셰이크 및 HTTPS 연결을 자동으로 점검합니다.\n\n네트워크 도구 모음\n• Ping 테스트 · DNS 조회 · 경로 추적 · 연속 경로 모니터링(MTR)\n• 포트 스캔 · HTTPS/TLS · 암호화된 DNS: DoH / DoT · 경로 MTU 검색\n• Wi‑Fi 채널 분석기 · LAN 검색 · 속도 테스트\n\n주변 액세스 포인트와 채널 사용량을 확인합니다. 스캔 결과는 권한과 Android 스캔 제한에 따라 달라집니다.\n\n기록 및 로그 · 진단 대상 프리셋 · 개인정보 마스킹",
       "features": [
-        "원탭 계층별 자동 네트워크 장애 진단",
-        "대화형 지연 시간 차트가 포함된 실시간 연속 Ping",
-        "DNS 해석 비교, Traceroute 및 TCP 포트 스캐너",
-        "HTTP/TLS 인증서 검사 및 응답 시간 측정",
-        "Wi-Fi 신호 분석 및 로컬 네트워크(LAN) 기기 스캐너"
+        "Ping 테스트 · DNS 조회 · 경로 추적 · 연속 경로 모니터링(MTR)",
+        "포트 스캔 · HTTPS/TLS · 암호화된 DNS: DoH / DoT · 경로 MTU 검색",
+        "Wi‑Fi 채널 분석기 · LAN 검색 · 속도 테스트"
       ],
       "privacyNote": "네트워크 테스트는 사용자가 직접 시작할 때만 기기에서 바로 실행됩니다. 진단 로그는 사용자가 수동으로 내보내거나 공유하지 않는 한 기기에만 저장됩니다."
     },
     "pdfcompressor": {
-      "name": "PDF 압축기 및 툴킷",
-      "tagline": "100% 온디바이스로 안전하게 처리하는 PDF 압축기 및 올인원 PDF 편집기.",
-      "description": "목표 파일 크기에 맞춘 PDF 압축 및 일괄 압축, 병합, 분할, 페이지 추출 및 정리, 이미지→PDF 및 PDF→이미지 변환, 암호 보호, 잠금 해제, 워터마크 및 페이지 번호 추가, 메타데이터 제거까지 모두 오프라인으로 처리하세요.",
+      "name": "PDF 압축기 및 PDF 도구",
+      "tagline": "텍스트 선명도를 유지하면서 PDF 용량을 스마트하게 줄이세요",
+      "description": "PDF 압축기 및 PDF 도구\n텍스트 선명도를 유지하면서 PDF 용량을 스마트하게 줄이세요\n\nPDF 파일은 기기 내부에서만 처리되며 외부 서버로 절대 업로드되지 않습니다.\n\n• PDF 압축 — PDF 용량을 스마트하게 축소\n• 일괄 압축 — 여러 PDF를 순차적으로 압축\n• PDF 병합 — 여러 PDF를 하나로 합치기\n• PDF 분할 — 페이지 범위별로 분할\n• 페이지 추출 — 원하는 페이지로 새 PDF 만들기\n• 페이지 정리 — 순서 변경, 회전, 복제, 삭제\n• 이미지 → PDF — 사진을 PDF로 변환\n• PDF → 이미지 — 페이지를 JPG 또는 PNG로 내보내기\n• 이미지 추출 — PDF 내 포함된 원본 이미지 저장\n• PDF 암호화 — 비밀번호로 PDF 보호\n• 암호 해제 — 알고 있는 비밀번호 보호 제거\n• 워터마크 — 텍스트 또는 이미지 워터마크 추가\n• 페이지 번호 — 모든 페이지에 깔끔하게 번호 삽입\n• 메타데이터 삭제 — 표준 PDF 속성 확인 및 제거\n\n문서는 기기에만 안전하게 보관됩니다. 모든 PDF 및 이미지 도구는 오프라인으로 작동합니다.",
       "features": [
-        "목표 파일 크기 지정 및 일괄 모드를 지원하는 스마트 PDF 압축",
-        "PDF 페이지 병합, 분할, 추출, 순서 변경 및 삭제",
-        "이미지→PDF, PDF→이미지 및 내장 이미지 추출",
-        "암호 보호, 잠금 해제, 워터마크 및 페이지 번호 추가",
-        "100% 로컬 처리로 민감한 PDF 메타데이터 제거"
+        "PDF 압축 — PDF 용량을 스마트하게 축소",
+        "일괄 압축 — 여러 PDF를 순차적으로 압축",
+        "PDF 병합 — 여러 PDF를 하나로 합치기",
+        "PDF 분할 — 페이지 범위별로 분할",
+        "페이지 추출 — 원하는 페이지로 새 PDF 만들기",
+        "페이지 정리 — 순서 변경, 회전, 복제, 삭제",
+        "이미지 → PDF — 사진을 PDF로 변환",
+        "PDF → 이미지 — 페이지를 JPG 또는 PNG로 내보내기"
       ],
       "privacyNote": "PDF 및 이미지는 사용자의 Android 기기에서만 처리되며 어떤 개발자 서버에도 업로드되지 않습니다."
     },
     "photocompressor": {
-      "name": "사진 압축기",
-      "tagline": "업로드 없이 오프라인으로 사진을 압축, 크기 조정 및 형식 변환.",
-      "description": "화질을 유지하면서 사진 파일 크기를 줄이고 해상도를 조정하거나 JPEG, PNG, WebP 형식 간에 완전히 오프라인으로 변환하여 개인 사진이 기기 밖으로 나가지 않도록 보호합니다.",
+      "name": "사진 압축 및 크기 조절",
+      "tagline": "사진을 압축하고 크기와 형식을 바꿔 저장 공간을 절약하세요.",
+      "description": "사진 압축 및 크기 조절로 사진을 더 편하게 저장하고 공유하세요.\n\n• 압축 품질을 조절하세요.\n• KB 또는 MB 단위로 목표 파일 크기를 설정하세요.\n• 치수 또는 비율로 크기를 변경하세요.\n• 선택한 여러 사진을 한 번에 처리하세요.\n• JPEG, PNG, WebP 등 사용 가능한 형식으로 변환하세요.\n• 결과 미리보기와 압축 기록을 확인하세요.\n\n사진은 기기에서 처리됩니다. 정지 이미지용이며, 고급 형식 지원은 Android 버전과 기기에 따라 다릅니다. 목표 크기에 맞추면 해상도가 낮아질 수 있습니다. 결과는 이미지와 설정에 따라 달라집니다.\n\n광고, 사용 분석 및 오류 보고 기능이 포함됩니다. 계정은 필요하지 않습니다.\n\n문의: anheiyouxia@gmail.com",
       "features": [
-        "화질 제어가 가능한 빠른 단일 및 일괄 사진 압축",
-        "사용자 지정 크기 또는 비율로 사진 크기 조정",
-        "JPEG, PNG, WebP 간 이미지 형식 변환",
-        "압축 전후 파일 크기 미리보기",
-        "클라우드 업로드 없는 100% 오프라인 처리"
+        "압축 품질을 조절하세요.",
+        "KB 또는 MB 단위로 목표 파일 크기를 설정하세요.",
+        "치수 또는 비율로 크기를 변경하세요.",
+        "선택한 여러 사진을 한 번에 처리하세요.",
+        "JPEG, PNG, WebP 등 사용 가능한 형식으로 변환하세요.",
+        "결과 미리보기와 압축 기록을 확인하세요."
       ],
       "privacyNote": "선택한 사진은 기기에서 로컬로 압축 및 크기 조정됩니다. 사용자가 직접 삭제하지 않는 한 원본 사진은 그대로 유지됩니다."
     },
     "videocompressor": {
-      "name": "동영상 압축기",
-      "tagline": "동영상 프라이버시를 지키면서 기기에서 바로 파일 크기를 축소.",
-      "description": "대용량 동영상을 빠르게 압축해 저장 공간을 절약하거나 메신저 앱으로 간편하게 공유하세요. 빠른 온디바이스 인코딩으로 해상도, 비트레이트 및 화질 프리셋을 조절할 수 있습니다.",
+      "name": "Video Compressor",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "프리셋 및 사용자 지정 해상도·비트레이트 압축",
         "압축 전 예상 출력 파일 크기 확인",
@@ -162,43 +167,23 @@
       "privacyNote": "동영상 압축은 전적으로 사용자의 기기에서 수행됩니다. 동영상 파일이나 썸네일은 개발자 서버로 업로드되지 않습니다."
     },
     "video2mp3": {
-      "name": "동영상 MP3 변환기",
-      "tagline": "기기에서 안전하게 모든 동영상의 선명한 MP3 오디오를 추출.",
-      "description": "동영상을 몇 초 만에 고음질 MP3 오디오 파일로 변환하세요. 비트레이트를 선택하고 오디오 구간을 자른 뒤 100% 로컬 처리로 기기에 바로 저장할 수 있습니다.",
+      "name": "동영상 MP3 변환 · 오디오 추출",
+      "tagline": "동영상 오디오를 자르고 MP3 등으로 저장해 공유하세요.",
+      "description": "기기에 저장된 동영상에서 음악이나 대화 등 오디오를 추출해 별도 파일로 저장하세요. MP3, M4A, WAV, FLAC, OGG, OPUS, MKA로 변환할 수 있습니다. 변환은 기기에서 처리되므로 동영상을 업로드할 필요가 없습니다.\n\n• 원본 오디오: 지원되는 경우 오디오 트랙을 재인코딩 없이 복사해 트랙 데이터를 유지합니다. 출력 파일 형식은 원본 오디오 인코딩에 맞춰 선택됩니다.\n• 변환 설정: 재인코딩할 때 비트레이트를 선택하세요(예: 32, 48, 64, 96 kbps). 샘플레이트와 모노 또는 스테레오도 설정할 수 있습니다.\n• 필요한 구간만 잘라낼 수 있습니다. 볼륨 조절과 페이드 인·아웃 효과는 재인코딩할 때 적용됩니다.\n• 변환 결과를 기기에 저장하거나 공유하고, 변환 기록을 확인할 수 있습니다.\n\n동영상을 선택하고 설정한 뒤 오디오를 내보내 저장하거나 공유하면 됩니다. 앱 인터페이스는 여러 언어를 지원합니다.",
       "features": [
-        "빠른 동영상→MP3 오디오 추출",
-        "사용자 지정 오디오 비트레이트 및 음질 옵션",
-        "MP4, MKV, AVI, MOV 등 다양한 동영상 컨테이너 지원",
-        "즉시 저장을 지원하는 깔끔하고 가벼운 인터페이스",
-        "100% 로컬 처리 — 변환 시 인터넷 연결 불필요"
+        "원본 오디오: 지원되는 경우 오디오 트랙을 재인코딩 없이 복사해 트랙 데이터를 유지합니다. 출력 파일 형식은 원본 오디오 인코딩에 맞춰 선택됩니다.",
+        "변환 설정: 재인코딩할 때 비트레이트를 선택하세요(예: 32, 48, 64, 96 kbps). 샘플레이트와 모노 또는 스테레오도 설정할 수 있습니다.",
+        "필요한 구간만 잘라낼 수 있습니다. 볼륨 조절과 페이드 인·아웃 효과는 재인코딩할 때 적용됩니다.",
+        "변환 결과를 기기에 저장하거나 공유하고, 변환 기록을 확인할 수 있습니다."
       ],
       "privacyNote": "오디오 추출은 기기에서 완전히 오프라인으로 실행됩니다. 동영상 및 오디오 파일은 휴대폰 외부로 전송되지 않습니다."
     },
-    "screentranslator": {
-      "name": "화면 번역기",
-      "tagline": "오프라인, 클라우드 및 AI 엔진을 지원하는 실시간 화면 텍스트 번역.",
-      "description": "플로팅 버블로 게임, 만화, 앱 및 웹 페이지의 텍스트를 화면에서 바로 번역하세요. 100% 오프라인 온디바이스 OCR/번역, 클라우드 API 및 AI 번역 엔진을 유연하게 전환할 수 있습니다.",
-      "features": [
-        "즉각적인 실시간 화면 번역을 위한 플로팅 오버레이",
-        "유연한 엔진 선택: 오프라인 온디바이스, 클라우드 API 또는 AI",
-        "다양한 문자를 지원하는 정확한 온디바이스 OCR 텍스트 인식",
-        "영역 선택 및 전체 화면 번역 모드",
-        "앱, 게임 및 브라우저 전반에서 매끄럽게 작동"
-      ],
-      "privacyNote": "화면 캡처는 사용자가 번역을 직접 실행할 때만 이루어집니다. 오프라인 모드에서는 OCR과 번역이 100% 기기 내에서 처리되며, 클라우드 또는 AI 엔진을 선택한 경우에만 인식된 텍스트가 선택한 번역 제공업체로 전송됩니다."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "영어 숙제와 지문을 단어 하이라이트 따라 읽기 MP4 동영상으로 변환.",
-      "description": "모든 영어 텍스트나 숙제를 단어별 하이라이트와 문장별 반복 재생이 포함된 흥미로운 영어 따라 읽기 오디오 및 MP4 동영상으로 제작해 효과적인 언어 연습을 돕습니다.",
-      "features": [
-        "영어 지문과 숙제를 따라 읽기 MP4 동영상으로 변환",
-        "동기화된 단어별 노래방 스타일 하이라이트",
-        "쉐도잉 연습을 위한 문장별 반복 모드",
-        "사용자 지정 말하기 속도, 일시 정지 및 선명한 자막 스타일",
-        "간편한 공유 및 오프라인 학습을 위한 MP4 로컬 내보내기"
-      ],
-      "privacyNote": "입력한 텍스트와 생성된 MP4 동영상은 사용자의 기기에 로컬로 저장됩니다. 숙제 텍스트나 내보낸 동영상은 개발자 서버에서 수집하지 않습니다."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

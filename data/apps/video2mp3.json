@@ -1,10 +1,24 @@
 {
   "slug": "video2mp3",
-  "packageId": "com.aistudio.videotomp3.kxmpzq",
-  "version": "1.0",
+  "packageId": "com.haiwaidao.video2mp3",
   "category": "media",
-  "accentColor": "#ec4899",
+  "accentColor": "#d97706",
+  "fallbackGlyph": "MP3",
+  "onDevice": true,
+  "effectiveDate": "2026-08-21",
+  "lastUpdated": "2026-12-16",
+  "permissions": [
+    "READ_MEDIA_VIDEO / READ_MEDIA_AUDIO — Select local videos and save extracted audio tracks on your device",
+    "FOREGROUND_SERVICE — Keep audio extraction running reliably in the background",
+    "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+  ],
+  "thirdPartySdks": [
+    "Google Mobile Ads (AdMob)",
+    "Google User Messaging Platform (UMP)",
+    "Firebase Analytics & Crashlytics"
+  ],
   "icon": "assets/images/apps/video2mp3/icon.png",
+  "featureGraphic": "assets/images/apps/video2mp3/feature-graphic.png",
   "screenshots": [
     "assets/images/apps/video2mp3/screenshots/01.png",
     "assets/images/apps/video2mp3/screenshots/02.png",
@@ -13,14 +27,6 @@
     "assets/images/apps/video2mp3/screenshots/05.png",
     "assets/images/apps/video2mp3/screenshots/06.png"
   ],
-  "fallbackGlyph": "MP3",
-  "onDevice": true,
-  "playStoreUrl": "",
-  "effectiveDate": "2026-10-09",
-  "lastUpdated": "2026-10-09",
-  "permissions": [
-    "READ_MEDIA_VIDEO / Storage Access Framework",
-    "INTERNET (Ads & Diagnostics only)"
-  ],
-  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.video2mp3",
+  "languagesCount": 55
 }

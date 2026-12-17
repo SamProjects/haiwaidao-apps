@@ -1,19 +1,30 @@
 {
   "slug": "videocompressor",
   "packageId": "com.haiwaidao.videocompressor",
-  "version": "0.0.10",
   "category": "media",
-  "accentColor": "#f59e0b",
-  "icon": "assets/images/apps/videocompressor/icon.png",
+  "accentColor": "#059669",
   "fallbackGlyph": "VC",
   "onDevice": true,
-  "playStoreUrl": "",
-  "effectiveDate": "2026-09-16",
-  "lastUpdated": "2026-09-16",
+  "effectiveDate": "2026-08-21",
+  "lastUpdated": "2026-12-16",
   "permissions": [
-    "READ_MEDIA_VIDEO / Photo Picker",
-    "FOREGROUND_SERVICE (Background video compression)",
-    "INTERNET (Ads & Diagnostics only)"
+    "READ_MEDIA_VIDEO — Select local videos for on-device compression, trimming, and resolution scaling",
+    "FOREGROUND_SERVICE — Keep video compression running reliably in the background",
+    "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
   ],
-  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+  "thirdPartySdks": [
+    "Google Mobile Ads (AdMob)",
+    "Google User Messaging Platform (UMP)",
+    "Firebase Analytics & Crashlytics"
+  ],
+  "icon": "assets/images/apps/videocompressor/icon.png",
+  "featureGraphic": "assets/images/apps/videocompressor/feature-graphic.png",
+  "screenshots": [
+    "assets/images/apps/videocompressor/screenshots/01.png",
+    "assets/images/apps/videocompressor/screenshots/02.png",
+    "assets/images/apps/videocompressor/screenshots/03.png",
+    "assets/images/apps/videocompressor/screenshots/04.png"
+  ],
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.videocompressor",
+  "languagesCount": 15
 }

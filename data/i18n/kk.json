@@ -40,7 +40,8 @@
     "documents": "Құжаттар және PDF",
     "network": "Желілік құралдар",
     "productivity": "Өнімділік",
-    "education": "Білім беру"
+    "education": "Білім беру",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Барлық қолданбаларға оралу",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Арнайы FFmpeg CLI бар біртұтас жергілікті аудио және бейне транскодері.",
-      "description": "ffmpeg-kit-next негізіндегі бұл әмбебап Android утилитасы құрылғыңызда толығымен офлайн режимінде түрлендіруге, сығуға, дыбысты бөліп алуға, жылдамдықты реттеуге, клиптерді біріктіруге және арнайы FFmpeg пәрмендерін орындауға мүмкіндік береді.",
+      "name": "FFmpeg бейне түрлендіргіш",
+      "tagline": "Бейнені түрлендіріп, сығыңыз және дыбысын шығарыңыз.",
+      "description": "Бейнелерді түрлендіріп, файл көлемін азайтып, дыбыс жолдарын шығарып алыңыз.\n\n• Бейнені түрлендіру: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Бейнені сығу: Сапаны сақтай отырып өлшемін азайту\n• Бейнеден аудио алу: MP3, AAC, FLAC, WAV\n• Бейнелерді біріктіру: Бірнеше бейнені бір файлға біріктіру\n• Жылдамдықты реттеу: Жылдамдықты 0.25x пен 4.0x аралығында өзгерту\n• Аудиодан бейне жасау: Аудио мен мұқаба суретінен бейне жасау\n• Фондық музыканы ауыстыру: Бейненің аудио жолын ауыстыру немесе араластыру\n\nНегізгі құралдарды тегін пайдаланыңыз. Мәңгілік Pro кеңейтілген жұмыс үрдістерін ашып, жарнамаларды жояды. Ұпай алу үшін сыйақылы жарнаманы соңына дейін көріңіз. 30 ұпай жинап, оларды пәрмен жолы режимін 1 сағат пайдалануға айырбастаңыз.\n\nҚұпиялық саясаты\nБұл қолданба таңдаған медиа файлдарын құрылғыңызда жергілікті түрде өңдейді және медиа мазмұнын әзірлеуші серверлеріне жүктемейді. Қолданба Google Mobile Ads қамтиды; жарнама деректерін өңдеу Google саясаты мен келісім таңдауыңызға бағынады. Толық мәлімдеме, деректерді пайдалану және байланыс деректері үшін онлайн саясатты қараңыз.\n\nСауда белгісі және қатысы жоқ екені туралы ескерту\nБұл тәуелсіз әзірленген қолданба ресми FFmpeg өнімі емес және оның қолдаушылары мақұлдамаған не демеушілік жасамаған. FFmpeg — Fabrice Bellard-тың сауда белгісі. Басқа сауда белгілері тиісті иелеріне тиесілі.",
       "features": [
-        "MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV және басқа форматтар арасында түрлендіру",
-        "Бейнені сығу, жылдамдықты реттеу, біріктіру және фондық музыка қосу",
-        "Қайта пайдаланылатын үлгілері бар кіріктірілген арнайы FFmpeg пәрмен жолы режимі",
-        "100% құрылғыда жергілікті өңдеу — медиа файлдар телефоннан ешқашан шықпайды",
-        "Өңдеу тарихы және шығыс қалталарын икемді басқару"
+        "Бейнені түрлендіру: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Бейнені сығу: Сапаны сақтай отырып өлшемін азайту",
+        "Бейнеден аудио алу: MP3, AAC, FLAC, WAV",
+        "Бейнелерді біріктіру: Бірнеше бейнені бір файлға біріктіру",
+        "Жылдамдықты реттеу: Жылдамдықты 0.25x пен 4.0x аралығында өзгерту",
+        "Аудиодан бейне жасау: Аудио мен мұқаба суретінен бейне жасау",
+        "Фондық музыканы ауыстыру: Бейненің аудио жолын ауыстыру немесе араластыру"
       ],
       "privacyNote": "Барлық бейне, аудио және кескін түрлендіруі FFmpeg динамикалық кітапханалары арқылы жергілікті түрде орындалады. Тәуелсіз бағдарламалық жасақтама; ресми FFmpeg жобасына қатысы жоқ."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Android-қа арналған кәсіби желі диагностикасы және ақауларды жою жинағы.",
-      "description": "Бір түрту арқылы көпдеңгейлі автодиагностика, нақты уақыттағы үздіксіз Ping графиктері, DNS салыстыру, Traceroute, TCP порттарын сканерлеу, HTTP/TLS тексерулері және LAN құрылғыларын табу арқылы Wi-Fi және мобильді желі мәселелерін секундтар ішінде анықтаңыз.",
+      "tagline": "Бір рет басу арқылы тексеру · Желі құралдары",
+      "description": "Бір рет басу арқылы тексеру\nФизикалық байланысты, Wi-Fi сапасын, шлюзді, DNS жұмысын, IPv4/IPv6 байланысын, TCP қосылымын және HTTPS байланысын автоматты түрде тексереді.\n\nЖелі құралдары\n• Пинг тесті · DNS іздеу · Маршрутты қадағалау · Маршрутты үздіксіз бақылау (MTR)\n• Порт сканері · HTTPS/TLS · Шифрланған DNS: DoH / DoT · Жолдың MTU мәнін анықтау\n• Wi-Fi арна талдағышы · LAN желісін сканерлеу · жылдамдық сынақ\n\nЖақын маңдағы кіру нүктелері мен арналардың қолданылуын тексеріңіз. Сканерлеу нәтижелері рұқсаттарға және Android жүйесіндегі сканерлеу шектеулеріне байланысты.\n\nТарих және есептер · Диагностикалық нысандардың дайын параметрлері · Құпия деректерді бүркемелеу",
       "features": [
-        "Бір түрту арқылы көпдеңгейлі автоматты желі ақауларын диагностикалау",
-        "Интерактивті кідіріс графиктері бар нақты уақыттағы үздіксіз Ping",
-        "DNS ажыратымдылығын салыстыру, Traceroute және TCP порт сканері",
-        "HTTP/TLS сертификаттарын тексеру және жауап беру уақыты",
-        "Wi-Fi сигналын талдау және жергілікті желі (LAN) құрылғыларын сканерлеу"
+        "Пинг тесті · DNS іздеу · Маршрутты қадағалау · Маршрутты үздіксіз бақылау (MTR)",
+        "Порт сканері · HTTPS/TLS · Шифрланған DNS: DoH / DoT · Жолдың MTU мәнін анықтау",
+        "Wi-Fi арна талдағышы · LAN желісін сканерлеу · жылдамдық сынақ"
       ],
       "privacyNote": "Желілік сынақтарды тек сіз бастайсыз және олар тікелей құрылғыңыздан орындалады. Диагностика журналдары сіз оларды қолмен экспорттамасаңыз немесе бөліспесеңіз, құрылғыңызда қалады."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Құпия, 100% құрылғыда жұмыс істейтін PDF сығу құралы және толық PDF редакторы.",
-      "description": "PDF файлдарын мақсатты өлшемге дейін немесе топтап сығыңыз, беттерді біріктіріңіз, бөліңіз, шығарып алыңыз және реттеңіз, кескінді PDF-ке немесе PDF-ті кескінге түрлендіріңіз, құпия сөзбен қорғаңыз, құлпын ашыңыз, су таңбасын немесе бет нөмірлерін қосыңыз және метадеректерді өшіріңіз — барлығы офлайн.",
+      "name": "PDF Сығымдағыш & PDF Құралдары",
+      "tagline": "Мәтіннің анықтығын сақтай отырып PDF файл өлшемін кішірейтіңіз",
+      "description": "PDF Сығымдағыш & PDF Құралдары\nМәтіннің анықтығын сақтай отырып PDF файл өлшемін кішірейтіңіз\n\nPDF файлдарыңыз тікелей құрылғыңызда өңделеді және ешқашан біздің серверлерге жүктелмейді.\n\n• PDF сығу — PDF өлшемін ақылды кішірейту\n• Топтық сығу — Бірнеше PDF-ті ретімен сығу\n• PDF біріктіру — Бірнеше PDF файлын қосу\n• PDF бөлу — Бет ауқымдары бойынша бөлу\n• Беттерді алу — Таңдалған беттерден жаңа PDF\n• Реттеу — Орын ауыстыру, бұру, көшіру\n• Сурет → PDF — Фотоларды PDF-ке айналдыру\n• PDF → Сурет — Беттерді JPG немесе PNG етіп экспорттау\n• Суреттерді шығару — PDF ішіндегі фотоларды сақтау\n• Қорғау — PDF-ті құпиясөзбен шифрлау\n• Құлыпты ашу — Белгілі құпиясөзді алып тастау\n• Сутаңба — Мәтін не сурет мөрін қосу\n• Бет нөмірлері — Әр бетті ұқыпты нөмірлеу\n• Метадеректерді жою — PDF тегтерін қарау & тазалау\n\nҚұжаттарыңыз құрылғыңызда қалады. Барлық PDF және сурет құралдары офлайн жұмыс істейді.",
       "features": [
-        "Мақсатты файл өлшемі және топтық режимі бар ақылды PDF сығу",
-        "PDF беттерін біріктіру, бөлу, шығарып алу, қайта реттеу және жою",
-        "Кескіннен PDF-ке, PDF-тен кескінге және кіріктірілген суреттерді алу",
-        "Құпия сөзбен қорғау, құлпын ашу, су таңбасы және беттерді нөмірлеу",
-        "100% жергілікті өңдеумен құпия PDF метадеректерін жою"
+        "PDF сығу — PDF өлшемін ақылды кішірейту",
+        "Топтық сығу — Бірнеше PDF-ті ретімен сығу",
+        "PDF біріктіру — Бірнеше PDF файлын қосу",
+        "PDF бөлу — Бет ауқымдары бойынша бөлу",
+        "Беттерді алу — Таңдалған беттерден жаңа PDF",
+        "Реттеу — Орын ауыстыру, бұру, көшіру",
+        "Сурет → PDF — Фотоларды PDF-ке айналдыру",
+        "PDF → Сурет — Беттерді JPG немесе PNG етіп экспорттау"
       ],
       "privacyNote": "PDF файлдарыңыз бен суреттеріңіз тек Android құрылғыңызда өңделеді және ешқашан әзірлеуші серверіне жүктелмейді."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Фотосуреттерді ешқайда жүктемей-ақ офлайн режимінде сығыңыз, өлшемін өзгертіңіз және түрлендіріңіз.",
-      "description": "Көрнекі сапаны сақтай отырып фотосурет өлшемін азайтыңыз, өлшемдерін өзгертіңіз немесе JPEG, PNG және WebP форматтары арасында толығымен офлайн түрлендіріңіз — жеке фотосуреттеріңіз құрылғыңыздан ешқашан кетпейді.",
+      "name": "Photo Compressor & Resize",
+      "tagline": "Compress, resize and convert photos. Save space with easy size controls.",
+      "description": "Make your photos easier to save and share with Photo Compressor & Resize.\n\n• Adjust compression quality.\n• Choose a target file size in KB or MB.\n• Resize by dimensions or percentage.\n• Process multiple selected photos.\n• Convert to JPEG, PNG, WebP and other available formats.\n• Preview results and view compression history.\n\nPhotos are processed on your device. Designed for still images; advanced format support depends on your Android version and device. Target-size processing may reduce resolution. Results vary by image and settings.\n\nContains ads and uses analytics and crash reporting. No account is required.\n\nSupport: anheiyouxia@gmail.com",
       "features": [
-        "Сапаны басқарумен жылдам жеке және топтық фотосурет сығу",
-        "Фотосуреттер өлшемін арнайы өлшемдер немесе пайыз бойынша өзгерту",
-        "Кескін форматтарын JPEG, PNG және WebP арасында түрлендіру",
-        "Сығуға дейінгі және кейінгі файл өлшемін алдын ала қарау",
-        "Бұлтқа жүктемей 100% офлайн өңдеу"
+        "Adjust compression quality.",
+        "Choose a target file size in KB or MB.",
+        "Resize by dimensions or percentage.",
+        "Process multiple selected photos.",
+        "Convert to JPEG, PNG, WebP and other available formats.",
+        "Preview results and view compression history."
       ],
       "privacyNote": "Таңдалған фотосуреттер құрылғыңызда жергілікті түрде сығылады және өлшемі өзгертіледі. Түпнұсқа фотосуреттерді өзіңіз жоймасаңыз, олар өзгеріссіз қалады."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Бейнелеріңіздің құпиялылығын сақтай отырып, олардың өлшемін жергілікті түрде азайтыңыз.",
-      "description": "Жад орнын үнемдеу немесе мессенджерлерде оңай бөлісу үшін үлкен бейнелерді жылдам сығыңыз. Жылдам жергілікті кодтау арқылы ажыратымдылықты, битрейтті және сапа параметрлерін реттеңіз.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Алдын ала орнатылған және арнайы ажыратымдылық пен битрейт сығу",
         "Сығу алдында шығыс файл өлшемін бағалау",
@@ -162,9 +167,9 @@
       "privacyNote": "Бейнені сығу толығымен құрылғыңызда орындалады. Ешқандай бейне файл немесе нобай әзірлеуші серверлеріне жүктелмейді."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Кез келген бейнеден таза MP3 дыбысын құрылғыңызда құпия түрде бөліп алыңыз.",
-      "description": "Бейнелерді секундтар ішінде жоғары сапалы MP3 аудио файлдарына айналдырыңыз. Битрейтті таңдаңыз, аудио үзінділерді кесіңіз және 100% жергілікті өңдеу арқылы тікелей құрылғыға сақтаңыз.",
+      "name": "Бейнеден MP3 аудио шығару",
+      "tagline": "Бейнеден аудио шығарып, баптап, қалаған пішімде сақтаңыз.",
+      "description": "Құрылғыдағы бейнелерден аудио шығарып, оны қолайлы пішімде сақтаңыз. Бастапқы аудио жолын таңдаңыз немесе түрлендіру параметрлерін реттеңіз, содан кейін дайын файлды сақтап не бөлісіңіз. Өңдеу құрылғының өзінде орындалады, сондықтан түрлендіру үшін бейнені жүктеудің қажеті жоқ.\n\nПІШІМДІ ТАҢДАҢЫЗ\nАудионы MP3, M4A, WAV, FLAC, OGG, OPUS немесе MKA пішімінде экспорттаңыз. Бастапқы жолды сақтау үшін көшіру режимін таңдаңыз: аудио қайта кодталмай көшіріледі. Дайын файлдың пішімі бастапқы аудио кодегіне байланысты болады.\n\nТҮРЛЕНДІРУДІ БАПТАҢЫЗ\nҚайта кодтау режимінде битрейтті, соның ішінде 32, 48, 64 немесе 96 кбит/с мәндерін, дискреттеу жиілігін және моно не стерео дыбысты таңдаңыз. Осылайша файл өлшемі мен қолдану мақсатына сай параметрлерді қоя аласыз.\n\nҮЗІНДІНІ ҚИЫП, ДЫБЫСТЫ РЕТТЕҢІЗ\nҚажетті бейне бөлігінің басы мен соңын белгілеңіз. Бастапқы аудио жолын көшіру кезінде де қиып алуға болады. Дыбыс деңгейін өзгерту және біртіндеп күшею не бәсеңдеу әсерлерін қосу үшін қайта кодтау қажет.\n\nСАҚТАҢЫЗ ЖӘНЕ БӨЛІСІҢІЗ\nДайын файлды құрылғыға сақтаңыз немесе басқа қолданба арқылы бөлісіңіз. Түрлендіру тарихын қолданбадан көре аласыз. Интерфейс бірнеше тілде қолжетімді.\n\nҚАЛАЙ БАСТАУ КЕРЕК\nБейнені таңдап, қажетті параметрлерді орнатыңыз да, аудионы экспорттаңыз. Дайын файлды құрылғыда сақтауға немесе басқа қолданба арқылы бөлісуге болады.",
       "features": [
         "Бейнеден MP3-ке жылдам аудио шығару",
         "Теңшелетін аудио битрейт және сапа опциялары",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Аудио шығару құрылғыңызда толығымен офлайн орындалады. Бейне және аудио файлдарыңыз телефоннан ешқашан шықпайды."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Офлайн, бұлттық және AI қозғалтқыштарымен экрандағы мәтінді нақты уақытта аудару.",
-      "description": "Қалқымалы көпіршік арқылы ойындарда, комикстерде, қолданбаларда және веб-беттерде экрандағы мәтінді тікелей аударыңыз. Құрылғыдағы 100% офлайн OCR/аударма, бұлттық API және AI аударма қозғалтқыштары арасында икемді түрде ауысыңыз.",
-      "features": [
-        "Нақты уақытта лезде экран аударуға арналған қалқымалы қабат",
-        "Қозғалтқышты икемді таңдау: құрылғыда офлайн, бұлттық API немесе AI",
-        "Көптеген жазу жүйелерінде дәл жергілікті OCR мәтін тану",
-        "Таңдалған аймақты және толық экранды аудару режимдері",
-        "Қолданбаларда, ойындарда және браузерлерде үздіксіз жұмыс істейді"
-      ],
-      "privacyNote": "Экранды түсіру тек аударманы өзіңіз іске қосқанда ғана орындалады. Офлайн режимінде OCR және аударма 100% құрылғыда қалады; бұлттық немесе AI қозғалтқыштарын таңдасаңыз, тек танылған мәтін таңдалған аударма провайдеріне жіберіледі."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Ағылшын тіліндегі үй тапсырмалары мен мәтіндерді сөздері белгіленетін MP4 бейнелерге айналдырыңыз.",
-      "description": "Кез келген мәтіннен немесе үй тапсырмасынан тиімді тіл тәжірибесі үшін сөзбе-сөз ерекшелеу және сөйлем бойынша қайталау мүмкіндігі бар қызықты ағылшынша оқу аудиосы мен MP4 бейнелерін жасаңыз.",
-      "features": [
-        "Ағылшын мәтіндері мен үй тапсырмаларын бірге оқуға арналған MP4 бейнелерге түрлендіру",
-        "Караоке стиліндегі синхрондалған сөзбе-сөз ерекшелеу",
-        "Айтылымды жаттықтыруға арналған сөйлем бойынша қайталау режимі",
-        "Теңшелетін сөйлеу жылдамдығы, кідірістер және анық субтитр стилі",
-        "Оңай бөлісу және офлайн оқу үшін MP4 бейнелерін жергілікті экспорттау"
-      ],
-      "privacyNote": "Енгізілген мәтін мен жасалған MP4 бейнелері құрылғыңызда жергілікті сақталады. Әзірлеуші серверлері үй тапсырмасы мәтіндерін немесе экспортталған бейнелерді жинамайды."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

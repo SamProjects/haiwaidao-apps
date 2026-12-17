@@ -40,7 +40,8 @@
     "documents": "Dokumen & PDF",
     "network": "Alat Jaringan",
     "productivity": "Produktivitas",
-    "education": "Edukasi"
+    "education": "Edukasi",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Kembali ke Semua Aplikasi",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Transkoder Media (FFmpeg)",
-      "tagline": "Transkoder audio & video lokal lengkap dengan CLI FFmpeg kustom.",
-      "description": "Didukung oleh ffmpeg-kit-next, utilitas Android serbaguna ini memungkinkan Anda mengonversi, mengompres, mengekstrak audio, mengatur kecepatan, menggabungkan klip, dan menjalankan perintah FFmpeg kustom sepenuhnya offline di perangkat Anda.",
+      "name": "Konverter Video & Audio FFmpeg",
+      "tagline": "Konversi, kompres, gabungkan video, ekstrak audio, dan jalankan perintah FFmpeg.",
+      "description": "Satukan pekerjaan video dan audio sehari-hari dalam satu alat. Pilih berkas, atur format keluaran, resolusi dan bitrate, lalu pantau progres dan riwayat.\n\n• Konversi video: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Kompresi video: Kurangi ukuran sambil mempertahankan kualitas\n• Video ke audio: MP3, AAC, FLAC, WAV\n• Gabungkan video: Gabungkan beberapa video menjadi satu file\n• Penyesuaian kecepatan: Ubah kecepatan dari 0,25x hingga 4,0x\n• Audio ke video: Buat video dari audio dan gambar sampul\n• Ganti musik latar: Ganti atau campur trek audio video\n\nGunakan alat penting secara gratis. Pro Permanen membuka alur kerja lanjutan dan menghapus iklan. Tonton iklan berhadiah sampai selesai untuk mendapatkan poin. Kumpulkan 30 poin untuk ditukar dengan hak menggunakan mode baris perintah selama 1 jam.\n\nKebijakan privasi\nAplikasi ini memproses media yang Anda pilih secara lokal di perangkat dan tidak mengunggah konten media ke server pengembang. Aplikasi ini menyertakan Google Mobile Ads; pemrosesan data iklan tunduk pada kebijakan Google dan pilihan persetujuan Anda. Lihat kebijakan privasi online untuk informasi selengkapnya.\n\nPemberitahuan merek dagang dan ketiadaan afiliasi\nAplikasi yang dikembangkan secara independen ini bukan produk resmi FFmpeg dan tidak didukung atau disponsori oleh pengelolanya. FFmpeg adalah merek dagang Fabrice Bellard. Merek dagang lainnya adalah milik masing-masing pemiliknya.",
       "features": [
-        "Konversi antar MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV, dan lainnya",
-        "Kompresi video, pengaturan kecepatan, penggabungan, dan pencampuran musik latar",
-        "Mode baris perintah FFmpeg kustom bawaan dengan templat yang dapat digunakan kembali",
-        "100% pemrosesan lokal di perangkat — file media tidak pernah meninggalkan ponsel Anda",
-        "Riwayat pemrosesan dan pengelolaan folder keluaran yang fleksibel"
+        "Konversi video: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Kompresi video: Kurangi ukuran sambil mempertahankan kualitas",
+        "Video ke audio: MP3, AAC, FLAC, WAV",
+        "Gabungkan video: Gabungkan beberapa video menjadi satu file",
+        "Penyesuaian kecepatan: Ubah kecepatan dari 0,25x hingga 4,0x",
+        "Audio ke video: Buat video dari audio dan gambar sampul",
+        "Ganti musik latar: Ganti atau campur trek audio video"
       ],
       "privacyNote": "Semua transcoding video, audio, dan gambar berjalan secara lokal melalui pustaka dinamis FFmpeg. Perangkat lunak independen; tidak berafiliasi dengan proyek resmi FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Perangkat diagnostik & pemecahan masalah jaringan Android profesional.",
-      "description": "Diagnosis masalah Wi-Fi dan jaringan seluler dalam hitungan detik dengan autodiagnosis berlapis satu ketukan, grafik Ping berkelanjutan real-time, perbandingan DNS, Traceroute, pemindaian port TCP, pemeriksaan HTTP/TLS, dan penemuan perangkat LAN.",
+      "tagline": "Diagnostik Satu Ketukan · Perangkat jaringan",
+      "description": "Diagnostik Satu Ketukan\nMenguji tautan fisik, kualitas Wi‑Fi, gateway, DNS, IPv4/IPv6, handshake TCP, dan konektivitas HTTPS secara otomatis.\n\nPerangkat jaringan\n• Uji Ping · Pencarian DNS · Pelacakan Rute · Pemantauan rute berkelanjutan (MTR)\n• Pindai Port · HTTPS/TLS · DNS terenkripsi: DoH / DoT · Penemuan MTU jalur\n• Penganalisis saluran Wi‑Fi · Pencarian perangkat LAN · Uji kecepatan\n\nPeriksa titik akses di sekitar dan penggunaan saluran. Hasil pemindaian bergantung pada izin dan batas pemindaian Android.\n\nRiwayat & log · Preset target diagnosis · Penyamaran privasi",
       "features": [
-        "Diagnosis gangguan jaringan otomatis berlapis dalam satu ketukan",
-        "Ping berkelanjutan real-time dengan grafik latensi interaktif",
-        "Perbandingan resolusi DNS, Traceroute, dan pemindai port TCP",
-        "Inspeksi sertifikat HTTP/TLS dan waktu respons",
-        "Analisis sinyal Wi-Fi dan pemindai perangkat jaringan lokal (LAN)"
+        "Uji Ping · Pencarian DNS · Pelacakan Rute · Pemantauan rute berkelanjutan (MTR)",
+        "Pindai Port · HTTPS/TLS · DNS terenkripsi: DoH / DoT · Penemuan MTU jalur",
+        "Penganalisis saluran Wi‑Fi · Pencarian perangkat LAN · Uji kecepatan"
       ],
       "privacyNote": "Pengujian jaringan hanya dimulai oleh Anda dan dijalankan langsung dari perangkat Anda. Log diagnostik tetap berada di perangkat kecuali Anda mengekspor atau membagikannya secara manual."
     },
     "pdfcompressor": {
-      "name": "Kompresor & Toolkit PDF",
-      "tagline": "Kompresor PDF privat 100% di perangkat dan editor PDF lengkap.",
-      "description": "Kompres PDF ke ukuran target atau secara massal, gabungkan, pisahkan, ekstrak & atur halaman, konversi Gambar ke PDF atau PDF ke Gambar, lindungi, buka kunci, tambahkan tanda air atau nomor halaman, dan hapus metadata — semuanya offline.",
+      "name": "Kompresor PDF & Alat PDF",
+      "tagline": "Perkecil ukuran file PDF dengan teks tetap tajam",
+      "description": "Kompresor PDF & Alat PDF\nPerkecil ukuran file PDF dengan teks tetap tajam\n\nFile PDF Anda diproses secara lokal di perangkat dan tidak pernah diunggah ke server kami.\n\n• Kompres PDF — Perkecil ukuran PDF secara cerdas\n• Kompres Massal — Kompres banyak PDF berurutan\n• Gabung PDF — Satukan beberapa PDF menjadi satu\n• Pisah PDF — Pisahkan berdasarkan rentang halaman\n• Ekstrak Halaman — Pilih halaman ke PDF baru\n• Atur Halaman — Urutkan, putar, duplikat, hapus\n• Gambar → PDF — Ubah foto menjadi PDF\n• PDF → Gambar — Ekspor halaman ke JPG atau PNG\n• Ekstrak Gambar — Simpan foto tertanam dari PDF\n• Lindungi — Enkripsi PDF dengan sandi\n• Buka Kunci — Hapus sandi PDF yang diketahui\n• Tanda Air — Tambahkan cap teks atau gambar\n• Nomor Halaman — Beri nomor setiap halaman rapi\n• Hapus Metadata — Periksa & bersihkan tag PDF\n\nDokumen Anda tetap di perangkat. Semua alat PDF dan gambar bekerja secara offline.",
       "features": [
-        "Kompresi PDF cerdas dengan ukuran file target dan mode batch",
-        "Gabungkan, pisahkan, ekstrak, urutkan ulang, dan hapus halaman PDF",
-        "Gambar ke PDF, PDF ke Gambar, dan ekstraksi gambar tertanam",
-        "Perlindungan kata sandi, buka kunci, tanda air, dan penomoran halaman",
-        "Hapus metadata PDF sensitif dengan 100% pemrosesan lokal"
+        "Kompres PDF — Perkecil ukuran PDF secara cerdas",
+        "Kompres Massal — Kompres banyak PDF berurutan",
+        "Gabung PDF — Satukan beberapa PDF menjadi satu",
+        "Pisah PDF — Pisahkan berdasarkan rentang halaman",
+        "Ekstrak Halaman — Pilih halaman ke PDF baru",
+        "Atur Halaman — Urutkan, putar, duplikat, hapus",
+        "Gambar → PDF — Ubah foto menjadi PDF",
+        "PDF → Gambar — Ekspor halaman ke JPG atau PNG"
       ],
       "privacyNote": "PDF dan gambar Anda diproses secara eksklusif di perangkat Android Anda dan tidak pernah diunggah ke server pengembang mana pun."
     },
     "photocompressor": {
-      "name": "Kompresor Foto",
-      "tagline": "Kompres, ubah ukuran, dan konversi foto offline tanpa unggahan.",
-      "description": "Perkecil ukuran file foto sambil menjaga kualitas visual, ubah dimensi, atau konversi antara format JPEG, PNG, dan WebP sepenuhnya offline sehingga foto pribadi Anda tidak pernah meninggalkan perangkat.",
+      "name": "Kompres & Perkecil Foto",
+      "tagline": "Kompres, ubah ukuran dan konversi foto untuk menghemat ruang penyimpanan.",
+      "description": "Simpan dan bagikan foto dengan lebih mudah menggunakan Kompres & Perkecil Foto.\n\n• Atur kualitas kompresi.\n• Pilih ukuran file target dalam KB atau MB.\n• Ubah ukuran berdasarkan dimensi atau persentase.\n• Proses beberapa foto yang dipilih sekaligus.\n• Konversi ke JPEG, PNG, WebP dan format lain yang tersedia.\n• Lihat pratinjau hasil dan riwayat kompresi.\n\nFoto diproses di perangkat Anda. Untuk gambar diam; dukungan format lanjutan bergantung pada versi Android dan perangkat. Ukuran target dapat menurunkan resolusi. Hasil berbeda menurut gambar dan pengaturan.\n\nBerisi iklan, analisis penggunaan dan laporan error. Tidak memerlukan akun.\n\nKontak: anheiyouxia@gmail.com",
       "features": [
-        "Kompresi foto tunggal dan batch cepat dengan kontrol kualitas",
-        "Ubah ukuran foto berdasarkan dimensi kustom atau persentase",
-        "Konversi format gambar antara JPEG, PNG, dan WebP",
-        "Pratinjau ukuran file sebelum dan sesudah kompresi",
-        "100% pemrosesan offline tanpa unggahan ke cloud"
+        "Atur kualitas kompresi.",
+        "Pilih ukuran file target dalam KB atau MB.",
+        "Ubah ukuran berdasarkan dimensi atau persentase.",
+        "Proses beberapa foto yang dipilih sekaligus.",
+        "Konversi ke JPEG, PNG, WebP dan format lain yang tersedia.",
+        "Lihat pratinjau hasil dan riwayat kompresi."
       ],
       "privacyNote": "Foto yang dipilih dikompresi dan diubah ukurannya secara lokal di perangkat Anda. Foto asli tetap utuh kecuali Anda memilih untuk menghapusnya."
     },
     "videocompressor": {
       "name": "Kompresor Video",
-      "tagline": "Perkecil ukuran file video secara lokal sambil menjaga privasi video Anda.",
-      "description": "Kompres video besar dengan cepat untuk menghemat ruang penyimpanan atau berbagi dengan mudah di aplikasi pesan. Sesuaikan resolusi, bitrate, dan preset kualitas dengan pengodean cepat di perangkat.",
+      "tagline": "Kompres video di perangkat, atur ukuran dan resolusi, lalu bagikan dengan mudah.",
+      "description": "Kompresor Video membantu mengecilkan ukuran file video langsung di perangkat Android Anda. Analisis dan konversi dilakukan secara lokal, sehingga video yang Anda pilih tidak diunggah ke server pengembang. Pada mode Cepat, pilih Kualitas Tinggi, Seimbang, atau Ukuran Kecil dengan resolusi Asli, 1080P, 720P, atau 480P. Tetapkan ukuran target dan lihat perkiraan ukuran keluaran, pengurangan yang diharapkan, serta panduan kualitas. Gunakan preset untuk WhatsApp, Discord, Gmail atau Outlook, Instagram, TikTok, X, dan WeChat. Pangkas bagian awal atau akhir video, ubah kecepatan pemutaran, atau ekstrak audio AAC sebagai file M4A. Anda dapat mempertahankan audio asli, menyandikannya ulang ke AAC, atau menghapusnya. Kompresi batch memungkinkan Anda memilih beberapa video dan menerapkan preset yang sama. Pengaturan lanjutan menyediakan pilihan laju bingkai, bitrate video dan audio, serta H.264 atau H.265/HEVC jika didukung perangkat. Tugas dapat terus berjalan di latar belakang dengan progres, pembatalan, pembersihan aman, pemutaran, berbagi, dan riwayat lokal. Versi gratis tetap menyediakan fitur kompresi utama dan mungkin menampilkan iklan. Video Compressor Pro adalah pembelian satu kali tanpa langganan, menghapus iklan, dan membuka kontrol lanjutan. Pemrosesan video itu sendiri tidak memerlukan koneksi internet. Lihat kebijakan privasi untuk informasi tentang iklan, analitik, laporan kerusakan, dan penagihan Google Play.",
       "features": [
         "Kompresi preset serta resolusi & bitrate kustom",
         "Perkiraan ukuran file keluaran sebelum mengompres",
@@ -162,43 +167,21 @@
       "privacyNote": "Kompresi video dilakukan sepenuhnya di perangkat Anda. Tidak ada file video atau thumbnail yang diunggah ke server pengembang."
     },
     "video2mp3": {
-      "name": "Video ke MP3",
-      "tagline": "Ekstrak audio MP3 jernih dari video apa pun secara privat di perangkat.",
-      "description": "Ubah video menjadi file audio MP3 berkualitas tinggi dalam hitungan detik. Pilih bitrate, potong segmen audio, dan simpan langsung ke perangkat Anda dengan 100% pemrosesan lokal.",
+      "name": "Video ke MP3 · Ekstrak Audio",
+      "tagline": "Ekstrak audio video, potong, atur volume, lalu simpan atau bagikan.",
+      "description": "Simpan musik, percakapan, atau suara lain dari video di perangkat sebagai file audio tersendiri. Pilih video, lalu ubah ke MP3, M4A, WAV, FLAC, OGG, OPUS, atau MKA. Konversi dilakukan di perangkat, jadi Anda tidak perlu mengunggah video untuk mengonversinya.\n\n• Audio asli: jika didukung, salin trek audio secara langsung tanpa encode ulang. Data trek tetap terjaga dan format file keluaran dipilih sesuai encoding sumber.\n• Atur hasil konversi: saat encode ulang, pilih bitrate, misalnya 32, 48, 64, atau 96 kbps, sample rate, serta mono atau stereo.\n• Tentukan waktu awal dan akhir untuk mengambil bagian yang diperlukan. Penyesuaian volume dan efek fade-in/fade-out diterapkan saat encode ulang.\n• Simpan hasil di perangkat, bagikan, dan lihat riwayat konversi.\n\nCaranya sederhana: pilih video → atur format dan opsi audio → simpan atau bagikan. Antarmuka aplikasi tersedia dalam berbagai bahasa agar mudah digunakan.",
       "features": [
-        "Ekstraksi audio video ke MP3 yang cepat",
-        "Opsi bitrate dan kualitas audio yang dapat disesuaikan",
-        "Mendukung MP4, MKV, AVI, MOV, dan wadah video lainnya",
-        "Antarmuka bersih dan ringan dengan penyimpanan instan",
-        "100% pemrosesan lokal — tidak perlu internet untuk konversi"
+        "Atur hasil konversi: saat encode ulang, pilih bitrate, misalnya 32, 48, 64, atau 96 kbps, sample rate, serta mono atau stereo.",
+        "Simpan hasil di perangkat, bagikan, dan lihat riwayat konversi."
       ],
       "privacyNote": "Ekstraksi audio berjalan sepenuhnya offline di perangkat Anda. File video dan audio Anda tidak pernah meninggalkan ponsel."
     },
-    "screentranslator": {
-      "name": "Penerjemah Layar",
-      "tagline": "Terjemahan teks layar real-time dengan mesin Offline, Cloud, dan AI.",
-      "description": "Terjemahkan teks langsung di layar pada game, komik, aplikasi, dan halaman web dengan gelembung mengambang. Beralih fleksibel antara OCR/terjemahan 100% offline di perangkat, API Cloud, dan mesin terjemahan AI.",
-      "features": [
-        "Overlay mengambang untuk terjemahan layar real-time instan",
-        "Pilihan mesin fleksibel: Offline di perangkat, API Cloud, atau AI",
-        "Pengenalan teks OCR lokal akurat di berbagai aksara",
-        "Mode pemilihan area dan terjemahan layar penuh",
-        "Bekerja mulus di berbagai aplikasi, game, dan browser"
-      ],
-      "privacyNote": "Tangkapan layar hanya terjadi saat Anda memicu terjemahan secara aktif. Dalam mode Offline, OCR dan terjemahan 100% tetap di perangkat; jika Anda memilih mesin Cloud atau AI, hanya teks yang dikenali yang dikirim ke penyedia pilihan Anda."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Ubah tugas & teks bahasa Inggris menjadi video MP4 baca-bersama.",
-      "description": "Buat audio dan video MP4 baca-bersama bahasa Inggris yang menarik dari teks atau tugas apa pun, lengkap dengan sorotan kata demi kata dan pengulangan kalimat demi kalimat untuk latihan bahasa yang efektif.",
-      "features": [
-        "Ubah bacaan dan tugas bahasa Inggris menjadi video MP4 baca-bersama",
-        "Sorotan kata demi kata tersinkronisasi bergaya karaoke",
-        "Mode pengulangan kalimat demi kalimat untuk latihan shadowing",
-        "Kecepatan bicara, jeda, dan gaya subtitle yang dapat disesuaikan",
-        "Ekspor video MP4 secara lokal agar mudah dibagikan dan dipelajari offline"
-      ],
-      "privacyNote": "Teks masukan dan video MP4 yang dihasilkan disimpan secara lokal di perangkat Anda. Tidak ada teks tugas atau video ekspor yang dikumpulkan oleh server pengembang."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

@@ -40,7 +40,8 @@
     "documents": "Dokumendid ja PDF",
     "network": "Võrgutööriistad",
     "productivity": "Tootlikkus",
-    "education": "Haridus"
+    "education": "Haridus",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Tagasi kõigi rakenduste juurde",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Kõik-ühes kohalik heli- ja videoümberkodeerija kohandatud FFmpeg käsureaga.",
-      "description": "ffmpeg-kit-next mootoril töötav mitmekülgne Androidi tööriist võimaldab teisendada, tihendada, heli eraldada, kiirust muuta, klippe ühendada ja kohandatud FFmpeg käske käivitada täiesti võrguühenduseta teie seadmes.",
+      "name": "Videoteisendaja FFmpeg",
+      "tagline": "Teisenda, tihenda ja ühenda videoid, eralda heli ning kasuta FFmpegi käske.",
+      "description": "Igapäevased video- ja heliülesanded ühes tööriistas. Vali fail, määra vorming, eraldusvõime ja bitikiirus ning jälgi edenemist ja ajalugu.\n\n• Video teisendamine: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Video tihendamine: Vähendage mahtu kvaliteeti säilitades\n• Video heliks: MP3, AAC, FLAC, WAV\n• Videote ühendamine: Ühendage mitu videot üheks failiks\n• Kiiruse muutmine: Muutke kiirust vahemikus 0,25x kuni 4,0x\n• Heli videoks: Looge helist ja kaanepildist video\n• Taustamuusika asendamine: Asendage või miksige video heliriba\n\nKasuta põhivahendeid tasuta. Eluaegne Pro avab täpsemad töövood ja eemaldab reklaamid. Vaata preemiareklaam lõpuni ja teeni punkte. Kogu 30 punkti ning vaheta need ühe tunni käsurea kasutusõiguse vastu.\n\nPrivaatsuspoliitika\nSee rakendus töötleb teie valitud meediumifaile kohapeal teie seadmes ega laadi meediumisisu arendaja serveritesse. Rakendus sisaldab teenust Google Mobile Ads; reklaamiandmete töötlemist reguleerivad Google’i eeskirjad ja teie nõusolekuvalikud. Täieliku teabe leiate veebis avaldatud privaatsuspoliitikast.\n\nKaubamärgi ja seose puudumise teade\nSee sõltumatult arendatud rakendus ei ole ametlik FFmpegi toode ning selle hooldajad ei ole seda heaks kiitnud ega sponsoreerinud. FFmpeg on Fabrice Bellardi kaubamärk. Muud kaubamärgid kuuluvad nende omanikele.",
       "features": [
-        "Teisendamine vormingute MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ja muude vahel",
-        "Video tihendamine, kiiruse reguleerimine, ühendamine ja taustamuusika miksimine",
-        "Sisseehitatud kohandatud FFmpeg käsurearežiim korduvkasutatavate mallidega",
-        "100% kohalik töötlemine seadmes — meediafailid ei lahku kunagi teie telefonist",
-        "Töötlemisajalugu ja paindlik väljundkaustade haldus"
+        "Video teisendamine: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Video tihendamine: Vähendage mahtu kvaliteeti säilitades",
+        "Video heliks: MP3, AAC, FLAC, WAV",
+        "Videote ühendamine: Ühendage mitu videot üheks failiks",
+        "Kiiruse muutmine: Muutke kiirust vahemikus 0,25x kuni 4,0x",
+        "Heli videoks: Looge helist ja kaanepildist video",
+        "Taustamuusika asendamine: Asendage või miksige video heliriba"
       ],
       "privacyNote": "Kogu video-, heli- ja pilditöötlus toimub lokaalselt FFmpeg dünaamiliste teekide kaudu. Sõltumatu tarkvara; ei ole seotud ametliku FFmpeg projektiga."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Professionaalne Androidi võrgudiagnostika ja tõrkeotsingu tööriistakomplekt.",
-      "description": "Diagnoosige Wi-Fi ja mobiilivõrgu probleeme sekunditega ühe puudutusega kihilise automaatdiagnostika, reaalajas pidevate Pingi graafikute, DNS-päringute võrdluse, Traceroute'i, TCP-portide skannimise, HTTP/TLS-kontrollide ja LAN-seadmete tuvastamisega.",
+      "tagline": "Võrgudiagnostika · Võrgutööriistad",
+      "description": "Võrgudiagnostika\nKontrollib automaatselt füüsilist ühendust, Wi-Fi kvaliteeti, lüüsi, DNS-i, IPv4/IPv6 ühenduvust, TCP-käepigistust ja HTTPS-ühendust.\n\nVõrgutööriistad\n• Pingi test · DNS-päring · Marsruudi jälitamine · Pidev marsruudi jälgimine (MTR)\n• Portide skannimine · HTTPS/TLS · Krüptitud DNS: DoH / DoT · Tee MTU tuvastamine\n• Wi-Fi kanalite analüsaator · Kohtvõrgu seadmete otsing · Kiirustest\n\nUuri lähedalasuvaid pääsupunkte ja kanalite kasutust. Skannimise tulemused sõltuvad õigustest ja Androidi piirangutest.\n\nAjalugu ja logid · Diagnostika sihtmärkide eelseaded · Privaatsuse kaitse",
       "features": [
-        "Ühe puudutusega kihiline automaatne võrguvigade diagnostika",
-        "Reaalajas pidev Ping interaktiivsete latentsusgraafikutega",
-        "DNS-lahenduse võrdlus, Traceroute ja TCP-portide skanner",
-        "HTTP/TLS-sertifikaatide kontroll ja reageerimisaja mõõtmine",
-        "Wi-Fi signaali analüüs ja kohtvõrgu (LAN) seadmete skanner"
+        "Pingi test · DNS-päring · Marsruudi jälitamine · Pidev marsruudi jälgimine (MTR)",
+        "Portide skannimine · HTTPS/TLS · Krüptitud DNS: DoH / DoT · Tee MTU tuvastamine",
+        "Wi-Fi kanalite analüsaator · Kohtvõrgu seadmete otsing · Kiirustest"
       ],
       "privacyNote": "Võrguteste algatate ainult teie ise ja need käivitatakse otse teie seadmest. Diagnostikalogid jäävad teie seadmesse, kui te neid käsitsi ei ekspordi ega jaga."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Privaatne, 100% seadmesisene PDF-tihendaja ja täisfunktsionaalne PDF-redaktor.",
-      "description": "Tihendage PDF-faile sihtsuuruseni või hulgi, ühendage, tükeldage, eraldage ja korrastage lehti, teisendage pildid PDF-iks või PDF piltideks, kaitske parooliga, avage, lisage vesimärke või leheküljenumbreid ning eemaldage metaandmeid — kõik võrguühenduseta.",
+      "name": "PDF Kompressor",
+      "tagline": "Vähenda PDF-faili mahtu, hoides teksti teravana",
+      "description": "PDF Kompressor & PDF Tööriistad\nVähenda PDF-faili mahtu, hoides teksti teravana\n\nSinu PDF-faile töödeldakse lokaalselt seadmes ja neid ei laadita kunagi meie serveritesse.\n\n• Tihenda PDF — Vähenda PDF-i mahtu nutikalt\n• Hulgitihendamine — Tihenda mitu PDF-i järjest\n• Ühenda PDF — Liida mitu PDF-faili\n• Tükelda PDF — Jaga leheküljevahemike järgi\n• Eralda leheküljed — Vali leheküljed uude PDF-i\n• Korralda — Järjesta, pööra, dubleeri\n• Pilt → PDF — Teisenda fotod PDF-iks\n• PDF → Pilt — Ekspordi lehed JPG- või PNG-na\n• Eralda pildid — Salvesta PDF-is olevad fotod\n• Kaitse — Krüpteeri PDF parooliga\n• Ava lukk — Eemalda teadaolev parool\n• Vesimärk — Lisa teksti- või pilditempel\n• Leheküljenumbrid — Nummerda iga lehekülg kenasti\n• Eemalda metaandmed — Vaata & kustuta PDF-silte\n\nSinu dokumendid jäävad seadmesse. Kõik PDF- ja pilditööriistad töötavad võrguühenduseta.",
       "features": [
-        "Nutikas PDF-tihendamine sihtsuuruse ja hulgirežiimiga",
-        "PDF-lehtede ühendamine, tükeldamine, eraldamine, ümberjärjestamine ja kustutamine",
-        "Pilt PDF-iks, PDF pildiks ja manustatud piltide eraldamine",
-        "Paroolikaitse, avamine, vesimärgid ja leheküljenumbrite lisamine",
-        "Tundlike PDF-metaandmete eemaldamine 100% kohaliku töötlemisega"
+        "Tihenda PDF — Vähenda PDF-i mahtu nutikalt",
+        "Hulgitihendamine — Tihenda mitu PDF-i järjest",
+        "Ühenda PDF — Liida mitu PDF-faili",
+        "Tükelda PDF — Jaga leheküljevahemike järgi",
+        "Eralda leheküljed — Vali leheküljed uude PDF-i",
+        "Korralda — Järjesta, pööra, dubleeri",
+        "Pilt → PDF — Teisenda fotod PDF-iks",
+        "PDF → Pilt — Ekspordi lehed JPG- või PNG-na"
       ],
       "privacyNote": "Teie PDF-faile ja pilte töödeldakse ainult teie Androidi seadmes ning neid ei laadita kunagi ühelegi arendajaserverile."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Tihendage, muutke suurust ja teisendage fotosid võrguühenduseta ilma üleslaadimiseta.",
-      "description": "Vähendage fotode failisuurust visuaalset kvaliteeti säilitades, muutke mõõtmeid või teisendage JPEG, PNG ja WebP vormingute vahel täiesti võrguühenduseta, et teie isiklikud fotod ei lahkuks kunagi seadmest.",
+      "name": "Fotode tihendus ja vähendamine",
+      "tagline": "Tihenda fotosid, muuda suurust ja teisenda vormingut, et säästa ruumi.",
+      "description": "Salvesta ja jaga fotosid lihtsamalt rakendusega Fotode tihendus ja vähendamine.\n\n• Seadista tihendamise kvaliteet.\n• Vali faili sihtsuurus KB või MB ühikutes.\n• Muuda mõõtmeid või skaleeri protsentides.\n• Töötle mitut valitud fotot.\n• Teisenda JPEG-, PNG-, WebP- ja muudesse saadaolevatesse vormingutesse.\n• Vaata tulemuste eelvaadet ja tihendamise ajalugu.\n\nFotosid töödeldakse sinu seadmes. Staatiliste piltide jaoks; täiustatud vormingute tugi sõltub Androidi versioonist ja seadmest. Sihtsuurus võib vähendada eraldusvõimet. Tulemused sõltuvad pildist ja seadetest.\n\nSisaldab reklaame, kasutusanalüüsi ja krahhiaruandeid. Kontot pole vaja.\n\nKontakt: anheiyouxia@gmail.com",
       "features": [
-        "Kiire üksik- ja hulgitihendamine kvaliteedikontrolliga",
-        "Fotode suuruse muutmine kohandatud mõõtmete või protsendi järgi",
-        "Pildivormingute teisendamine JPEG, PNG ja WebP vahel",
-        "Failisuuruse eelvaade enne ja pärast",
-        "100% võrguühenduseta töötlemine ilma pilve üleslaadimiseta"
+        "Seadista tihendamise kvaliteet.",
+        "Vali faili sihtsuurus KB või MB ühikutes.",
+        "Muuda mõõtmeid või skaleeri protsentides.",
+        "Töötle mitut valitud fotot.",
+        "Teisenda JPEG-, PNG-, WebP- ja muudesse saadaolevatesse vormingutesse.",
+        "Vaata tulemuste eelvaadet ja tihendamise ajalugu."
       ],
       "privacyNote": "Valitud fotosid tihendatakse ja nende suurust muudetakse lokaalselt teie seadmes. Originaalfotod jäävad puutumata, kui te ei otsusta neid kustutada."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Vähendage videofailide suurust lokaalselt, hoides oma videod privaatsena.",
-      "description": "Tihendage kiiresti suuri videoid, et säästa salvestusruumi või jagada neid hõlpsalt sõnumirakendustes. Reguleerige eraldusvõimet, bitikiirust ja kvaliteedieelseadeid kiire seadmesisese kodeerimisega.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Eelseadistatud ja kohandatud eraldusvõime ning bitikiiruse tihendamine",
         "Väljundfaili suuruse hindamine enne tihendamist",
@@ -162,9 +167,9 @@
       "privacyNote": "Video tihendamine toimub täielikult teie seadmes. Ühtegi videofaili ega pisipilti ei laadita arendajaserveritesse."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Eraldage selge MP3-heli mis tahes videost privaatselt oma seadmes.",
-      "description": "Muutke videod sekunditega kvaliteetseteks MP3-helifailideks. Valige bitikiirus, kärpige helilõike ja salvestage otse seadmesse 100% kohaliku töötlemisega.",
+      "name": "Heli videost MP3-ks",
+      "tagline": "Eralda videost heli, kohanda seda ja salvesta sobivas vormingus.",
+      "description": "Eralda seadmes olevast videost heli ja salvesta see sobivas vormingus. Vali algne helirada või määra teisendamise seaded, seejärel salvesta valmis fail või jaga seda. Teisendamine toimub seadmes, seega ei pea videot selleks üles laadima.\n\nVALI VORMING\nEkspordi heli MP3-, M4A-, WAV-, FLAC-, OGG-, OPUS- või MKA-vormingus. Algse heliraja säilitamiseks vali kopeerimisrežiim: rada kopeeritakse ilma uuesti kodeerimata. Väljundfaili vorming sõltub lähteheli koodekist.\n\nMÄÄRA HELI SEADED\nÜmberkodeerimise režiimis vali bitikiirus, näiteks 32, 48, 64 või 96 kbit/s, diskreetimissagedus ning mono- või stereoheli. Nii saad kohandada faili seadeid selle suuruse ja kasutusotstarbe järgi.\n\nLÕIKA JA KOHANDA HELI\nMäära soovitud videolõigu algus ja lõpp. Lõikamine on võimalik ka algse heliraja kopeerimisel. Helitugevuse muutmiseks ja heli sujuva alguse või vaibumise lisamiseks tuleb heli ümber kodeerida.\n\nSALVESTA JA JAGA\nSalvesta valmis fail seadmesse või jaga seda teises rakenduses. Varasemate teisenduste ajalugu saad vaadata rakenduses. Kasutajaliides on saadaval mitmes keeles.\n\nALUSTAMINE\nVali video ja soovitud seaded ning ekspordi heli. Valmis faili saad seadmesse salvestada või teises rakenduses jagada.",
       "features": [
         "Kiire heli eraldamine videost MP3-vormingusse",
         "Kohandatav heli bitikiirus ja kvaliteedivalikud",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "Heli eraldamine toimub täiesti võrguühenduseta teie seadmes. Teie video- ja helifailid ei lahku kunagi teie telefonist."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Reaalajas ekraaniteksti tõlkimine võrguühenduseta, pilve- ja AI-mootoritega.",
-      "description": "Tõlkige teksti otse ekraanil mängudes, koomiksites, rakendustes ja veebilehtedel ujuva mulli abil. Lülitage paindlikult 100% võrguühenduseta seadmesisese OCR/tõlke, pilve-API-de ja AI-tõlkemootorite vahel.",
-      "features": [
-        "Ujuv ülekate koheseks reaalajas ekraanitõlkeks",
-        "Paindlik mootorivalik: võrguühenduseta seadmes, pilve-API või AI",
-        "Täpne seadmesisene OCR-tekstituvastus mitmes kirjasüsteemis",
-        "Valitud ala ja täisekraani tõlkerežiimid",
-        "Töötab sujuvalt rakendustes, mängudes ja brauserites"
-      ],
-      "privacyNote": "Ekraanipilt tehakse ainult siis, kui käivitate tõlkimise aktiivselt. Võrguühenduseta režiimis jäävad OCR ja tõlkimine 100% seadmesse; pilve- või AI-mootorite valimisel saadetakse teie valitud tõlketeenuse pakkujale ainult tuvastatud tekst."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Muutke inglise keele kodutööd ja tekstid sõnahaaval esile tõstetud MP4-videoteks.",
-      "description": "Looge kaasahaaravaid inglise keele kaasaloetavaid heli- ja MP4-videoid mis tahes tekstist või kodutööst koos sõnahaaval esiletõstmise ja lausehaaval kordamisega tõhusaks keelepraktikaks.",
-      "features": [
-        "Teisendage ingliskeelsed tekstid ja kodutööd kaasaloetavateks MP4-videoteks",
-        "Sünkroonitud sõnahaaval karaoke-stiilis esiletõstmine",
-        "Lausehaaval kordusrežiim häälduse harjutamiseks",
-        "Kohandatav kõnekiirus, pausid ja selge subtiitrstiil",
-        "Eksportige MP4-videoid lokaalselt lihtsaks jagamiseks ja võrguühenduseta õppimiseks"
-      ],
-      "privacyNote": "Sisestatud tekst ja loodud MP4-videod salvestatakse lokaalselt teie seadmesse. Arendajaserverid ei kogu kodutööde tekste ega eksporditud videoid."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

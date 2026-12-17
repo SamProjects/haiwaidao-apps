@@ -1,12 +1,18 @@
-import { initSite, t, getAppCopy, withLangUrl, escapeHtml } from './i18n.js';
-import { loadAppBySlug, renderAppIconHtml } from './apps-registry.js';
+import { initSite, t, getAppCopy, getSiteConfig, withLangUrl, escapeHtml, enableDialogLightDismissFallback } from './i18n.js';
+import { loadAllApps } from './apps-registry.js';
 
+let allApps = [];
 let currentApp = null;
 
 async function main() {
   await initSite();
-  const slug = new URLSearchParams(window.location.search).get('id');
-  currentApp = slug ? await loadAppBySlug(slug) : null;
+  allApps = await loadAllApps();
+
+  const slug = new URLSearchParams(window.location.search).get('id') || '';
+  currentApp = allApps.find(a => a.slug === slug) || allApps[0] || null;
+
+  const lightbox = document.getElementById('lightboxModal');
+  enableDialogLightDismissFallback(lightbox);
 
   render();
   window.addEventListener('hwd:langchange', render);
@@ -17,113 +23,102 @@ function render() {
     a.setAttribute('href', withLangUrl(a.getAttribute('data-lang-link')));
   });
 
-  const container = document.getElementById('appDetailRoot');
-  if (!container) return;
+  const root = document.getElementById('appDetailRoot');
+  if (!root || !currentApp) return;
 
-  if (!currentApp) {
-    document.title = `${t('detail.notFoundTitle')} — Haiwaidao Apps`;
-    container.innerHTML = `
-      <div class="empty-state">
-        <h2>${escapeHtml(t('detail.notFoundTitle'))}</h2>
-        <p>${escapeHtml(t('detail.notFoundDesc'))}</p>
-        <a class="btn btn-primary" href="${withLangUrl('index.html')}">${escapeHtml(t('detail.backHome'))}</a>
+  const app = currentApp;
+  const copy = getAppCopy(app.slug, app);
+  const site = getSiteConfig();
+  const privacyUrl = withLangUrl(`privacy.html?app=${encodeURIComponent(app.slug)}`);
+  const catLabel = t(`categories.${app.category}`, app.category);
+
+  document.title = `${copy.name} — ${site.brandName}`;
+
+  root.innerHTML = `
+    <section class="app-hero-card">
+      <div class="app-hero-banner">
+        <img src="${escapeHtml(app.featureGraphic)}" alt="${escapeHtml(copy.name)} feature graphic" />
       </div>
-    `;
-    return;
-  }
-
-  const copy = getAppCopy(currentApp.slug, currentApp);
-  document.title = `${copy.name} — Haiwaidao Apps`;
-  const privacyUrl = withLangUrl(`privacy.html?app=${encodeURIComponent(currentApp.slug)}`);
-  const fullPrivacyUrl = new URL(`privacy.html?app=${encodeURIComponent(currentApp.slug)}`, window.location.href).toString();
-
-  const featureBannerHtml = currentApp.featureGraphic ? `
-    <div class="feature-banner">
-      <img src="${escapeHtml(currentApp.featureGraphic)}" alt="${escapeHtml(copy.name)}" loading="lazy" />
-    </div>
-  ` : '';
-
-  const screenshotsHtml = (currentApp.screenshots && currentApp.screenshots.length > 0) ? `
-    <section class="screenshots-section">
-      <div class="screenshots-track">
-        ${currentApp.screenshots.map((src, idx) => `
-          <div class="screenshot-item" data-lightbox-src="${escapeHtml(src)}">
-            <img src="${escapeHtml(src)}" alt="${escapeHtml(copy.name)} screenshot ${idx + 1}" loading="lazy" />
+      <div class="app-hero-content">
+        <div class="app-hero-identity">
+          <img class="app-hero-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(copy.name)} icon" />
+          <div>
+            <h1>${escapeHtml(copy.name)}</h1>
+            <p>${escapeHtml(copy.tagline)}</p>
+            <div class="app-meta-badges">
+              <span class="badge badge-accent">${escapeHtml(catLabel)}</span>
+              <span class="badge">${escapeHtml(app.packageId)}</span>
+              ${app.languagesCount ? `<span class="badge">${escapeHtml(app.languagesCount)} Play Store Languages</span>` : ''}
+            </div>
           </div>
-        `).join('')}
-      </div>
-    </section>
-  ` : '';
-
-  container.innerHTML = `
-    <a class="back-link" href="${withLangUrl('index.html')}">${escapeHtml(t('detail.backHome'))}</a>
-
-    <section class="detail-hero">
-      ${renderAppIconHtml(currentApp, 'detail-icon')}
-      <div class="detail-info">
-        <h1>${escapeHtml(copy.name)}</h1>
-        <p>${escapeHtml(copy.description)}</p>
-        <div class="app-badges" style="margin-bottom: 16px;">
-          <span class="badge">${escapeHtml(t(`categories.${currentApp.category}`, currentApp.category))}</span>
-          <span class="badge">${escapeHtml(t('catalog.version'))}: ${escapeHtml(currentApp.version)}</span>
-          <span class="badge">${escapeHtml(currentApp.packageId)}</span>
-          ${currentApp.onDevice ? `<span class="badge badge-green">${escapeHtml(t('catalog.onDeviceBadge'))}</span>` : ''}
         </div>
-        <div class="card-actions" style="flex-wrap:wrap;">
-          ${currentApp.playStoreUrl
-            ? `<a class="btn btn-primary" href="${escapeHtml(currentApp.playStoreUrl)}" target="_blank" rel="noopener">${escapeHtml(t('detail.googlePlay'))}</a>`
-            : `<span class="btn" style="opacity:0.75;cursor:default;">${escapeHtml(t('detail.comingSoon'))}</span>`
-          }
-          <a class="btn btn-primary" href="${privacyUrl}">${escapeHtml(t('detail.openPrivacy'))}</a>
-          <button type="button" class="btn" id="copyPrivacyBtn">${escapeHtml(t('detail.copyPrivacyUrl'))}</button>
+        <div class="app-hero-cta">
+          <a class="btn btn-primary btn-lg" href="${escapeHtml(app.playStoreUrl)}" target="_blank" rel="noopener">Google Play ↗</a>
+          <a class="btn btn-lg" href="${escapeHtml(privacyUrl)}">${escapeHtml(t('nav.privacy', 'Privacy Policy'))}</a>
         </div>
       </div>
     </section>
-
-    ${featureBannerHtml}
-    ${screenshotsHtml}
 
     <div class="detail-grid">
-      <section class="panel">
-        <h2>${escapeHtml(t('detail.featuresTitle'))}</h2>
-        <ul class="feature-list">
-          ${copy.features.map(f => `
-            <li>
-              <span class="feature-check">✓</span>
-              <span>${escapeHtml(f)}</span>
-            </li>
-          `).join('')}
-        </ul>
-      </section>
+      <div>
+        ${app.screenshots?.length ? `
+          <section class="detail-card">
+            <h2>${escapeHtml(t('app.screenshots', 'Screenshots'))}</h2>
+            <div class="screenshots-strip">
+              ${app.screenshots.map((src, idx) => `
+                <button type="button" class="screenshot-thumb" data-src="${escapeHtml(src)}" aria-label="View screenshot ${idx + 1}">
+                  <img src="${escapeHtml(src)}" alt="${escapeHtml(copy.name)} screenshot ${idx + 1}" loading="lazy" />
+                </button>
+              `).join('')}
+            </div>
+          </section>
+        ` : ''}
 
-      <aside class="panel">
-        <h2>${escapeHtml(t('detail.privacyTitle'))}</h2>
-        <p style="color:var(--text-muted);margin-top:0;">${escapeHtml(copy.privacyNote || t('detail.privacyDesc'))}</p>
-        <p style="font-size:0.85rem;color:var(--text-muted);">
-          <strong>${escapeHtml(t('privacy.lastUpdated'))}:</strong> ${escapeHtml(currentApp.lastUpdated)}
-        </p>
-        <a class="btn btn-primary" style="width:100%;" href="${privacyUrl}">${escapeHtml(t('detail.openPrivacy'))}</a>
+        <section class="detail-card">
+          <h2>${escapeHtml(t('app.about', 'About this app'))}</h2>
+          <div class="description-text">${escapeHtml(copy.description)}</div>
+        </section>
+      </div>
+
+      <aside>
+        <section class="detail-card">
+          <h2>${escapeHtml(t('app.info', 'App Information'))}</h2>
+          <ul class="info-list">
+            <li><strong>${escapeHtml(t('privacy.developer', 'Developer'))}:</strong> ${escapeHtml(site.developer)}</li>
+            <li><strong>${escapeHtml(t('privacy.packageName', 'Package'))}:</strong> <code>${escapeHtml(app.packageId)}</code></li>
+            <li><strong>${escapeHtml(t('privacy.lastUpdated', 'Last Updated'))}:</strong> ${escapeHtml(app.lastUpdated)}</li>
+            <li><strong>${escapeHtml(t('privacy.contactEmail', 'Support'))}:</strong> <a href="mailto:${escapeHtml(site.email)}">${escapeHtml(site.email)}</a></li>
+          </ul>
+        </section>
+
+        ${app.permissions?.length ? `
+          <section class="detail-card">
+            <h2>${escapeHtml(t('privacy.sections.permissions', 'Permissions'))}</h2>
+            <ul class="info-list">
+              ${app.permissions.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
+            </ul>
+          </section>
+        ` : ''}
+
+        ${app.thirdPartySdks?.length ? `
+          <section class="detail-card">
+            <h2>${escapeHtml(t('privacy.sections.dataCollection', 'Third-Party SDKs'))}</h2>
+            <ul class="info-list">
+              ${app.thirdPartySdks.map(sdk => `<li>${escapeHtml(sdk)}</li>`).join('')}
+            </ul>
+          </section>
+        ` : ''}
       </aside>
     </div>
   `;
 
-  document.getElementById('copyPrivacyBtn')?.addEventListener('click', async (e) => {
-    try {
-      await navigator.clipboard.writeText(fullPrivacyUrl);
-      const btn = e.currentTarget;
-      const orig = btn.textContent;
-      btn.textContent = t('detail.copied');
-      setTimeout(() => { btn.textContent = orig; }, 1800);
-    } catch {}
-  });
-
-  const lightbox = document.getElementById('lightbox');
+  const lightbox = document.getElementById('lightboxModal');
   const lightboxImg = document.getElementById('lightboxImg');
-  container.querySelectorAll('[data-lightbox-src]').forEach(item => {
-    item.addEventListener('click', () => {
+  root.querySelectorAll('.screenshot-thumb').forEach(btn => {
+    btn.addEventListener('click', () => {
       if (!lightbox || !lightboxImg) return;
-      lightboxImg.src = item.dataset.lightboxSrc;
-      lightbox.classList.add('open');
+      lightboxImg.src = btn.getAttribute('data-src');
+      lightbox.showModal();
     });
   });
 }

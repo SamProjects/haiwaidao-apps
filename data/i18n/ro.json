@@ -40,7 +40,8 @@
     "documents": "Documente și PDF",
     "network": "Instrumente de rețea",
     "productivity": "Productivitate",
-    "education": "Educație"
+    "education": "Educație",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Înapoi la toate aplicațiile",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Transcoder audio și video local, all-in-one, cu FFmpeg CLI personalizat.",
-      "description": "Bazat pe ffmpeg-kit-next, acest utilitar Android versatil vă permite să convertiți, să comprimați, să extrageți audio, să ajustați viteza, să îmbinați clipuri și să rulați comenzi FFmpeg personalizate complet offline pe dispozitiv.",
+      "name": "Convertor multimedia FFmpeg",
+      "tagline": "Convertește, comprimă și unește videoclipuri, extrage audio și folosește FFmpeg.",
+      "description": "Reunește sarcinile video și audio într-un singur instrument. Alege un fișier, setează formatul, rezoluția și rata de biți, apoi urmărește progresul și istoricul.\n\n• Conversie video: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Comprimare video: Reduceți dimensiunea păstrând calitatea\n• Video în audio: MP3, AAC, FLAC, WAV\n• Îmbinați videoclipuri: Combinați mai multe videoclipuri într-un singur fișier\n• Reglarea vitezei: Schimbați viteza de la 0,25x la 4,0x\n• Audio în video: Creați un videoclip din audio și o imagine de copertă\n• Înlocuiți muzica de fundal: Înlocuiți sau mixați pista audio a unui videoclip\n\nFolosește gratuit instrumentele esențiale. Pro permanent deblochează fluxuri de lucru avansate și elimină reclamele. Urmărește până la capăt o reclamă cu recompensă pentru a primi puncte. Strânge 30 de puncte și schimbă-le pentru 1 oră de utilizare a modului de linie de comandă.\n\nPolitica de confidențialitate\nAceastă aplicație procesează local, pe dispozitivul dvs., fișierele media selectate și nu încarcă conținutul acestora pe serverele dezvoltatorului. Aplicația include Google Mobile Ads; prelucrarea datelor publicitare este reglementată de politicile Google și de opțiunile dvs. privind consimțământul. Consultați politica de confidențialitate online pentru detalii complete.\n\nNotificare privind mărcile și neafilierea\nAceastă aplicație dezvoltată independent nu este un produs oficial FFmpeg și nu este aprobată sau sponsorizată de administratorii săi. FFmpeg este o marcă a lui Fabrice Bellard. Celelalte mărci aparțin proprietarilor respectivi.",
       "features": [
-        "Conversie între MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV și altele",
-        "Comprimare video, ajustare viteză, îmbinare și mixare muzică de fundal",
-        "Mod integrat de linie de comandă FFmpeg personalizată cu șabloane reutilizabile",
-        "100% procesare locală pe dispozitiv — fișierele media nu părăsesc niciodată telefonul",
-        "Istoric de procesare și gestionare flexibilă a folderului de ieșire"
+        "Conversie video: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Comprimare video: Reduceți dimensiunea păstrând calitatea",
+        "Video în audio: MP3, AAC, FLAC, WAV",
+        "Îmbinați videoclipuri: Combinați mai multe videoclipuri într-un singur fișier",
+        "Reglarea vitezei: Schimbați viteza de la 0,25x la 4,0x",
+        "Audio în video: Creați un videoclip din audio și o imagine de copertă",
+        "Înlocuiți muzica de fundal: Înlocuiți sau mixați pista audio a unui videoclip"
       ],
       "privacyNote": "Toată transcodarea video, audio și de imagini rulează local prin biblioteci dinamice FFmpeg. Software independent; neafiliat cu proiectul oficial FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Set profesional de instrumente Android pentru diagnosticarea și depanarea rețelei.",
-      "description": "Diagnosticați problemele Wi-Fi și ale rețelei mobile în câteva secunde cu autodiagnosticare stratificată dintr-o atingere, grafice Ping continue în timp real, comparare DNS, Traceroute, scanare porturi TCP, verificări HTTP/TLS și descoperire dispozitive LAN.",
+      "tagline": "Diagnosticare cu o singură atingere · Trusă de instrumente pentru rețea",
+      "description": "Diagnosticare cu o singură atingere\nTestează automat legătura fizică, calitatea Wi-Fi, gateway-ul, DNS-ul, IPv4/IPv6, negocierea TCP și conectivitatea HTTPS.\n\nTrusă de instrumente pentru rețea\n• Test Ping · Căutare DNS · Traceroute · Monitorizare continuă a rutei (MTR)\n• Scanare porturi · HTTPS / TLS · DNS criptat: DoH / DoT · Determinarea MTU pe traseu\n• Analizor de canale Wi-Fi · Descoperire LAN · Test de viteză\n\nVerifică punctele de acces din apropiere și utilizarea canalelor. Rezultatele scanării depind de permisiuni și de limitele de scanare Android.\n\nIstoric și jurnale · Profiluri de diagnosticare · Mascarea datelor private",
       "features": [
-        "Diagnosticare automată stratificată a erorilor de rețea dintr-o atingere",
-        "Ping continuu în timp real cu grafice interactive de latență",
-        "Comparare rezoluție DNS, Traceroute și scanner porturi TCP",
-        "Inspecție certificate HTTP/TLS și măsurarea timpului de răspuns",
-        "Analiză semnal Wi-Fi și scanner de dispozitive în rețeaua locală (LAN)"
+        "Test Ping · Căutare DNS · Traceroute · Monitorizare continuă a rutei (MTR)",
+        "Scanare porturi · HTTPS / TLS · DNS criptat: DoH / DoT · Determinarea MTU pe traseu",
+        "Analizor de canale Wi-Fi · Descoperire LAN · Test de viteză"
       ],
       "privacyNote": "Testele de rețea sunt inițiate doar de dvs. și rulează direct de pe dispozitiv. Jurnalele de diagnosticare rămân pe dispozitiv, cu excepția cazului în care le exportați sau le partajați manual."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Compresor PDF privat, 100% pe dispozitiv, și editor PDF complet.",
-      "description": "Comprimați PDF-uri la o dimensiune țintă sau în loturi, îmbinați, împărțiți, extrageți și organizați pagini, convertiți imagini în PDF sau PDF în imagini, protejați cu parolă, deblocați, adăugați filigrane sau numere de pagină și eliminați metadatele — totul offline.",
+      "name": "Compresor PDF",
+      "tagline": "Redu dimensiunea PDF-urilor păstrând textul clar",
+      "description": "Compresor PDF și Instrumente PDF\nRedu dimensiunea PDF-urilor păstrând textul clar\n\nFișierele tale PDF sunt procesate local pe dispozitiv și nu sunt încărcate niciodată pe serverele noastre.\n\n• Comprimă PDF — Micșorează PDF-ul inteligent\n• Compresie în lot — Comprimă mai multe PDF-uri pe rând\n• Îmbină PDF — Combină mai multe PDF-uri într-unul\n• Împarte PDF — Împarte pe intervale de pagini\n• Extrage pagini — Creează un PDF nou din pagini alese\n• Organizează — Reordonează, rotește, duplică\n• Imagine → PDF — Transformă fotografiile în PDF\n• PDF → Imagine — Exportă paginile ca JPG sau PNG\n• Extrage imagini — Salvează imaginile incluse în PDF\n• Protejează — Criptează PDF-ul cu parolă\n• Deblochează — Elimină o parolă cunoscută\n• Filigran — Adaugă text sau imagine de fundal\n• Numere de pagină — Numerotează curat fiecare pagină\n• Elimină metadate — Inspectează și curăță etichetele PDF\n\nDocumentele rămân pe dispozitivul tău. Toate instrumentele PDF și imagine funcționează offline.",
       "features": [
-        "Comprimare PDF inteligentă cu dimensiune țintă și mod lot",
-        "Îmbinare, împărțire, extragere, reordonare și ștergere pagini PDF",
-        "Imagine în PDF, PDF în imagine și extragere imagini încorporate",
-        "Protecție cu parolă, deblocare, filigran și numerotare pagini",
-        "Eliminare metadate PDF sensibile cu procesare 100% locală"
+        "Comprimă PDF — Micșorează PDF-ul inteligent",
+        "Compresie în lot — Comprimă mai multe PDF-uri pe rând",
+        "Îmbină PDF — Combină mai multe PDF-uri într-unul",
+        "Împarte PDF — Împarte pe intervale de pagini",
+        "Extrage pagini — Creează un PDF nou din pagini alese",
+        "Organizează — Reordonează, rotește, duplică",
+        "Imagine → PDF — Transformă fotografiile în PDF",
+        "PDF → Imagine — Exportă paginile ca JPG sau PNG"
       ],
       "privacyNote": "Fișierele dvs. PDF și imaginile sunt procesate exclusiv pe dispozitivul dvs. Android și nu sunt niciodată încărcate pe niciun server al dezvoltatorului."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Comprimați, redimensionați și convertiți fotografii offline fără încărcări.",
-      "description": "Reduceți dimensiunea fotografiilor păstrând calitatea vizuală, redimensionați sau convertiți între formatele JPEG, PNG și WebP complet offline, astfel încât fotografiile dvs. personale să nu părăsească niciodată dispozitivul.",
+      "name": "Comprimă și micșorează poze",
+      "tagline": "Comprimă, redimensionează și convertește fotografii pentru a economisi spațiu.",
+      "description": "Salvează și distribuie fotografiile mai ușor cu Comprimă și micșorează poze.\n\n• Reglează calitatea comprimării.\n• Alege dimensiunea țintă în KB sau MB.\n• Redimensionează după dimensiuni sau procent.\n• Procesează mai multe fotografii selectate.\n• Convertește în JPEG, PNG, WebP și alte formate disponibile.\n• Verifică previzualizarea și istoricul.\n\nFotografiile sunt procesate pe dispozitiv. Pentru imagini statice; formatele avansate depind de versiunea Android și de dispozitiv. Dimensiunea țintă poate reduce rezoluția. Rezultatele variază în funcție de imagine și setări.\n\nInclude reclame, analiza utilizării și rapoarte de blocare. Nu necesită cont.\n\nContact: anheiyouxia@gmail.com",
       "features": [
-        "Comprimare rapidă individuală și în lot a fotografiilor cu control al calității",
-        "Redimensionare fotografii după dimensiuni personalizate sau procent",
-        "Conversie formate de imagine între JPEG, PNG și WebP",
-        "Previzualizare dimensiune fișier înainte și după",
-        "Procesare 100% offline fără încărcări în cloud"
+        "Reglează calitatea comprimării.",
+        "Alege dimensiunea țintă în KB sau MB.",
+        "Redimensionează după dimensiuni sau procent.",
+        "Procesează mai multe fotografii selectate.",
+        "Convertește în JPEG, PNG, WebP și alte formate disponibile.",
+        "Verifică previzualizarea și istoricul."
       ],
       "privacyNote": "Fotografiile selectate sunt comprimate și redimensionate local pe dispozitiv. Fotografiile originale rămân neatinse, cu excepția cazului în care alegeți să le ștergeți."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Reduceți dimensiunea fișierelor video local, păstrându-vă videoclipurile private.",
-      "description": "Comprimați rapid videoclipuri mari pentru a economisi spațiu de stocare sau pentru a le partaja ușor în aplicațiile de mesagerie. Ajustați rezoluția, rata de biți și presetările de calitate cu codare rapidă pe dispozitiv.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Comprimare cu presetări și rezoluție/rată de biți personalizată",
         "Estimare a dimensiunii fișierului rezultat înainte de comprimare",
@@ -162,43 +167,22 @@
       "privacyNote": "Comprimarea video se efectuează integral pe dispozitivul dvs. Niciun fișier video sau miniatură nu este încărcat pe serverele dezvoltatorului."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Extrageți sunet MP3 clar din orice videoclip, privat pe dispozitivul dvs.",
-      "description": "Transformați videoclipurile în fișiere audio MP3 de înaltă calitate în câteva secunde. Alegeți rata de biți, decupați segmente audio și salvați direct pe dispozitiv cu procesare 100% locală.",
+      "name": "Video în MP3: extrage audio",
+      "tagline": "Extrage, decupează și convertește audio din videoclipuri, pe dispozitiv.",
+      "description": "Extrage sunetul din videoclipurile de pe dispozitiv și salvează-l în formatul potrivit pentru tine. Alege un videoclip, configurează opțiunile și creează un fișier audio în câțiva pași.\n\n• Formate de ieșire: MP3, M4A, WAV, FLAC, OGG, OPUS și MKA. Poți copia și pista audio originală direct, fără recodificare. Datele pistei se păstrează, iar containerul fișierului rezultat depinde de codarea originală.\n\n• La conversia cu recodificare, alege rata de biți (inclusiv 32, 48, 64 și 96 kb/s), frecvența de eșantionare și mono sau stereo.\n\n• Selectați și decupați fragmentul dorit. La recodificare, puteți regla volumul și adăuga estompări la început sau la final.\n\n• Consultați istoricul conversiilor și salvați sau distribuiți fișierele rezultate.\n\nConversia videoclipului are loc pe dispozitiv, fără să fie nevoie să încarci videoclipul. Interfața este disponibilă în mai multe limbi.\n\nPentru a începe, selectează un videoclip, alege formatul și setările dorite, apoi salvează fișierul audio după terminarea conversiei.",
       "features": [
-        "Extragere rapidă audio din video în MP3",
-        "Rată de biți audio și opțiuni de calitate personalizabile",
-        "Suportă MP4, MKV, AVI, MOV și alte containere video",
-        "Interfață curată, ușoară, cu salvare instantanee",
-        "Procesare 100% locală — nu necesită internet pentru conversie"
+        "La conversia cu recodificare, alege rata de biți (inclusiv 32, 48, 64 și 96 kb/s), frecvența de eșantionare și mono sau stereo.",
+        "Selectați și decupați fragmentul dorit. La recodificare, puteți regla volumul și adăuga estompări la început sau la final.",
+        "Consultați istoricul conversiilor și salvați sau distribuiți fișierele rezultate."
       ],
       "privacyNote": "Extragerea audio rulează complet offline pe dispozitiv. Fișierele dvs. video și audio nu părăsesc niciodată telefonul."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Traducere text pe ecran în timp real cu motoare Offline, Cloud și AI.",
-      "description": "Traduceți textul direct pe ecran în jocuri, benzi desenate, aplicații și pagini web folosind o bulă plutitoare. Comutați flexibil între OCR/traducere 100% offline pe dispozitiv, API-uri Cloud și motoare de traducere AI.",
-      "features": [
-        "Suprapunere plutitoare pentru traducere instantanee a ecranului în timp real",
-        "Alegere flexibilă a motorului: Offline pe dispozitiv, Cloud API sau AI",
-        "Recunoaștere OCR precisă pe dispozitiv pentru mai multe sisteme de scriere",
-        "Moduri de traducere a unei zone selectate și pe tot ecranul",
-        "Funcționează fără probleme în aplicații, jocuri și browsere"
-      ],
-      "privacyNote": "Captura de ecran are loc doar atunci când declanșați activ traducerea. În modul Offline, OCR-ul și traducerea rămân 100% pe dispozitiv; dacă alegeți motoare Cloud sau AI, doar textul recunoscut este trimis către furnizorul de traducere ales."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Transformați temele și textele în engleză în videoclipuri MP4 de citire sincronizată cu evidențierea cuvintelor.",
-      "description": "Creați materiale audio și videoclipuri MP4 captivante de citire în engleză din orice text sau temă, cu evidențiere cuvânt cu cuvânt și repetare propoziție cu propoziție pentru o practică lingvistică eficientă.",
-      "features": [
-        "Convertiți texte și teme în engleză în videoclipuri MP4 de citire sincronizată",
-        "Evidențiere sincronizată cuvânt cu cuvânt în stil karaoke",
-        "Mod de repetare propoziție cu propoziție pentru exersarea shadowing-ului",
-        "Viteză de vorbire, pauze și stil clar de subtitrare personalizabile",
-        "Exportați videoclipuri MP4 local pentru partajare ușoară și studiu offline"
-      ],
-      "privacyNote": "Textul introdus și videoclipurile MP4 generate sunt stocate local pe dispozitivul dvs. Niciun text de temă și niciun videoclip exportat nu sunt colectate de serverele dezvoltatorului."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

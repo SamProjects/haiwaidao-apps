@@ -40,7 +40,8 @@
     "documents": "Dokumenty a PDF",
     "network": "Síťové nástroje",
     "productivity": "Produktivita",
-    "education": "Vzdělávání"
+    "education": "Vzdělávání",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "← Zpět na všechny aplikace",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "Všestranný lokální převodník zvuku a videa s vlastním FFmpeg CLI.",
-      "description": "Tento všestranný nástroj pro Android založený na ffmpeg-kit-next umožňuje převádět, komprimovat, extrahovat zvuk, měnit rychlost, slučovat klipy a spouštět vlastní příkazy FFmpeg zcela offline na vašem zařízení.",
+      "name": "Převodník videa a zvuku FFmpeg",
+      "tagline": "Převádějte, komprimujte a spojujte videa, extrahujte zvuk a používejte FFmpeg.",
+      "description": "Každodenní práci s videem a zvukem zvládnete v jednom nástroji. Vyberte soubor, nastavte formát, rozlišení a datový tok a sledujte průběh i historii.\n\n• Převod videa: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• Komprese videa: Zmenšete velikost při zachování kvality\n• Video na zvuk: MP3, AAC, FLAC, WAV\n• Sloučit videa: Spojte více videí do jednoho souboru\n• Úprava rychlosti: Změňte rychlost od 0,25x do 4,0x\n• Zvuk na video: Vytvořte video ze zvuku a obrázku obalu\n• Nahradit hudbu na pozadí: Nahraďte nebo smíchejte zvukovou stopu videa\n\nZákladní nástroje používejte zdarma. Trvalé Pro odemkne pokročilé pracovní postupy a odstraní reklamy. Zhlédněte reklamu s odměnou až do konce a získejte body. Nasbírejte 30 bodů a vyměňte je za 1 hodinu používání režimu příkazového řádku.\n\nZásady ochrany soukromí\nTato aplikace zpracovává vámi vybraná média místně ve vašem zařízení a nenahrává jejich obsah na servery vývojáře. Aplikace obsahuje Google Mobile Ads; zpracování reklamních údajů se řídí zásadami společnosti Google a vašimi volbami souhlasu. Úplné informace najdete v online zásadách ochrany soukromí.\n\nUpozornění na ochranné známky a nezávislost\nTato nezávisle vyvinutá aplikace není oficiálním produktem FFmpeg a její správci ji neschválili ani nesponzorují. FFmpeg je ochranná známka Fabrice Bellarda. Ostatní ochranné známky patří příslušným vlastníkům.",
       "features": [
-        "Převod mezi MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV a dalšími",
-        "Komprese videa, úprava rychlosti, slučování a mixování hudby na pozadí",
-        "Vestavěný režim vlastního příkazového řádku FFmpeg s opakovaně použitelnými šablonami",
-        "100% lokální zpracování v zařízení — mediální soubory nikdy neopustí váš telefon",
-        "Historie zpracování a flexibilní správa výstupních složek"
+        "Převod videa: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "Komprese videa: Zmenšete velikost při zachování kvality",
+        "Video na zvuk: MP3, AAC, FLAC, WAV",
+        "Sloučit videa: Spojte více videí do jednoho souboru",
+        "Úprava rychlosti: Změňte rychlost od 0,25x do 4,0x",
+        "Zvuk na video: Vytvořte video ze zvuku a obrázku obalu",
+        "Nahradit hudbu na pozadí: Nahraďte nebo smíchejte zvukovou stopu videa"
       ],
       "privacyNote": "Veškerý převod videa, zvuku a obrázků probíhá lokálně prostřednictvím dynamických knihoven FFmpeg. Nezávislý software; není spojen s oficiálním projektem FFmpeg."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "Profesionální sada nástrojů pro diagnostiku a řešení síťových problémů v Androidu.",
-      "description": "Diagnostikujte problémy s Wi-Fi a mobilní sítí během několika sekund díky vrstvené autodiagnostice jedním klepnutím, průběžným grafům Ping v reálném čase, porovnání DNS, Traceroute, skenování TCP portů, kontrolám HTTP/TLS a vyhledávání zařízení v síti LAN.",
+      "tagline": "Diagnostika jedním klepnutím · Síťové nástroje",
+      "description": "Diagnostika jedním klepnutím\nAutomaticky testuje fyzické připojení, kvalitu Wi-Fi, bránu, DNS, IPv4/IPv6, navázání spojení TCP a připojení HTTPS.\n\nSíťové nástroje\n• Test pingem · Vyhledávání DNS · Traceroute · Průběžné sledování trasy (MTR)\n• Skenování portů · HTTPS / TLS · Šifrované DNS: DoH / DoT · Zjištění MTU trasy\n• Analyzátor kanálů Wi-Fi · Vyhledávání zařízení v LAN · Test rychlosti\n\nZobrazte okolní přístupové body a využití kanálů. Výsledky skenování závisí na oprávněních a omezeních skenování v Androidu.\n\nHistorie a protokoly · Předvolby cílů diagnostiky · Maskování citlivých údajů",
       "features": [
-        "Vrstvená automatická diagnostika síťových chyb jedním klepnutím",
-        "Průběžný Ping v reálném čase s interaktivními grafy latence",
-        "Porovnání překladu DNS, Traceroute a skener TCP portů",
-        "Kontrola certifikátů HTTP/TLS a měření doby odezvy",
-        "Analýza signálu Wi-Fi a skener zařízení v místní síti (LAN)"
+        "Test pingem · Vyhledávání DNS · Traceroute · Průběžné sledování trasy (MTR)",
+        "Skenování portů · HTTPS / TLS · Šifrované DNS: DoH / DoT · Zjištění MTU trasy",
+        "Analyzátor kanálů Wi-Fi · Vyhledávání zařízení v LAN · Test rychlosti"
       ],
       "privacyNote": "Síťové testy spouštíte pouze vy a běží přímo z vašeho zařízení. Diagnostické protokoly zůstávají v zařízení, dokud je ručně neexportujete nebo nesdílíte."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "Soukromý, 100% lokální kompresor PDF a kompletní editor PDF.",
-      "description": "Komprimujte PDF na cílovou velikost nebo dávkově, slučujte, rozdělujte, extrahujte a organizujte stránky, převádějte obrázky do PDF nebo PDF do obrázků, chraňte heslem, odemykejte, přidávejte vodoznaky či čísla stránek a odstraňujte metadata — vše offline.",
+      "name": "Komprese PDF a PDF nástroje",
+      "tagline": "Zmenšete velikost souborů PDF při zachování ostrého textu",
+      "description": "Komprese PDF a PDF nástroje\nZmenšete velikost souborů PDF při zachování ostrého textu\n\nVaše soubory PDF se zpracovávají výhradně lokálně v zařízení a nikdy se nenahrávají na naše servery.\n\n• Komprimovat PDF — Chytře zmenšete velikost PDF\n• Hromadná komprese — Komprimujte více PDF postupně\n• Sloučit PDF — Spojte více PDF do jednoho\n• Rozdělit PDF — Rozdělte podle rozsahů stránek\n• Extrahovat stránky — Vytvořte PDF z vybraných stránek\n• Uspořádat — Seřadit, otočit, duplikovat\n• Obrázek → PDF — Převeďte fotky do PDF\n• PDF → Obrázek — Exportujte stránky jako JPG nebo PNG\n• Extrahovat obrázky — Uložte vložené obrázky z PDF\n• Zamknout — Zašifrujte PDF heslem\n• Odemknout — Odeberte známé heslo\n• Vodoznak — Přidejte textový nebo obrázkový znak\n• Čísla stránek — Přehledně očíslujte každou stránku\n• Odebrat metadata — Zkontrolujte a vyčistěte PDF tagy\n\nDokumenty zůstávají ve vašem zařízení. Všechny nástroje PDF a obrázků fungují offline.",
       "features": [
-        "Chytrá komprese PDF s cílovou velikostí souboru a dávkovým režimem",
-        "Slučování, rozdělování, extrakce, změna pořadí a mazání stránek PDF",
-        "Obrázek do PDF, PDF do obrázku a extrakce vložených obrázků",
-        "Ochrana heslem, odemknutí, vodoznak a číslování stránek",
-        "Odstranění citlivých metadat PDF se 100% lokálním zpracováním"
+        "Komprimovat PDF — Chytře zmenšete velikost PDF",
+        "Hromadná komprese — Komprimujte více PDF postupně",
+        "Sloučit PDF — Spojte více PDF do jednoho",
+        "Rozdělit PDF — Rozdělte podle rozsahů stránek",
+        "Extrahovat stránky — Vytvořte PDF z vybraných stránek",
+        "Uspořádat — Seřadit, otočit, duplikovat",
+        "Obrázek → PDF — Převeďte fotky do PDF",
+        "PDF → Obrázek — Exportujte stránky jako JPG nebo PNG"
       ],
       "privacyNote": "Vaše soubory PDF a obrázky jsou zpracovávány výhradně na vašem zařízení Android a nikdy se nenahrávají na žádný vývojářský server."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "Komprimujte, měňte velikost a převádějte fotografie offline bez nahrávání.",
-      "description": "Zmenšete velikost souborů fotografií při zachování vizuální kvality, změňte rozměry nebo převádějte mezi formáty JPEG, PNG a WebP zcela offline, aby vaše osobní fotografie nikdy neopustily zařízení.",
+      "name": "Komprese a zmenšení fotek",
+      "tagline": "Komprimujte fotky, měňte jejich velikost a formát a šetřete místo.",
+      "description": "Ukládejte a sdílejte fotky snadněji s Komprese a zmenšení fotek.\n\n• Nastavte kvalitu komprese.\n• Zvolte cílovou velikost souboru v KB nebo MB.\n• Měňte rozměry nebo měřítko v procentech.\n• Zpracujte více vybraných fotek.\n• Převádějte do JPEG, PNG, WebP a dalších dostupných formátů.\n• Prohlédněte si náhled výsledků a historii.\n\nFotky se zpracovávají na vašem zařízení. Pro statické obrázky; pokročilé formáty závisejí na verzi Androidu a zařízení. Cílová velikost může snížit rozlišení. Výsledky se liší podle obrázku a nastavení.\n\nObsahuje reklamy, analýzu používání a hlášení pádů. Účet není nutný.\n\nKontakt: anheiyouxia@gmail.com",
       "features": [
-        "Rychlá jednotlivá i dávková komprese fotografií s kontrolou kvality",
-        "Změna velikosti fotografií podle vlastních rozměrů nebo procent",
-        "Převod formátů obrázků mezi JPEG, PNG a WebP",
-        "Náhled velikosti souboru před a po kompresi",
-        "100% offline zpracování bez nahrávání do cloudu"
+        "Nastavte kvalitu komprese.",
+        "Zvolte cílovou velikost souboru v KB nebo MB.",
+        "Měňte rozměry nebo měřítko v procentech.",
+        "Zpracujte více vybraných fotek.",
+        "Převádějte do JPEG, PNG, WebP a dalších dostupných formátů.",
+        "Prohlédněte si náhled výsledků a historii."
       ],
       "privacyNote": "Vybrané fotografie jsou komprimovány a zmenšovány lokálně v zařízení. Původní fotografie zůstávají nedotčeny, pokud se nerozhodnete je smazat."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "Zmenšete velikost video souborů lokálně při zachování soukromí vašich videí.",
-      "description": "Rychle komprimujte velká videa pro úsporu místa nebo snadné sdílení v komunikačních aplikacích. Upravte rozlišení, datový tok a předvolby kvality s rychlým kódováním přímo v zařízení.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "Komprese s předvolbami i vlastním rozlišením a datovým tokem",
         "Odhad velikosti výstupního souboru před kompresí",
@@ -162,43 +167,22 @@
       "privacyNote": "Komprese videa probíhá výhradně na vašem zařízení. Žádné video soubory ani miniatury nejsou nahrávány na vývojářské servery."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "Extrahujte čistý zvuk MP3 z jakéhokoli videa soukromě na svém zařízení.",
-      "description": "Proměňte videa ve vysoce kvalitní zvukové soubory MP3 během několika sekund. Vyberte datový tok, ořízněte zvukové úseky a uložte přímo do zařízení se 100% lokálním zpracováním.",
+      "name": "Video do MP3: extrakce zvuku",
+      "tagline": "Extrahujte, stříhejte a převádějte zvuk videí v zařízení.",
+      "description": "Extrahujte zvuk z videí uložených v zařízení a uložte ho ve formátu, který vám vyhovuje. Vyberte video, nastavte možnosti a během několika kroků vytvořte zvukový soubor.\n\n• Výstupní formáty: MP3, M4A, WAV, FLAC, OGG, OPUS a MKA. Původní zvukovou stopu můžete také přímo zkopírovat bez nového kódování. Data stopy se zachovají a výstupní kontejner závisí na jejím původním kódování.\n\n• Při převodu s novým kódováním nastavte datový tok (včetně 32, 48, 64 a 96 kb/s), vzorkovací frekvenci a mono nebo stereo zvuk.\n\n• Vyberte a vystřihněte požadovaný úsek. Při novém kódování můžete upravit hlasitost a přidat pozvolný náběh nebo doznění.\n\n• Prohlédněte si historii převodů a výsledné soubory uložte nebo sdílejte.\n\nVideo se převádí přímo ve vašem zařízení, takže ho kvůli převodu nemusíte nahrávat. Rozhraní je dostupné v několika jazycích.\n\nZačněte výběrem videa, zvolte formát a požadované nastavení a po dokončení převodu zvuk uložte.",
       "features": [
-        "Rychlá extrakce zvuku z videa do MP3",
-        "Přizpůsobitelný datový tok zvuku a možnosti kvality",
-        "Podpora video kontejnerů MP4, MKV, AVI, MOV a dalších",
-        "Přehledné, lehké rozhraní s okamžitým ukládáním",
-        "100% lokální zpracování — pro převod není potřeba internet"
+        "Při převodu s novým kódováním nastavte datový tok (včetně 32, 48, 64 a 96 kb/s), vzorkovací frekvenci a mono nebo stereo zvuk.",
+        "Vyberte a vystřihněte požadovaný úsek. Při novém kódování můžete upravit hlasitost a přidat pozvolný náběh nebo doznění.",
+        "Prohlédněte si historii převodů a výsledné soubory uložte nebo sdílejte."
       ],
       "privacyNote": "Extrakce zvuku běží zcela offline na vašem zařízení. Vaše video a audio soubory nikdy neopustí váš telefon."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "Překlad textu na obrazovce v reálném čase s offline, cloudovými a AI enginy.",
-      "description": "Překládejte text přímo na obrazovce ve hrách, komiksech, aplikacích a na webových stránkách pomocí plovoucí bubliny. Flexibilně přepínejte mezi 100% offline OCR/překladem v zařízení, cloudovými API a AI překladovými enginy.",
-      "features": [
-        "Plovoucí překrytí pro okamžitý překlad obrazovky v reálném čase",
-        "Flexibilní výběr enginu: Offline v zařízení, Cloud API nebo AI",
-        "Přesné rozpoznávání textu OCR v zařízení pro různé systémy písma",
-        "Režimy výběru oblasti a překladu celé obrazovky",
-        "Funguje plynule v aplikacích, hrách i prohlížečích"
-      ],
-      "privacyNote": "Snímání obrazovky probíhá pouze tehdy, když aktivně spustíte překlad. V offline režimu zůstává OCR i překlad 100% v zařízení; pokud zvolíte cloudové nebo AI enginy, je vybranému poskytovateli překladu odeslán pouze rozpoznaný text."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "Proměňte anglické domácí úkoly a texty ve videa MP4 pro společné čtení se zvýrazňováním slov.",
-      "description": "Vytvářejte poutavé anglické audio a MP4 videa pro společné čtení z jakéhokoli textu nebo domácího úkolu, včetně zvýrazňování slovo po slovu a opakování větu po větě pro efektivní procvičování jazyka.",
-      "features": [
-        "Převod anglických textů a domácích úkolů na MP4 videa pro společné čtení",
-        "Synchronizované zvýrazňování slovo po slovu ve stylu karaoke",
-        "Režim opakování větu po větě pro procvičování metody shadowing",
-        "Přizpůsobitelná rychlost řeči, pauzy a přehledný styl titulků",
-        "Lokální export MP4 videí pro snadné sdílení a offline studium"
-      ],
-      "privacyNote": "Zadaný text a vygenerovaná MP4 videa jsou uložena lokálně na vašem zařízení. Vývojářské servery neshromažďují žádné texty úkolů ani exportovaná videa."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

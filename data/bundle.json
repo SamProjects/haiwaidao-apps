@@ -1,1 +1,627 @@
-﻿{"site":{"brandName":"Haiwaidao Apps","developer":"SamGor","email":"anheiyouxia@gmail.com","githubRepo":"https://github.com/SamProjects/haiwaidao-apps","siteUrl":"https://samprojects.github.io/haiwaidao-apps/","defaultLang":"en","languages":[{"code":"en","label":"English","native":"English","rtl":false},{"code":"zh-CN","label":"Chinese (Simplified)","native":"简体中文","rtl":false},{"code":"zh-TW","label":"Chinese (Traditional)","native":"繁體中文","rtl":false},{"code":"zh-HK","label":"Chinese (Hong Kong)","native":"繁體中文（香港）","rtl":false},{"code":"ja","label":"Japanese","native":"日本語","rtl":false},{"code":"ko","label":"Korean","native":"한국어","rtl":false},{"code":"es","label":"Spanish","native":"Español","rtl":false},{"code":"pt","label":"Portuguese","native":"Português","rtl":false},{"code":"pt-BR","label":"Portuguese (Brazil)","native":"Português (Brasil)","rtl":false},{"code":"fr","label":"French","native":"Français","rtl":false},{"code":"de","label":"German","native":"Deutsch","rtl":false},{"code":"it","label":"Italian","native":"Italiano","rtl":false},{"code":"ru","label":"Russian","native":"Русский","rtl":false},{"code":"ar","label":"Arabic","native":"العربية","rtl":true},{"code":"hi","label":"Hindi","native":"हिन्दी","rtl":false},{"code":"bn","label":"Bengali","native":"বাংলা","rtl":false},{"code":"id","label":"Indonesian","native":"Bahasa Indonesia","rtl":false},{"code":"ms","label":"Malay","native":"Bahasa Melayu","rtl":false},{"code":"vi","label":"Vietnamese","native":"Tiếng Việt","rtl":false},{"code":"th","label":"Thai","native":"ไทย","rtl":false},{"code":"tr","label":"Turkish","native":"Türkçe","rtl":false},{"code":"pl","label":"Polish","native":"Polski","rtl":false},{"code":"nl","label":"Dutch","native":"Nederlands","rtl":false},{"code":"uk","label":"Ukrainian","native":"Українська","rtl":false},{"code":"sv","label":"Swedish","native":"Svenska","rtl":false},{"code":"nb","label":"Norwegian Bokmål","native":"Norsk bokmål","rtl":false},{"code":"da","label":"Danish","native":"Dansk","rtl":false},{"code":"fi","label":"Finnish","native":"Suomi","rtl":false},{"code":"cs","label":"Czech","native":"Čeština","rtl":false},{"code":"sk","label":"Slovak","native":"Slovenčina","rtl":false},{"code":"hu","label":"Hungarian","native":"Magyar","rtl":false},{"code":"ro","label":"Romanian","native":"Română","rtl":false},{"code":"bg","label":"Bulgarian","native":"Български","rtl":false},{"code":"el","label":"Greek","native":"Ελληνικά","rtl":false},{"code":"hr","label":"Croatian","native":"Hrvatski","rtl":false},{"code":"sr","label":"Serbian","native":"Српски","rtl":false},{"code":"sl","label":"Slovenian","native":"Slovenščina","rtl":false},{"code":"lt","label":"Lithuanian","native":"Lietuvių","rtl":false},{"code":"lv","label":"Latvian","native":"Latviešu","rtl":false},{"code":"et","label":"Estonian","native":"Eesti","rtl":false},{"code":"ca","label":"Catalan","native":"Català","rtl":false},{"code":"he","label":"Hebrew","native":"עברית","rtl":true},{"code":"fa","label":"Persian","native":"فارسی","rtl":true},{"code":"ur","label":"Urdu","native":"اردو","rtl":true},{"code":"ta","label":"Tamil","native":"தமிழ்","rtl":false},{"code":"te","label":"Telugu","native":"తెలుగు","rtl":false},{"code":"mr","label":"Marathi","native":"मराठी","rtl":false},{"code":"gu","label":"Gujarati","native":"ગુજરાતી","rtl":false},{"code":"kn","label":"Kannada","native":"ಕನ್ನಡ","rtl":false},{"code":"ml","label":"Malayalam","native":"മലയാളം","rtl":false},{"code":"pa","label":"Punjabi","native":"ਪੰਜਾਬੀ","rtl":false},{"code":"or","label":"Odia","native":"ଓଡ଼ିଆ","rtl":false},{"code":"ne","label":"Nepali","native":"नेपाली","rtl":false},{"code":"si","label":"Sinhala","native":"සිංහල","rtl":false},{"code":"fil","label":"Filipino","native":"Filipino","rtl":false},{"code":"my","label":"Burmese","native":"မြန်မာ","rtl":false},{"code":"km","label":"Khmer","native":"ខ្មែរ","rtl":false},{"code":"jv","label":"Javanese","native":"Basa Jawa","rtl":false},{"code":"su","label":"Sundanese","native":"Basa Sunda","rtl":false},{"code":"sw","label":"Swahili","native":"Kiswahili","rtl":false},{"code":"am","label":"Amharic","native":"አማርኛ","rtl":false},{"code":"ha","label":"Hausa","native":"Hausa","rtl":false},{"code":"yo","label":"Yoruba","native":"Yorùbá","rtl":false},{"code":"kk","label":"Kazakh","native":"Қазақша","rtl":false}],"categories":["all","media","documents","network","productivity","education"]},"apps":[{"slug":"ffmpegconver","packageId":"com.haiwaidao.ffmpegconver","version":"0.0.42","category":"media","accentColor":"#0ea5e9","icon":"assets/images/apps/ffmpegconver/icon.png","featureGraphic":"assets/images/apps/ffmpegconver/feature-graphic.png","screenshots":["assets/images/apps/ffmpegconver/screenshots/01.png","assets/images/apps/ffmpegconver/screenshots/02.png","assets/images/apps/ffmpegconver/screenshots/03.png","assets/images/apps/ffmpegconver/screenshots/04.png"],"fallbackGlyph":"FF","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-08-21","lastUpdated":"2026-09-15","permissions":["READ_MEDIA_VIDEO / READ_MEDIA_AUDIO / READ_MEDIA_IMAGES","INTERNET (Ads \u0026 Diagnostics only)","FOREGROUND_SERVICE (Long-running transcoding)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Analytics","Firebase Crashlytics"]},{"slug":"netdoctor","packageId":"com.haiwaidao.netdoctor","version":"0.0.7","category":"network","accentColor":"#10b981","icon":"assets/images/apps/netdoctor/icon.png","fallbackGlyph":"ND","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-10-07","lastUpdated":"2026-10-07","permissions":["INTERNET \u0026 ACCESS_NETWORK_STATE","ACCESS_WIFI_STATE","ACCESS_FINE_LOCATION (Optional, for Wi-Fi SSID/BSSID analysis on Android)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"pdfcompressor","packageId":"com.haiwaidao.pdfcompressor","version":"1.0.0","category":"documents","accentColor":"#ef4444","icon":"assets/images/apps/pdfcompressor/icon.png","featureGraphic":"assets/images/apps/pdfcompressor/feature-graphic.png","screenshots":["assets/images/apps/pdfcompressor/screenshots/01.png","assets/images/apps/pdfcompressor/screenshots/02.png","assets/images/apps/pdfcompressor/screenshots/03.png","assets/images/apps/pdfcompressor/screenshots/04.png","assets/images/apps/pdfcompressor/screenshots/05.png","assets/images/apps/pdfcompressor/screenshots/06.png"],"fallbackGlyph":"PDF","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-12-03","lastUpdated":"2026-12-03","permissions":["Storage Access Framework (User-selected PDFs \u0026 Images)","INTERNET (Ads \u0026 Diagnostics only)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"photocompressor","packageId":"com.aistudio.photocompressor.qrvmpx","version":"1.0","category":"media","accentColor":"#8b5cf6","icon":"assets/images/apps/photocompressor/icon.png","fallbackGlyph":"IMG","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-10-09","lastUpdated":"2026-10-09","permissions":["READ_MEDIA_IMAGES / Photo Picker","INTERNET (Ads \u0026 Diagnostics only)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"videocompressor","packageId":"com.haiwaidao.videocompressor","version":"0.0.10","category":"media","accentColor":"#f59e0b","icon":"assets/images/apps/videocompressor/icon.png","fallbackGlyph":"VC","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-09-16","lastUpdated":"2026-09-16","permissions":["READ_MEDIA_VIDEO / Photo Picker","FOREGROUND_SERVICE (Background video compression)","INTERNET (Ads \u0026 Diagnostics only)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"video2mp3","packageId":"com.aistudio.videotomp3.kxmpzq","version":"1.0","category":"media","accentColor":"#ec4899","icon":"assets/images/apps/video2mp3/icon.png","screenshots":["assets/images/apps/video2mp3/screenshots/01.png","assets/images/apps/video2mp3/screenshots/02.png","assets/images/apps/video2mp3/screenshots/03.png","assets/images/apps/video2mp3/screenshots/04.png","assets/images/apps/video2mp3/screenshots/05.png","assets/images/apps/video2mp3/screenshots/06.png"],"fallbackGlyph":"MP3","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-10-09","lastUpdated":"2026-10-09","permissions":["READ_MEDIA_VIDEO / Storage Access Framework","INTERNET (Ads \u0026 Diagnostics only)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"screentranslator","packageId":"com.haiwaidao.screentranslator","version":"0.0.1","category":"productivity","accentColor":"#06b6d4","icon":"assets/images/apps/screentranslator/icon.png","fallbackGlyph":"TR","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-10-22","lastUpdated":"2026-10-22","permissions":["SYSTEM_ALERT_WINDOW (Floating translation overlay)","MediaProjection / Screen Capture (Only when user triggers translation)","INTERNET (Optional, when Cloud API or AI translation engine is selected)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]},{"slug":"readalongvideo","packageId":"com.haiwaidao.readalongvideo","version":"0.0.1","category":"education","accentColor":"#6366f1","icon":"assets/images/apps/readalongvideo/icon.png","fallbackGlyph":"RA","onDevice":true,"playStoreUrl":"","effectiveDate":"2026-11-02","lastUpdated":"2026-11-02","permissions":["READ_MEDIA_VIDEO / Storage Access Framework (Export MP4 \u0026 audio)","INTERNET (Optional TTS voices \u0026 Ads/Diagnostics)"],"thirdPartySdks":["Google Mobile Ads (AdMob)","Google UMP","Firebase Crashlytics"]}]}
+{
+  "site": {
+    "brandName": "Haiwaidao Apps",
+    "developer": "SamGor",
+    "email": "anheiyouxia@gmail.com",
+    "githubRepo": "https://github.com/SamProjects/haiwaidao-apps",
+    "siteUrl": "https://samprojects.github.io/haiwaidao-apps/",
+    "defaultLang": "en",
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "native": "English",
+        "rtl": false
+      },
+      {
+        "code": "zh-CN",
+        "label": "Chinese (Simplified)",
+        "native": "简体中文",
+        "rtl": false
+      },
+      {
+        "code": "zh-TW",
+        "label": "Chinese (Traditional)",
+        "native": "繁體中文",
+        "rtl": false
+      },
+      {
+        "code": "zh-HK",
+        "label": "Chinese (Hong Kong)",
+        "native": "繁體中文（香港）",
+        "rtl": false
+      },
+      {
+        "code": "ja",
+        "label": "Japanese",
+        "native": "日本語",
+        "rtl": false
+      },
+      {
+        "code": "ko",
+        "label": "Korean",
+        "native": "한국어",
+        "rtl": false
+      },
+      {
+        "code": "es",
+        "label": "Spanish",
+        "native": "Español",
+        "rtl": false
+      },
+      {
+        "code": "pt",
+        "label": "Portuguese",
+        "native": "Português",
+        "rtl": false
+      },
+      {
+        "code": "pt-BR",
+        "label": "Portuguese (Brazil)",
+        "native": "Português (Brasil)",
+        "rtl": false
+      },
+      {
+        "code": "fr",
+        "label": "French",
+        "native": "Français",
+        "rtl": false
+      },
+      {
+        "code": "de",
+        "label": "German",
+        "native": "Deutsch",
+        "rtl": false
+      },
+      {
+        "code": "it",
+        "label": "Italian",
+        "native": "Italiano",
+        "rtl": false
+      },
+      {
+        "code": "ru",
+        "label": "Russian",
+        "native": "Русский",
+        "rtl": false
+      },
+      {
+        "code": "ar",
+        "label": "Arabic",
+        "native": "العربية",
+        "rtl": true
+      },
+      {
+        "code": "hi",
+        "label": "Hindi",
+        "native": "हिन्दी",
+        "rtl": false
+      },
+      {
+        "code": "bn",
+        "label": "Bengali",
+        "native": "বাংলা",
+        "rtl": false
+      },
+      {
+        "code": "id",
+        "label": "Indonesian",
+        "native": "Bahasa Indonesia",
+        "rtl": false
+      },
+      {
+        "code": "ms",
+        "label": "Malay",
+        "native": "Bahasa Melayu",
+        "rtl": false
+      },
+      {
+        "code": "vi",
+        "label": "Vietnamese",
+        "native": "Tiếng Việt",
+        "rtl": false
+      },
+      {
+        "code": "th",
+        "label": "Thai",
+        "native": "ไทย",
+        "rtl": false
+      },
+      {
+        "code": "tr",
+        "label": "Turkish",
+        "native": "Türkçe",
+        "rtl": false
+      },
+      {
+        "code": "pl",
+        "label": "Polish",
+        "native": "Polski",
+        "rtl": false
+      },
+      {
+        "code": "nl",
+        "label": "Dutch",
+        "native": "Nederlands",
+        "rtl": false
+      },
+      {
+        "code": "uk",
+        "label": "Ukrainian",
+        "native": "Українська",
+        "rtl": false
+      },
+      {
+        "code": "sv",
+        "label": "Swedish",
+        "native": "Svenska",
+        "rtl": false
+      },
+      {
+        "code": "nb",
+        "label": "Norwegian Bokmål",
+        "native": "Norsk bokmål",
+        "rtl": false
+      },
+      {
+        "code": "da",
+        "label": "Danish",
+        "native": "Dansk",
+        "rtl": false
+      },
+      {
+        "code": "fi",
+        "label": "Finnish",
+        "native": "Suomi",
+        "rtl": false
+      },
+      {
+        "code": "cs",
+        "label": "Czech",
+        "native": "Čeština",
+        "rtl": false
+      },
+      {
+        "code": "sk",
+        "label": "Slovak",
+        "native": "Slovenčina",
+        "rtl": false
+      },
+      {
+        "code": "hu",
+        "label": "Hungarian",
+        "native": "Magyar",
+        "rtl": false
+      },
+      {
+        "code": "ro",
+        "label": "Romanian",
+        "native": "Română",
+        "rtl": false
+      },
+      {
+        "code": "bg",
+        "label": "Bulgarian",
+        "native": "Български",
+        "rtl": false
+      },
+      {
+        "code": "el",
+        "label": "Greek",
+        "native": "Ελληνικά",
+        "rtl": false
+      },
+      {
+        "code": "hr",
+        "label": "Croatian",
+        "native": "Hrvatski",
+        "rtl": false
+      },
+      {
+        "code": "sr",
+        "label": "Serbian",
+        "native": "Српски",
+        "rtl": false
+      },
+      {
+        "code": "sl",
+        "label": "Slovenian",
+        "native": "Slovenščina",
+        "rtl": false
+      },
+      {
+        "code": "lt",
+        "label": "Lithuanian",
+        "native": "Lietuvių",
+        "rtl": false
+      },
+      {
+        "code": "lv",
+        "label": "Latvian",
+        "native": "Latviešu",
+        "rtl": false
+      },
+      {
+        "code": "et",
+        "label": "Estonian",
+        "native": "Eesti",
+        "rtl": false
+      },
+      {
+        "code": "ca",
+        "label": "Catalan",
+        "native": "Català",
+        "rtl": false
+      },
+      {
+        "code": "he",
+        "label": "Hebrew",
+        "native": "עברית",
+        "rtl": true
+      },
+      {
+        "code": "fa",
+        "label": "Persian",
+        "native": "فارسی",
+        "rtl": true
+      },
+      {
+        "code": "ur",
+        "label": "Urdu",
+        "native": "اردو",
+        "rtl": true
+      },
+      {
+        "code": "ta",
+        "label": "Tamil",
+        "native": "தமிழ்",
+        "rtl": false
+      },
+      {
+        "code": "te",
+        "label": "Telugu",
+        "native": "తెలుగు",
+        "rtl": false
+      },
+      {
+        "code": "mr",
+        "label": "Marathi",
+        "native": "मराठी",
+        "rtl": false
+      },
+      {
+        "code": "gu",
+        "label": "Gujarati",
+        "native": "ગુજરાતી",
+        "rtl": false
+      },
+      {
+        "code": "kn",
+        "label": "Kannada",
+        "native": "ಕನ್ನಡ",
+        "rtl": false
+      },
+      {
+        "code": "ml",
+        "label": "Malayalam",
+        "native": "മലയാളം",
+        "rtl": false
+      },
+      {
+        "code": "pa",
+        "label": "Punjabi",
+        "native": "ਪੰਜਾਬੀ",
+        "rtl": false
+      },
+      {
+        "code": "or",
+        "label": "Odia",
+        "native": "ଓଡ଼ିଆ",
+        "rtl": false
+      },
+      {
+        "code": "ne",
+        "label": "Nepali",
+        "native": "नेपाली",
+        "rtl": false
+      },
+      {
+        "code": "si",
+        "label": "Sinhala",
+        "native": "සිංහල",
+        "rtl": false
+      },
+      {
+        "code": "fil",
+        "label": "Filipino",
+        "native": "Filipino",
+        "rtl": false
+      },
+      {
+        "code": "my",
+        "label": "Burmese",
+        "native": "မြန်မာ",
+        "rtl": false
+      },
+      {
+        "code": "km",
+        "label": "Khmer",
+        "native": "ខ្មែរ",
+        "rtl": false
+      },
+      {
+        "code": "jv",
+        "label": "Javanese",
+        "native": "Basa Jawa",
+        "rtl": false
+      },
+      {
+        "code": "su",
+        "label": "Sundanese",
+        "native": "Basa Sunda",
+        "rtl": false
+      },
+      {
+        "code": "sw",
+        "label": "Swahili",
+        "native": "Kiswahili",
+        "rtl": false
+      },
+      {
+        "code": "am",
+        "label": "Amharic",
+        "native": "አማርኛ",
+        "rtl": false
+      },
+      {
+        "code": "ha",
+        "label": "Hausa",
+        "native": "Hausa",
+        "rtl": false
+      },
+      {
+        "code": "yo",
+        "label": "Yoruba",
+        "native": "Yorùbá",
+        "rtl": false
+      },
+      {
+        "code": "kk",
+        "label": "Kazakh",
+        "native": "Қазақша",
+        "rtl": false
+      }
+    ],
+    "categories": [
+      "all",
+      "media",
+      "documents",
+      "network",
+      "productivity",
+      "education"
+    ]
+  },
+  "apps": [
+    {
+      "slug": "ffmpegconver",
+      "packageId": "com.haiwaidao.ffmpegconver",
+      "category": "media",
+      "accentColor": "#0284c7",
+      "fallbackGlyph": "FF",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "READ_MEDIA_VIDEO / READ_MEDIA_AUDIO / READ_MEDIA_IMAGES — Select local media files for on-device transcoding",
+        "FOREGROUND_SERVICE — Keep long-running video/audio processing active reliably",
+        "INTERNET — Used only for Google Mobile Ads, consent management, and anonymous crash/analytics diagnostics"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Google Play Billing (Pro Lifetime)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/ffmpegconver/icon.png",
+      "featureGraphic": "assets/images/apps/ffmpegconver/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/ffmpegconver/screenshots/01.png",
+        "assets/images/apps/ffmpegconver/screenshots/02.png",
+        "assets/images/apps/ffmpegconver/screenshots/03.png",
+        "assets/images/apps/ffmpegconver/screenshots/04.png",
+        "assets/images/apps/ffmpegconver/screenshots/05.png",
+        "assets/images/apps/ffmpegconver/screenshots/06.png",
+        "assets/images/apps/ffmpegconver/screenshots/07.png",
+        "assets/images/apps/ffmpegconver/screenshots/08.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.ffmpegconver",
+      "languagesCount": 62
+    },
+    {
+      "slug": "netdoctor",
+      "packageId": "com.haiwaidao.netdoctor",
+      "category": "network",
+      "accentColor": "#0d9488",
+      "fallbackGlyph": "ND",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE — Run Ping, DNS, Traceroute, MTR, Port Scan, DoH/DoT, and speed diagnostics",
+        "ACCESS_FINE_LOCATION (Optional) — Required by Android OS solely to scan nearby Wi-Fi access points and channel congestion; location is never uploaded or stored externally"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/netdoctor/icon.png",
+      "featureGraphic": "assets/images/apps/netdoctor/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/netdoctor/screenshots/01.png",
+        "assets/images/apps/netdoctor/screenshots/02.png",
+        "assets/images/apps/netdoctor/screenshots/03.png",
+        "assets/images/apps/netdoctor/screenshots/04.png",
+        "assets/images/apps/netdoctor/screenshots/05.png",
+        "assets/images/apps/netdoctor/screenshots/06.png",
+        "assets/images/apps/netdoctor/screenshots/07.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.netdoctor",
+      "languagesCount": 56
+    },
+    {
+      "slug": "pdfcompressor",
+      "packageId": "com.haiwaidao.pdfcompressor",
+      "category": "documents",
+      "accentColor": "#dc2626",
+      "fallbackGlyph": "PDF",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE / Storage Access Framework — Open and save PDF documents and images locally on your device",
+        "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/pdfcompressor/icon.png",
+      "featureGraphic": "assets/images/apps/pdfcompressor/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/pdfcompressor/screenshots/01.png",
+        "assets/images/apps/pdfcompressor/screenshots/02.png",
+        "assets/images/apps/pdfcompressor/screenshots/03.png",
+        "assets/images/apps/pdfcompressor/screenshots/04.png",
+        "assets/images/apps/pdfcompressor/screenshots/05.png",
+        "assets/images/apps/pdfcompressor/screenshots/06.png",
+        "assets/images/apps/pdfcompressor/screenshots/07.png",
+        "assets/images/apps/pdfcompressor/screenshots/08.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.pdfcompressor",
+      "languagesCount": 63
+    },
+    {
+      "slug": "photocompressor",
+      "packageId": "com.haiwaidao.photocompressor",
+      "category": "media",
+      "accentColor": "#2563eb",
+      "fallbackGlyph": "PC",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "READ_MEDIA_IMAGES — Select photos from your device for local compression, resizing, and format conversion",
+        "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/photocompressor/icon.png",
+      "featureGraphic": "assets/images/apps/photocompressor/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/photocompressor/screenshots/01.png",
+        "assets/images/apps/photocompressor/screenshots/02.png",
+        "assets/images/apps/photocompressor/screenshots/03.png",
+        "assets/images/apps/photocompressor/screenshots/04.png",
+        "assets/images/apps/photocompressor/screenshots/05.png",
+        "assets/images/apps/photocompressor/screenshots/06.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.photocompressor",
+      "languagesCount": 52
+    },
+    {
+      "slug": "video2mp3",
+      "packageId": "com.haiwaidao.video2mp3",
+      "category": "media",
+      "accentColor": "#d97706",
+      "fallbackGlyph": "MP3",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "READ_MEDIA_VIDEO / READ_MEDIA_AUDIO — Select local videos and save extracted audio tracks on your device",
+        "FOREGROUND_SERVICE — Keep audio extraction running reliably in the background",
+        "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/video2mp3/icon.png",
+      "featureGraphic": "assets/images/apps/video2mp3/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/video2mp3/screenshots/01.png",
+        "assets/images/apps/video2mp3/screenshots/02.png",
+        "assets/images/apps/video2mp3/screenshots/03.png",
+        "assets/images/apps/video2mp3/screenshots/04.png",
+        "assets/images/apps/video2mp3/screenshots/05.png",
+        "assets/images/apps/video2mp3/screenshots/06.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.video2mp3",
+      "languagesCount": 55
+    },
+    {
+      "slug": "videocompressor",
+      "packageId": "com.haiwaidao.videocompressor",
+      "category": "media",
+      "accentColor": "#059669",
+      "fallbackGlyph": "VC",
+      "onDevice": true,
+      "effectiveDate": "2026-08-21",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "READ_MEDIA_VIDEO — Select local videos for on-device compression, trimming, and resolution scaling",
+        "FOREGROUND_SERVICE — Keep video compression running reliably in the background",
+        "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+      ],
+      "thirdPartySdks": [
+        "Google Mobile Ads (AdMob)",
+        "Google User Messaging Platform (UMP)",
+        "Firebase Analytics & Crashlytics"
+      ],
+      "icon": "assets/images/apps/videocompressor/icon.png",
+      "featureGraphic": "assets/images/apps/videocompressor/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/videocompressor/screenshots/01.png",
+        "assets/images/apps/videocompressor/screenshots/02.png",
+        "assets/images/apps/videocompressor/screenshots/03.png",
+        "assets/images/apps/videocompressor/screenshots/04.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.videocompressor",
+      "languagesCount": 15
+    },
+    {
+      "slug": "mijiajikehub",
+      "packageId": "com.haiwaidao.mijiajikehub",
+      "category": "smarthome",
+      "accentColor": "#ea580c",
+      "fallbackGlyph": "HUB",
+      "onDevice": true,
+      "effectiveDate": "2026-12-01",
+      "lastUpdated": "2026-12-16",
+      "permissions": [
+        "INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE — Connect directly to your local Mijia Hub over home LAN via encrypted WebSocket (secp256k1 ECJPAKE + AES-128-GCM)",
+        "FOREGROUND_SERVICE — Maintain stable LAN keep-alive heartbeat (25s) while editing or debugging automation rules"
+      ],
+      "thirdPartySdks": [
+        "No third-party cloud relay servers",
+        "Optional user-configured AI API endpoint (only when explicitly enabled by the user with their own API key)"
+      ],
+      "icon": "assets/images/apps/mijiajikehub/icon.png",
+      "featureGraphic": "assets/images/apps/mijiajikehub/feature-graphic.png",
+      "screenshots": [
+        "assets/images/apps/mijiajikehub/screenshots/01.png",
+        "assets/images/apps/mijiajikehub/screenshots/02.png",
+        "assets/images/apps/mijiajikehub/screenshots/03.png",
+        "assets/images/apps/mijiajikehub/screenshots/04.png"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.mijiajikehub",
+      "languagesCount": 3
+    }
+  ]
+}

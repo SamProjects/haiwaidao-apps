@@ -40,7 +40,8 @@
     "documents": "מסמכים ו-PDF",
     "network": "כלי רשת",
     "productivity": "פרודוקטיביות",
-    "education": "חינוך"
+    "education": "חינוך",
+    "smarthome": "Smart Home"
   },
   "detail": {
     "backHome": "→ חזרה לכל האפליקציות",
@@ -97,61 +98,65 @@
   },
   "apps": {
     "ffmpegconver": {
-      "name": "Media Transcoder (FFmpeg)",
-      "tagline": "ממיר אודיו ווידאו מקומי הכל-באחד עם שורת פקודה מותאמת של FFmpeg.",
-      "description": "מופעל על ידי ffmpeg-kit-next, כלי Android רב-תכליתי זה מאפשר להמיר, לדחוס, לחלץ אודיו, לשנות מהירות, למזג קטעים ולהריץ פקודות FFmpeg מותאמות אישית באופן לא מקוון לחלוטין במכשיר שלך.",
+      "name": "FFmpeg ממיר מדיה",
+      "tagline": "המרת וידאו, דחיסה וחילוץ שמע באמצעות FFmpeg.",
+      "description": "המרת סרטונים, הקטנת קבצים וחילוץ רצועות שמע במקום אחד.\n\n• המרת וידאו: MP4, MKV, MOV, AVI, WebM, FLV, GIF\n• דחיסת וידאו: הקטנת הגודל תוך שמירה על האיכות\n• המרת וידאו לשמע: MP3, AAC, FLAC, WAV\n• מיזוג סרטונים: שילוב של כמה סרטונים בקובץ אחד\n• שינוי מהירות: שינוי המהירות מ־0.25x עד 4.0x\n• יצירת וידאו מאודיו: יצירת סרטון משמע ומתמונת עטיפה\n• החלפת מוזיקת רקע: החלפה או שילוב של רצועת שמע בסרטון\n\nאפשר להשתמש בכלים החיוניים בחינם. Pro לצמיתות פותח תהליכי עבודה מתקדמים ומסיר פרסומות. צפו בפרסומת מזכה עד סופה כדי לקבל נקודות. צברו 30 נקודות והמירו אותן לשעת שימוש במצב שורת הפקודה.\n\nמדיניות פרטיות\nהאפליקציה מעבדת באופן מקומי במכשיר את קובצי המדיה שבחרת ואינה מעלה תוכן מדיה לשרתים של המפתח. האפליקציה כוללת את Google Mobile Ads; עיבוד נתוני הפרסום כפוף למדיניות של Google ולבחירות ההסכמה שלך. לפרטים המלאים, לנהלי הנתונים ולפרטי יצירת הקשר, יש לעיין במדיניות המקוונת.\n\nהודעת סימן מסחרי ואי־שיוך\nהאפליקציה הזו פותחה באופן עצמאי, היא אינה מוצר FFmpeg רשמי ואינה מאושרת או ממומנת על ידי מתחזקי FFmpeg. FFmpeg הוא סימן מסחרי של Fabrice Bellard. סימנים מסחריים אחרים שייכים לבעליהם.",
       "features": [
-        "המרה בין MP4, MKV, MOV, WebM, MP3, AAC, FLAC, WAV ועוד",
-        "דחיסת וידאו, שינוי מהירות, מיזוג וערבול מוזיקת רקע",
-        "מצב שורת פקודה מותאם של FFmpeg מובנה עם תבניות לשימוש חוזר",
-        "100% עיבוד מקומי במכשיר — קובצי מדיה לעולם לא עוזבים את הטלפון",
-        "היסטוריית עיבוד וניהול גמיש של תיקיות פלט"
+        "המרת וידאו: MP4, MKV, MOV, AVI, WebM, FLV, GIF",
+        "דחיסת וידאו: הקטנת הגודל תוך שמירה על האיכות",
+        "המרת וידאו לשמע: MP3, AAC, FLAC, WAV",
+        "מיזוג סרטונים: שילוב של כמה סרטונים בקובץ אחד",
+        "שינוי מהירות: שינוי המהירות מ־0.25x עד 4.0x",
+        "יצירת וידאו מאודיו: יצירת סרטון משמע ומתמונת עטיפה",
+        "החלפת מוזיקת רקע: החלפה או שילוב של רצועת שמע בסרטון"
       ],
       "privacyNote": "כל המרת הווידאו, האודיו והתמונות מתבצעת מקומית באמצעות ספריות דינמיות של FFmpeg. תוכנה עצמאית; אינה קשורה לפרויקט FFmpeg הרשמי."
     },
     "netdoctor": {
       "name": "NetDoctor",
-      "tagline": "ערכת כלים מקצועית לאבחון רשת ופתרון תקלות ל-Android.",
-      "description": "אבחן בעיות Wi-Fi ורשת סלולרית בשניות עם אבחון אוטומטי רב-שכבתי בהקשה אחת, גרפי Ping רציפים בזמן אמת, השוואת DNS, Traceroute, סריקת פורטים TCP, בדיקות HTTP/TLS וגילוי מכשירים ב-LAN.",
+      "tagline": "One-Click Diagnostic · Network Toolkit",
+      "description": "One-Click Diagnostic\nAutomatically tests physical link, Wi-Fi quality, gateway, DNS, IPv4/IPv6, TCP handshake, and HTTPS connectivity.\n\nNetwork Toolkit\n• Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)\n• Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery\n• Wi-Fi channel analyzer · LAN Discovery · Speed test\n\nInspect nearby access points and channel usage. Scan results depend on permissions and Android scan limits.\n\nHistory & Logs · Diagnostic Target Presets · Privacy Masking",
       "features": [
-        "אבחון תקלות רשת אוטומטי רב-שכבתי בהקשה אחת",
-        "Ping רציף בזמן אמת עם גרפי השהיה אינטראקטיביים",
-        "השוואת פענוח DNS, Traceroute וסורק פורטים TCP",
-        "בדיקת תעודות HTTP/TLS ומדידת זמני תגובה",
-        "ניתוח אות Wi-Fi וסורק מכשירים ברשת המקומית (LAN)"
+        "Ping Test · DNS Lookup · Traceroute · Continuous route monitoring (MTR)",
+        "Port Scan · HTTPS / TLS · Encrypted DNS: DoH / DoT · Path MTU discovery",
+        "Wi-Fi channel analyzer · LAN Discovery · Speed test"
       ],
       "privacyNote": "בדיקות הרשת מופעלות רק על ידך ורצות ישירות מהמכשיר שלך. יומני האבחון נשארים במכשיר שלך אלא אם תייצא או תשתף אותם ידנית."
     },
     "pdfcompressor": {
-      "name": "PDF Compressor & Toolkit",
-      "tagline": "דוחס PDF פרטי, 100% במכשיר, ועורך PDF מלא.",
-      "description": "דחוס קובצי PDF לגודל יעד או באצווה, מזג, פצל, חלץ וארגן עמודים, המר תמונה ל-PDF או PDF לתמונה, הגן בסיסמה, פתח נעילה, הוסף סימני מים או מספרי עמודים והסר מטא-דאטה — הכל במצב לא מקוון.",
+      "name": "דוחס PDF & כלי PDF",
+      "tagline": "הקטן את גודל קובץ ה-PDF תוך שמירה על טקסט חד",
+      "description": "דוחס PDF & כלי PDF\nהקטן את גודל קובץ ה-PDF תוך שמירה על טקסט חד\n\nקובצי ה-PDF שלך מעובדים באופן מקומי במכשיר ולעולם אינם מועלים לשרתים שלנו.\n\n• דחיסת PDF — הקטנת גודל PDF בצורה חכמה\n• דחיסה מרובה — דחיסת מספר קובצי PDF ברצף\n• מיזוג PDF — איחוד מספר קובצי PDF\n• פיצול PDF — פיצול לפי טווחי עמודים\n• חילוץ עמודים — בחירת עמודים ל-PDF חדש\n• ארגון עמודים — סידור מחדש, סיבוב, שכפול\n• תמונה → PDF — המרת תמונות ל-PDF\n• PDF → תמונה — ייצוא עמודים כ-JPG או PNG\n• חילוץ תמונות — שמירת תמונות מוטמעות מ-PDF\n• הגנה — הצפנת PDF באמצעות סיסמה\n• ביטול נעילה — הסרת סיסמה ידועה\n• סימן מים — הוספת חותמת טקסט או תמונה\n• מספרי עמודים — מספור מסודר לכל עמוד\n• הסרת מטא-נתונים — בדיקה & מחיקת תגיות PDF\n\nהמסמכים שלך נשארים במכשיר. כל כלי ה-PDF והתמונות פועלים ללא אינטרנט.",
       "features": [
-        "דחיסת PDF חכמה עם גודל קובץ יעד ומצב אצווה",
-        "מיזוג, פיצול, חילוץ, סידור מחדש ומחיקת עמודי PDF",
-        "תמונה ל-PDF, PDF לתמונה וחילוץ תמונות מוטמעות",
-        "הגנה בסיסמה, פתיחת נעילה, סימני מים ומספור עמודים",
-        "הסרת מטא-דאטה רגיש מ-PDF עם 100% עיבוד מקומי"
+        "דחיסת PDF — הקטנת גודל PDF בצורה חכמה",
+        "דחיסה מרובה — דחיסת מספר קובצי PDF ברצף",
+        "מיזוג PDF — איחוד מספר קובצי PDF",
+        "פיצול PDF — פיצול לפי טווחי עמודים",
+        "חילוץ עמודים — בחירת עמודים ל-PDF חדש",
+        "ארגון עמודים — סידור מחדש, סיבוב, שכפול",
+        "תמונה → PDF — המרת תמונות ל-PDF",
+        "PDF → תמונה — ייצוא עמודים כ-JPG או PNG"
       ],
       "privacyNote": "קובצי ה-PDF והתמונות שלך מעובדים אך ורק במכשיר ה-Android שלך ולעולם אינם מועלים לשרת מפתח כלשהו."
     },
     "photocompressor": {
-      "name": "Photo Compressor",
-      "tagline": "דחוס, שנה גודל והמר תמונות במצב לא מקוון ללא העלאות.",
-      "description": "הקטן את גודל קובצי התמונות תוך שמירה על איכות חזותית, שנה ממדים או המר בין פורמטי JPEG, PNG ו-WebP באופן לא מקוון לחלוטין כך שהתמונות האישיות שלך לעולם לא יעזבו את המכשיר.",
+      "name": "דחיסת תמונות ושינוי גודל",
+      "tagline": "דחסו תמונות, שנו גודל והמירו פורמטים כדי לחסוך מקום אחסון.",
+      "description": "שמרו ושתפו תמונות בקלות עם דחיסת תמונות ושינוי גודל.\n\n• התאימו את איכות הדחיסה.\n• בחרו גודל קובץ יעד ב־KB או MB.\n• שנו גודל לפי מידות או אחוזים.\n• עבדו מספר תמונות נבחרות יחד.\n• המירו ל־JPEG, PNG, WebP ולפורמטים זמינים נוספים.\n• צפו בתצוגה מקדימה ובהיסטוריית הדחיסה.\n\nהתמונות מעובדות במכשיר שלכם. מיועד לתמונות סטטיות; תמיכה בפורמטים מתקדמים תלויה בגרסת Android ובמכשיר. גודל היעד עשוי להפחית רזולוציה. התוצאות משתנות לפי התמונה וההגדרות.\n\nכולל מודעות, ניתוח שימוש ודיווח קריסות. אין צורך בחשבון.\n\nיצירת קשר: anheiyouxia@gmail.com",
       "features": [
-        "דחיסה מהירה של תמונה בודדת או אצווה עם בקרת איכות",
-        "שינוי גודל תמונות לפי ממדים מותאמים או אחוזים",
-        "המרת פורמטי תמונה בין JPEG, PNG ו-WebP",
-        "תצוגה מקדימה של גודל הקובץ לפני ואחרי",
-        "100% עיבוד לא מקוון ללא שום העלאה לענן"
+        "התאימו את איכות הדחיסה.",
+        "בחרו גודל קובץ יעד ב־KB או MB.",
+        "שנו גודל לפי מידות או אחוזים.",
+        "עבדו מספר תמונות נבחרות יחד.",
+        "המירו ל־JPEG, PNG, WebP ולפורמטים זמינים נוספים.",
+        "צפו בתצוגה מקדימה ובהיסטוריית הדחיסה."
       ],
       "privacyNote": "תמונות נבחרות נדחסות וגודלן משתנה מקומית במכשיר שלך. התמונות המקוריות נשארות ללא שינוי אלא אם תבחר למחוק אותן."
     },
     "videocompressor": {
       "name": "Video Compressor",
-      "tagline": "הקטן קובצי וידאו מקומית תוך שמירה על פרטיות הסרטונים שלך.",
-      "description": "דחוס במהירות סרטונים גדולים כדי לחסוך מקום אחסון או לשתף בקלות באפליקציות מסרים. התאם רזולוציה, קצב סיביות והגדרות איכות עם קידוד מקומי מהיר.",
+      "tagline": "Compress videos locally, adjust size and resolution, and share with ease.",
+      "description": "Video Compressor helps you reduce video file size directly on your Android device. All media analysis and transcoding run locally, so your selected videos are not uploaded to a developer server. Choose Quick compression with High Quality, Balanced, or Small Size settings, and use Original, 1080p, 720p, or 480p resolution. Set a target file size and view an estimated output range, compression ratio, and quality guidance. Platform presets help prepare videos for WhatsApp, Discord, Gmail or Outlook, Instagram, TikTok, X, and WeChat. Trim the start and end of a video, change playback speed, or extract AAC audio as an M4A file. You can keep original audio, re-encode it to AAC, or remove it. Batch compression lets you select multiple videos and apply one preset. Advanced settings expose frame rate, video and audio bitrate, and H.264 or H.265/HEVC when supported by your device. Compression can continue in the background with progress, cancellation, safe cleanup, playback, sharing, and local history. The free version keeps core compression available and may show ads. Video Compressor Pro is a one-time purchase with no subscription and removes ads while unlocking advanced controls. Video processing itself does not require a network connection. See the privacy policy for details about ads, analytics, crash reports, and Google Play billing.",
       "features": [
         "דחיסה מוגדרת מראש ומותאמת אישית לרזולוציה ולקצב סיביות",
         "הערכת גודל קובץ הפלט לפני הדחיסה",
@@ -162,9 +167,9 @@
       "privacyNote": "דחיסת הווידאו מתבצעת במלואה במכשיר שלך. אף קובץ וידאו או תמונה ממוזערת אינם מועלים לשרתי המפתח."
     },
     "video2mp3": {
-      "name": "Video to MP3",
-      "tagline": "חלץ אודיו MP3 חד מכל סרטון באופן פרטי במכשיר שלך.",
-      "description": "הפוך סרטונים לקובצי אודיו MP3 באיכות גבוהה תוך שניות. בחר קצב סיביות, חתוך קטעי אודיו ושמור ישירות למכשיר שלך עם 100% עיבוד מקומי.",
+      "name": "Video to MP3: Audio Extractor",
+      "tagline": "Extract audio from videos, keep the original track, or convert to MP3.",
+      "description": "Keep the sound from your videos, without keeping the video. Video to MP3 extracts audio from videos stored on your phone so you can save a recording, listen to a talk, or keep the sound from a personal video.\n\nCHOOSE YOUR AUDIO FORMAT\nExport as MP3, M4A, WAV, FLAC, OGG, OPUS or MKA. Select a format that suits your player and how you want to use the file.\n\nKEEP THE ORIGINAL AUDIO\nUse Original audio to copy the source audio track without re-encoding. The audio data stays unchanged, and the output file type is chosen to match the source codec.\n\nADJUST YOUR EXPORT\nWhen converting, choose the bitrate, sample rate, and mono or stereo channels. Lower bitrate options include 32, 48, 64 and 96 kbps. Trim a section to keep the part you want. When re-encoding, you can also adjust the volume or add a fade-in and fade-out.\n\nSAVE, SHARE AND FIND YOUR FILES\nSave or share your audio files, and find previous conversions in your history.\n\nSelect a video, choose your settings, then export the audio. Conversion takes place on your device, so you do not need to upload your videos for processing. The interface supports many languages.",
       "features": [
         "חילוץ אודיו מהיר מווידאו ל-MP3",
         "אפשרויות קצב סיביות ואיכות אודיו הניתנות להתאמה",
@@ -174,31 +179,12 @@
       ],
       "privacyNote": "חילוץ האודיו פועל באופן לא מקוון לחלוטין במכשיר שלך. קובצי הווידאו והאודיו שלך לעולם לא עוזבים את הטלפון."
     },
-    "screentranslator": {
-      "name": "Screen Translator",
-      "tagline": "תרגום טקסט על המסך בזמן אמת עם מנועי אופליין, ענן ו-AI.",
-      "description": "תרגם טקסט ישירות על המסך במשחקים, קומיקס, אפליקציות ודפי אינטרנט באמצעות בועה צפה. עבור בגמישות בין OCR/תרגום 100% לא מקוון במכשיר, ממשקי ענן ומנועי תרגום AI.",
-      "features": [
-        "שכבה צפה לתרגום מסך מיידי בזמן אמת",
-        "בחירת מנוע גמישה: לא מקוון במכשיר, ענן API או AI",
-        "זיהוי טקסט OCR מדויק במכשיר במגוון מערכות כתב",
-        "מצבי תרגום של אזור נבחר ומסך מלא",
-        "פועל בצורה חלקה באפליקציות, משחקים ודפדפנים"
-      ],
-      "privacyNote": "צילום המסך מתרחש רק כאשר אתה מפעיל תרגום באופן פעיל. במצב לא מקוון, ה-OCR והתרגום נשארים 100% במכשיר; אם תבחר במנועי ענן או AI, רק הטקסט שזוהה נשלח לספק התרגום שבחרת."
-    },
-    "readalongvideo": {
-      "name": "ReadAlong Video",
-      "tagline": "הפוך שיעורי בית וטקסטים באנגלית לסרטוני MP4 עם הדגשת מילים.",
-      "description": "צור קובצי אודיו וסרטוני MP4 מרתקים לקריאה באנגלית מכל טקסט או שיעורי בית, עם הדגשה מילה במילה וחזרה משפט אחר משפט לתרגול שפה יעיל.",
-      "features": [
-        "המר קטעי קריאה ושיעורי בית באנגלית לסרטוני MP4 לקריאה משותפת",
-        "הדגשה מסונכרנת מילה במילה בסגנון קריוקי",
-        "מצב חזרה משפט אחר משפט לתרגול הגייה",
-        "מהירות דיבור, הפסקות וסגנון כתוביות ברור הניתנים להתאמה",
-        "ייצא סרטוני MP4 מקומית לשיתוף קל ולמידה לא מקוונת"
-      ],
-      "privacyNote": "הטקסט המוזן וסרטוני ה-MP4 שנוצרו נשמרים מקומית במכשיר שלך. שרתי המפתח אינם אוספים טקסטים של שיעורי בית או סרטונים מיוצאים."
+    "mijiajikehub": {
+      "name": "Hub Geek Client for Mijia",
+      "tagline": "Third-party LAN companion for Mijia Hub Geek: one-handed editor, flowchart & AI.",
+      "description": "Hub Geek Client for Mijia is an independent third-party Android companion app built for one-handed mobile management of your local smart home central hub's Geek automation engine.\n\nKey Features:\n• Direct Encrypted LAN Connection: Connects straight to your local hub gateway over home Wi-Fi using WebSocket, secp256k1 ECJPAKE handshake, and AES-128-GCM—no relay servers required.\n• Fast Pairing & Session Keep-Alive: Automatically detects 6-digit one-time pairing passcodes from your clipboard and maintains a foreground keep-alive heartbeat.\n• One-Handed Rule Editor & Flowchart View: Manage triggers, conditions, controls, variables, and actions in a vertical mobile-friendly card flow, or switch to a pinch-to-zoom read-only flowchart and raw source view.\n• Safe Commits & Instant Rollback: Validates rule structure and MIOT Spec before saving, performs optimistic baseHash checks, prompts before modifying high-risk devices, and keeps automatic local Room snapshots for one-tap rollback.\n• Dual-Mode AI Assistant with Visual Diffs: Use your own LLM API key (stored in hardware-backed AndroidKeyStore) or zero-API Web AI Relay mode. Every AI suggestion appears as a Visual Diff Proposal card you can fine-tune node by node before writing.\n• Device MIOT Spec Inspector, Variables & House Audit: Browse devices by room, inspect real MIOT Spec capabilities and rule references, manage automation variables, scan for broken links or offline devices, and export/import full JSON backups.\n\nDisclaimer:\nThis is an independent third-party local LAN utility created for smart home enthusiasts. It is NOT an official Xiaomi or Mijia application and is not affiliated with, endorsed, or sponsored by Xiaomi Inc. All hub traffic stays on your local network.",
+      "features": [],
+      "privacyNote": "Hub Geek Client for Mijia is an independent third-party LAN companion tool. It connects directly to your local hub over your home Wi-Fi using end-to-end encryption (WebSocket + secp256k1 ECJPAKE + AES-128-GCM) without passing through any third-party cloud relay servers. If you optionally configure an AI assistant with your own API key, prompts are sent directly from your device to your chosen AI provider."
     }
   }
 }

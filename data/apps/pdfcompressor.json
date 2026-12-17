@@ -1,9 +1,21 @@
 {
   "slug": "pdfcompressor",
   "packageId": "com.haiwaidao.pdfcompressor",
-  "version": "1.0.0",
   "category": "documents",
-  "accentColor": "#ef4444",
+  "accentColor": "#dc2626",
+  "fallbackGlyph": "PDF",
+  "onDevice": true,
+  "effectiveDate": "2026-08-21",
+  "lastUpdated": "2026-12-16",
+  "permissions": [
+    "READ_EXTERNAL_STORAGE / Storage Access Framework — Open and save PDF documents and images locally on your device",
+    "INTERNET — Used only for Google Mobile Ads and anonymous crash/analytics diagnostics"
+  ],
+  "thirdPartySdks": [
+    "Google Mobile Ads (AdMob)",
+    "Google User Messaging Platform (UMP)",
+    "Firebase Analytics & Crashlytics"
+  ],
   "icon": "assets/images/apps/pdfcompressor/icon.png",
   "featureGraphic": "assets/images/apps/pdfcompressor/feature-graphic.png",
   "screenshots": [
@@ -12,16 +24,10 @@
     "assets/images/apps/pdfcompressor/screenshots/03.png",
     "assets/images/apps/pdfcompressor/screenshots/04.png",
     "assets/images/apps/pdfcompressor/screenshots/05.png",
-    "assets/images/apps/pdfcompressor/screenshots/06.png"
+    "assets/images/apps/pdfcompressor/screenshots/06.png",
+    "assets/images/apps/pdfcompressor/screenshots/07.png",
+    "assets/images/apps/pdfcompressor/screenshots/08.png"
   ],
-  "fallbackGlyph": "PDF",
-  "onDevice": true,
-  "playStoreUrl": "",
-  "effectiveDate": "2026-12-03",
-  "lastUpdated": "2026-12-03",
-  "permissions": [
-    "Storage Access Framework (User-selected PDFs & Images)",
-    "INTERNET (Ads & Diagnostics only)"
-  ],
-  "thirdPartySdks": ["Google Mobile Ads (AdMob)", "Google UMP", "Firebase Crashlytics"]
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.haiwaidao.pdfcompressor",
+  "languagesCount": 63
 }
