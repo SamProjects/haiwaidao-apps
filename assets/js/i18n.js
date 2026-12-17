@@ -141,7 +141,7 @@ async function loadLocaleFile(langCode) {
   return data;
 }
 
-async function fetchJson(path) {
+export async function fetchJson(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error(`HTTP ${res.status}: ${path}`);
   return res.json();
@@ -195,7 +195,7 @@ function applyStaticTranslations() {
 
 function updateLangButtonLabel(langObj) {
   const lbl = document.getElementById('langPickerBtnLabel');
-  if (lbl && langObj) lbl.textContent = langObj.native || langObj.name;
+  if (lbl && langObj) lbl.textContent = langObj.native || langObj.label || langObj.name || langObj.code;
 }
 
 function setupLanguageModal() {
@@ -210,16 +210,16 @@ function setupLanguageModal() {
 
   const renderGrid = (query = '') => {
     const q = query.trim().toLowerCase();
-    const list = siteConfig.languages.filter(l =>
-      !q ||
-      l.name.toLowerCase().includes(q) ||
-      l.native.toLowerCase().includes(q) ||
-      l.code.toLowerCase().includes(q)
-    );
+    const list = siteConfig.languages.filter(l => {
+      const label = (l.label || l.name || '').toLowerCase();
+      const native = (l.native || '').toLowerCase();
+      const code = (l.code || '').toLowerCase();
+      return !q || label.includes(q) || native.includes(q) || code.includes(q);
+    });
     grid.innerHTML = list.map(l => `
       <button type="button" class="lang-option ${l.code === currentLang ? 'active' : ''}" data-lang="${escapeHtml(l.code)}">
-        <div>${escapeHtml(l.native)}</div>
-        <small style="color:var(--text-muted);font-size:0.76rem;">${escapeHtml(l.name)} · ${escapeHtml(l.code)}</small>
+        <div>${escapeHtml(l.native || l.label || l.code)}</div>
+        <small style="color:var(--text-muted);font-size:0.76rem;">${escapeHtml(l.label || l.name || '')} · ${escapeHtml(l.code)}</small>
       </button>
     `).join('');
 
